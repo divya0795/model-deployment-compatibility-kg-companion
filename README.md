@@ -1,5 +1,7 @@
 # Companion archive: Will It Run? A Compatibility Knowledge Graph for Deploying Open-Weight Language Models
 
+**Deposit.** Permanently archived on Zenodo under the concept DOI [10.5281/zenodo.25680040](https://doi.org/10.5281/zenodo.25680040) (always resolves to the latest version; v1.0.0: [10.5281/zenodo.25680041](https://doi.org/10.5281/zenodo.25680041)). Source mirror: <https://github.com/divya0795/model-deployment-compatibility-kg-companion>.
+
 Everything needed to rebuild the knowledge graph, rerun the execution study and recompute every
 number in the paper. The study design, fixed before any outcome was collected, is
 `../research_pack/study_design.md`; its git history is the pre-registration record.

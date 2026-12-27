@@ -3,6 +3,14 @@ message: "If you use this companion archive, please cite the manuscript referenc
 title: "Companion archive for: Will It Run? A Compatibility Knowledge Graph for Deploying Open-Weight Language Models"
 type: dataset
 license: CC-BY-4.0
+repository-code: "https://github.com/divya0795/model-deployment-compatibility-kg-companion"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25680040"
+    description: "Concept DOI on Zenodo (always resolves to the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25680041"
+    description: "Version DOI on Zenodo for v1.0.0"
 authors:
   - family-names: Chukkapalli
     given-names: Divya
