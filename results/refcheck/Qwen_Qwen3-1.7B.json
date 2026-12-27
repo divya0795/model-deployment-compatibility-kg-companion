@@ -1,0 +1,20 @@
+{
+ "repo": "Qwen/Qwen3-1.7B",
+ "revision": null,
+ "transformers": "5.27.1",
+ "torch": "2.16.0",
+ "machine": "arm64",
+ "dtype": "float32",
+ "load_s": 3.5,
+ "adds_bos": false,
+ "llama_protocol": {
+  "ppl": 15.692884070198696,
+  "scored": 3072
+ },
+ "mlx_protocol": {
+  "ppl": 15.692884070198696,
+  "scored": 3072
+ },
+ "eval_s": 27.5,
+ "resolved_commit": null
+}

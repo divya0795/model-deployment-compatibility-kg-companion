@@ -1,0 +1,287 @@
+{
+ "frozen_commit": "9cf5970ad9e906ab7f093675c467e72a73521e64",
+ "tolerance": 0.02,
+ "delta": 0.1,
+ "checks": [
+  {
+   "base": "HuggingFaceTB/SmolLM3-3B",
+   "engine": "llama.cpp",
+   "engine_ref": 9.0742,
+   "fp32": 9.06732618373419,
+   "rel_dev": 0.0007580863560572227,
+   "passes": true,
+   "slot": "ref",
+   "quant": "F16"
+  },
+  {
+   "base": "HuggingFaceTB/SmolLM3-3B",
+   "engine": "mlx-lm",
+   "engine_ref": 9.0627,
+   "fp32": 9.06732618373419,
+   "rel_dev": -0.0005102037403804249,
+   "passes": true,
+   "slot": "ref",
+   "quant": "none:16:None"
+  },
+  {
+   "base": "LiquidAI/LFM2.5-1.2B-Instruct",
+   "engine": "llama.cpp",
+   "engine_ref": 16.556,
+   "fp32": 18.55178926890309,
+   "rel_dev": -0.10757934126863297,
+   "passes": false,
+   "slot": "ref",
+   "quant": "BF16"
+  },
+  {
+   "base": "LiquidAI/LFM2.5-1.2B-Instruct",
+   "engine": "mlx-lm",
+   "engine_ref": 30.1598,
+   "fp32": 30.204690014617114,
+   "rel_dev": -0.001486193521449468,
+   "passes": true,
+   "slot": "ref",
+   "quant": "none:16:None"
+  },
+  {
+   "base": "Qwen/Qwen3-1.7B",
+   "engine": "llama.cpp",
+   "engine_ref": 15.6945,
+   "fp32": 15.692884070198696,
+   "rel_dev": 0.00010297213654769516,
+   "passes": true,
+   "slot": "ref",
+   "quant": "BF16"
+  },
+  {
+   "base": "Qwen/Qwen3-1.7B",
+   "engine": "mlx-lm",
+   "engine_ref": 15.7562,
+   "fp32": 15.692884070198696,
+   "rel_dev": 0.0040346904697743085,
+   "passes": true,
+   "slot": "ref",
+   "quant": "none:16:None"
+  }
+ ],
+ "original": {
+  "decide": {
+   "n": 18036,
+   "macro_f1": 0.21738454798018553,
+   "f1_DEGRADED": 0.013576580398812049
+  },
+  "doclist": {
+   "n": 18036,
+   "macro_f1": 0.3544433401314172,
+   "f1_DEGRADED": 0.0
+  },
+  "kg": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129,
+   "ci": [
+    0.8162093637984567,
+    0.8677424160310986
+   ]
+  },
+  "kg-no-arch": {
+   "n": 18036,
+   "macro_f1": 0.7174388727340295,
+   "f1_DEGRADED": 0.6231957887587026
+  },
+  "kg-no-files": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "kg-no-issues": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "kg-no-kernels": {
+   "n": 18036,
+   "macro_f1": 0.8434893715637907,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "kg-no-mem": {
+   "n": 18036,
+   "macro_f1": 0.6162028613269425,
+   "f1_DEGRADED": 0.6925238898257448
+  },
+  "kg-no-pre": {
+   "n": 18036,
+   "macro_f1": 0.8072744220628981,
+   "f1_DEGRADED": 0.6882970742685671
+  },
+  "kg-no-quant": {
+   "n": 18036,
+   "macro_f1": 0.6609430882843634,
+   "f1_DEGRADED": 0.0
+  },
+  "kg-no-types": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "learned": {
+   "n": 18036,
+   "macro_f1": 0.7588458217822391,
+   "f1_DEGRADED": 0.7737796373779637
+  },
+  "learned-facts": {
+   "n": 18036,
+   "macro_f1": 0.8086926408544816,
+   "f1_DEGRADED": 0.8110856852275616
+  },
+  "learned-facts-noage": {
+   "n": 18036,
+   "macro_f1": 0.8726805474637596,
+   "f1_DEGRADED": 0.8647191011235955
+  },
+  "lookup": {
+   "n": 18036,
+   "macro_f1": 0.6349759261473836,
+   "f1_DEGRADED": 0.0
+  }
+ },
+ "affected_queries": 480,
+ "label_changes": {},
+ "relabelled": {
+  "decide": {
+   "n": 18036,
+   "macro_f1": 0.21738454798018553,
+   "f1_DEGRADED": 0.013576580398812049
+  },
+  "doclist": {
+   "n": 18036,
+   "macro_f1": 0.3544433401314172,
+   "f1_DEGRADED": 0.0
+  },
+  "kg": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129,
+   "ci": [
+    0.8162093637984567,
+    0.8677424160310986
+   ]
+  },
+  "kg-no-arch": {
+   "n": 18036,
+   "macro_f1": 0.7174388727340295,
+   "f1_DEGRADED": 0.6231957887587026
+  },
+  "kg-no-files": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "kg-no-issues": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "kg-no-kernels": {
+   "n": 18036,
+   "macro_f1": 0.8434893715637907,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "kg-no-mem": {
+   "n": 18036,
+   "macro_f1": 0.6162028613269425,
+   "f1_DEGRADED": 0.6925238898257448
+  },
+  "kg-no-pre": {
+   "n": 18036,
+   "macro_f1": 0.8072744220628981,
+   "f1_DEGRADED": 0.6882970742685671
+  },
+  "kg-no-quant": {
+   "n": 18036,
+   "macro_f1": 0.6609430882843634,
+   "f1_DEGRADED": 0.0
+  },
+  "kg-no-types": {
+   "n": 18036,
+   "macro_f1": 0.8426121287693323,
+   "f1_DEGRADED": 0.7128982128982129
+  },
+  "learned": {
+   "n": 18036,
+   "macro_f1": 0.7588458217822391,
+   "f1_DEGRADED": 0.7737796373779637
+  },
+  "learned-facts": {
+   "n": 18036,
+   "macro_f1": 0.8086926408544816,
+   "f1_DEGRADED": 0.8110856852275616
+  },
+  "learned-facts-noage": {
+   "n": 18036,
+   "macro_f1": 0.8726805474637596,
+   "f1_DEGRADED": 0.8647191011235955
+  },
+  "lookup": {
+   "n": 18036,
+   "macro_f1": 0.6349759261473836,
+   "f1_DEGRADED": 0.0
+  }
+ },
+ "paired_kg_minus_learned": {
+  "original": {
+   "n_queries": 18036,
+   "n_bases": 45,
+   "diff": 0.0837663069870932,
+   "ci": [
+    0.012309756065564947,
+    0.16069202195714405
+   ],
+   "share_le_0": 0.0085
+  },
+  "relabelled": {
+   "n_queries": 18036,
+   "n_bases": 45,
+   "diff": 0.0837663069870932,
+   "ci": [
+    0.012309756065564947,
+    0.16069202195714405
+   ],
+   "share_le_0": 0.0085
+  }
+ },
+ "original_ranking": [
+  "learned-facts-noage",
+  "kg-no-kernels",
+  "kg",
+  "kg-no-files",
+  "kg-no-issues",
+  "kg-no-types",
+  "learned-facts",
+  "kg-no-pre",
+  "learned",
+  "kg-no-arch",
+  "kg-no-quant",
+  "lookup",
+  "kg-no-mem",
+  "doclist",
+  "decide"
+ ],
+ "relabelled_ranking": [
+  "learned-facts-noage",
+  "kg-no-kernels",
+  "kg",
+  "kg-no-files",
+  "kg-no-issues",
+  "kg-no-types",
+  "learned-facts",
+  "kg-no-pre",
+  "learned",
+  "kg-no-arch",
+  "kg-no-quant",
+  "lookup",
+  "kg-no-mem",
+  "doclist",
+  "decide"
+ ]
+}

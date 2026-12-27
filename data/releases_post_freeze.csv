@@ -1,0 +1,7 @@
+engine,sample_date,release,release_date,commit,mlx_core,mlx_spec,split
+llama.cpp,2026-12-03,b12974,2026-12-03,72a780e6a6b5e64aee96379f67765760003d7948,,,post_freeze
+llama.cpp,2026-12-08,b13119,2026-12-08,d2640767401fd480bd939b18209b460b57a648a4,,,post_freeze
+llama.cpp,2026-12-15,b13360,2026-12-15,ef7927ca1fc26053df1b433f57eb703191150fe7,,,post_freeze
+llama.cpp,2026-12-22,b13646,2026-12-22,15dd768f9eafca0a24d9e2e063876d8034019a57,,,post_freeze
+llama.cpp,2026-12-25,b13719,2026-12-25,525dba5653262812d0a607e9ef1d81a9c74a2fee,,,post_freeze
+mlx-lm,2026-12-18,0.32.2,2026-10-16,,0.33.0,>=0.32.2,post_freeze

@@ -1,0 +1,20 @@
+{
+ "repo": "LiquidAI/LFM2.5-1.2B-Instruct",
+ "revision": null,
+ "transformers": "5.27.1",
+ "torch": "2.16.0",
+ "machine": "arm64",
+ "dtype": "float32",
+ "load_s": 1.2,
+ "adds_bos": true,
+ "llama_protocol": {
+  "ppl": 18.55178926890309,
+  "scored": 3072
+ },
+ "mlx_protocol": {
+  "ppl": 30.204690014617114,
+  "scored": 3072
+ },
+ "eval_s": 17.5,
+ "resolved_commit": null
+}

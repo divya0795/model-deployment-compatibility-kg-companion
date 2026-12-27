@@ -1,0 +1,17 @@
+{
+ "note": "Upstream revisions the fp32 check downloaded on 2026-12-26 (refs/main of the Hugging Face cache on the Studio). The runs passed no --revision, so revision/resolved_commit are null in the per-model JSONs; recorded here after external review R3 (E3-5).",
+ "resolved": {
+  "Qwen/Qwen3-1.7B": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "HuggingFaceTB/SmolLM3-3B": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+  "LiquidAI/LFM2.5-1.2B-Instruct": "b9d816ab510f9a28dca37cb182e9da8b0226e13c"
+ },
+ "lfm25_upstream_vs_conversion": {
+  "question": "Could a change in the upstream repository after the bartowski GGUF conversion (2026-01-06) explain the llama.cpp miss?",
+  "first_weights_commit": "205939ab34ce3eaa85f527376fe3f425fcefa782 (2026-01-06, 'Add files using upload-large-folder tool')",
+  "compared_with": "b9d816ab510f9a28dca37cb182e9da8b0226e13c (2026-11-03, the revision used)",
+  "identical_files": ["model.safetensors (LFS oid 1ba63d9adb03ae43...)", "config.json", "generation_config.json", "tokenizer.json", "tokenizer_config.json", "special_tokens_map.json"],
+  "changed_files": ["chat_template.jinja", "LICENSE", "README.md"],
+  "source": "https://huggingface.co/api/models/LiquidAI/LFM2.5-1.2B-Instruct/tree/<rev> (LFS oids), read 2026-12-26",
+  "conclusion": "Weights, config and tokenizer are unchanged, so a revision mismatch is ruled out; the chat template does not enter perplexity scoring."
+ }
+}

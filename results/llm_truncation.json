@@ -1,0 +1,42 @@
+{
+ "llm_direct_gpt-oss-20b": {
+  "n": 1498,
+  "unparsed": 296,
+  "recovered": 234,
+  "at_limit": 295,
+  "pre_registered": 0.4171097739144158,
+  "lenient": 0.4398873114895295,
+  "answered_only": 0.4626403964471044,
+  "n_answered": 1202
+ },
+ "llm_direct_qwen3-14b": {
+  "n": 1498,
+  "unparsed": 0,
+  "recovered": 0,
+  "at_limit": 0,
+  "pre_registered": 0.2982618339918973,
+  "lenient": 0.2982618339918973,
+  "answered_only": 0.2982618339918973,
+  "n_answered": 1498
+ },
+ "llm_rag_gpt-oss-20b": {
+  "n": 1498,
+  "unparsed": 472,
+  "recovered": 282,
+  "at_limit": 468,
+  "pre_registered": 0.35867795281329873,
+  "lenient": 0.38735687141744074,
+  "answered_only": 0.4315439663197619,
+  "n_answered": 1026
+ },
+ "llm_rag_qwen3-14b": {
+  "n": 1498,
+  "unparsed": 0,
+  "recovered": 0,
+  "at_limit": 0,
+  "pre_registered": 0.36448495012138904,
+  "lenient": 0.36448495012138904,
+  "answered_only": 0.36448495012138904,
+  "n_answered": 1498
+ }
+}

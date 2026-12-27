@@ -1,0 +1,364 @@
+{
+ "frozen_commit": "9cf5970ad9e906ab7f093675c467e72a73521e64",
+ "paired_all": {
+  "decide": {
+   "n_queries": 18036,
+   "n_bases": 45,
+   "diff": 0.6252275807891468,
+   "ci": [
+    0.5914602646336216,
+    0.6573525730632168
+   ],
+   "share_le_0": 0.0
+  },
+  "doclist": {
+   "n_queries": 18036,
+   "n_bases": 45,
+   "diff": 0.48816878863791513,
+   "ci": [
+    0.4384189017668103,
+    0.5385393742977668
+   ],
+   "share_le_0": 0.0
+  },
+  "learned": {
+   "n_queries": 18036,
+   "n_bases": 45,
+   "diff": 0.0837663069870932,
+   "ci": [
+    0.012309756065564947,
+    0.16069202195714405
+   ],
+   "share_le_0": 0.0085
+  },
+  "lookup": {
+   "n_queries": 18036,
+   "n_bases": 45,
+   "diff": 0.2076362026219487,
+   "ci": [
+    0.16290953237810735,
+    0.2575231295678567
+   ],
+   "share_le_0": 0.0
+  }
+ },
+ "paired_sample": {
+  "decide": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.5991713131972342,
+   "ci": [
+    0.5584714363535982,
+    0.6369945022579473
+   ],
+   "share_le_0": 0.0
+  },
+  "doclist": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.467795743017682,
+   "ci": [
+    0.4152611633855897,
+    0.5191720935031486
+   ],
+   "share_le_0": 0.0
+  },
+  "learned": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.07346519630828852,
+   "ci": [
+    -0.00856568380830125,
+    0.1581683959095368
+   ],
+   "share_le_0": 0.0445
+  },
+  "llm_direct_gpt-oss-20b": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.4053095596646019,
+   "ci": [
+    0.3397147245426622,
+    0.46628119955181113
+   ],
+   "share_le_0": 0.0
+  },
+  "llm_direct_qwen3-14b": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.5241574995871203,
+   "ci": [
+    0.47024644616099104,
+    0.5755131660001567
+   ],
+   "share_le_0": 0.0
+  },
+  "llm_rag_gpt-oss-20b": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.4637413807657189,
+   "ci": [
+    0.39730006927239436,
+    0.525343939034165
+   ],
+   "share_le_0": 0.0
+  },
+  "llm_rag_qwen3-14b": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.4579343834576286,
+   "ci": [
+    0.40584768162405804,
+    0.5093079330923289
+   ],
+   "share_le_0": 0.0
+  },
+  "lookup": {
+   "n_queries": 1498,
+   "n_bases": 45,
+   "diff": 0.18305353146687164,
+   "ci": [
+    0.1304805477403902,
+    0.23793328924141355
+   ],
+   "share_le_0": 0.0
+  }
+ },
+ "counts": {
+  "distinct_cells": 6096,
+  "repeat_runs": 574,
+  "records": 6670,
+  "cells_by_engine_backend": {
+   "llama.cpp/cpu": 2436,
+   "llama.cpp/gpu": 2436,
+   "mlx-lm/gpu": 1224
+  }
+ },
+ "references": {
+  "n_pairs": 73,
+  "n_bases": 45,
+  "both_engines": 28,
+  "flagged": [
+   "LiquidAI/LFM2.5-1.2B-Instruct",
+   "LiquidAI/LFM2.5-8B-A1B",
+   "LiquidAI/LFM3-VL-2B",
+   "Qwen/Qwen2.5-7B-Instruct",
+   "Qwen/Qwen2.5-VL-3B-Instruct",
+   "XHToken/Spark-X2.6-1.7B",
+   "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+   "google/gemma-2-2b-it",
+   "google/gemma-3-4b-it",
+   "meta-llama/Meta-Llama-3.1-8B-Instruct",
+   "microsoft/Mage-VL-Cowork",
+   "microsoft/Phi-4-mini-reasoning"
+  ],
+  "flagged_test_queries": 3724
+ },
+ "sens_no_flagged_refs": {
+  "decide": {
+   "n": 14312,
+   "macro_f1": 0.21508970562794075,
+   "f1_DEGRADED": 0.01762114537444934
+  },
+  "doclist": {
+   "n": 14312,
+   "macro_f1": 0.3390102562192202,
+   "f1_DEGRADED": 0.0
+  },
+  "kg": {
+   "n": 14312,
+   "macro_f1": 0.851040342413405,
+   "f1_DEGRADED": 0.7387387387387387,
+   "ci": [
+    0.8200234020039295,
+    0.878814217755482
+   ]
+  },
+  "kg-no-arch": {
+   "n": 14312,
+   "macro_f1": 0.7126491038660457,
+   "f1_DEGRADED": 0.6255448997384482
+  },
+  "kg-no-files": {
+   "n": 14312,
+   "macro_f1": 0.851040342413405,
+   "f1_DEGRADED": 0.7387387387387387
+  },
+  "kg-no-issues": {
+   "n": 14312,
+   "macro_f1": 0.851040342413405,
+   "f1_DEGRADED": 0.7387387387387387
+  },
+  "kg-no-kernels": {
+   "n": 14312,
+   "macro_f1": 0.8521358411144195,
+   "f1_DEGRADED": 0.7387387387387387
+  },
+  "kg-no-mem": {
+   "n": 14312,
+   "macro_f1": 0.6236339868990536,
+   "f1_DEGRADED": 0.7147087857847977
+  },
+  "kg-no-pre": {
+   "n": 14312,
+   "macro_f1": 0.8059893659913042,
+   "f1_DEGRADED": 0.7053330056524945
+  },
+  "kg-no-quant": {
+   "n": 14312,
+   "macro_f1": 0.6598106550778258,
+   "f1_DEGRADED": 0.0
+  },
+  "kg-no-types": {
+   "n": 14312,
+   "macro_f1": 0.851040342413405,
+   "f1_DEGRADED": 0.7387387387387387
+  },
+  "learned": {
+   "n": 14312,
+   "macro_f1": 0.7398139669126076,
+   "f1_DEGRADED": 0.7362428842504743
+  },
+  "llm_direct_gpt-oss-20b": {
+   "n": 1203,
+   "macro_f1": 0.39986873148604,
+   "f1_DEGRADED": 0.1103448275862069
+  },
+  "llm_direct_qwen3-14b": {
+   "n": 1203,
+   "macro_f1": 0.30292445420314607,
+   "f1_DEGRADED": 0.0
+  },
+  "llm_rag_gpt-oss-20b": {
+   "n": 1203,
+   "macro_f1": 0.33622940806278456,
+   "f1_DEGRADED": 0.02857142857142857
+  },
+  "llm_rag_qwen3-14b": {
+   "n": 1203,
+   "macro_f1": 0.3619838404851985,
+   "f1_DEGRADED": 0.02631578947368421
+  },
+  "lookup": {
+   "n": 14312,
+   "macro_f1": 0.6290934244616031,
+   "f1_DEGRADED": 0.0
+  }
+ },
+ "vlm_bases": [
+  "LiquidAI/LFM2.5-VL-3B",
+  "LiquidAI/LFM3-VL-2B",
+  "Qwen/Qwen2.5-VL-3B-Instruct",
+  "Qwen/Qwen2.5-VL-7B-Instruct",
+  "Qwen/Qwen3-VL-2B-Instruct",
+  "Qwen/Qwen3-VL-8B-Instruct",
+  "Qwen/Qwen3.5-4B",
+  "Qwen/Qwen3.5-9B",
+  "google/gemma-3-4b-it",
+  "google/medgemma-1.5-4b-it",
+  "inclusionAI/finerich_8B",
+  "microsoft/Mage-VL-Cowork",
+  "zai-org/GLM-4.6V-Flash"
+ ],
+ "vlm_test_queries": 4972,
+ "sens_no_vlm": {
+  "decide": {
+   "n": 13064,
+   "macro_f1": 0.21445070609948327,
+   "f1_DEGRADED": 0.005273566249176005
+  },
+  "doclist": {
+   "n": 13064,
+   "macro_f1": 0.3715444634170878,
+   "f1_DEGRADED": 0.0
+  },
+  "kg": {
+   "n": 13064,
+   "macro_f1": 0.8223944217220038,
+   "f1_DEGRADED": 0.6514976958525346,
+   "ci": [
+    0.788741636197692,
+    0.8536439317792397
+   ]
+  },
+  "kg-no-arch": {
+   "n": 13064,
+   "macro_f1": 0.714699949334735,
+   "f1_DEGRADED": 0.5680562531391261
+  },
+  "kg-no-files": {
+   "n": 13064,
+   "macro_f1": 0.8223944217220038,
+   "f1_DEGRADED": 0.6514976958525346
+  },
+  "kg-no-issues": {
+   "n": 13064,
+   "macro_f1": 0.8223944217220038,
+   "f1_DEGRADED": 0.6514976958525346
+  },
+  "kg-no-kernels": {
+   "n": 13064,
+   "macro_f1": 0.8236316039727669,
+   "f1_DEGRADED": 0.6514976958525346
+  },
+  "kg-no-mem": {
+   "n": 13064,
+   "macro_f1": 0.5946355944321153,
+   "f1_DEGRADED": 0.6304767153485809
+  },
+  "kg-no-pre": {
+   "n": 13064,
+   "macro_f1": 0.7744920747642536,
+   "f1_DEGRADED": 0.6187089715536105
+  },
+  "kg-no-quant": {
+   "n": 13064,
+   "macro_f1": 0.663978380565237,
+   "f1_DEGRADED": 0.0
+  },
+  "kg-no-types": {
+   "n": 13064,
+   "macro_f1": 0.8223944217220038,
+   "f1_DEGRADED": 0.6514976958525346
+  },
+  "learned": {
+   "n": 13064,
+   "macro_f1": 0.745271069907038,
+   "f1_DEGRADED": 0.7311072056239016
+  },
+  "llm_direct_gpt-oss-20b": {
+   "n": 1092,
+   "macro_f1": 0.4177358466945439,
+   "f1_DEGRADED": 0.06956521739130435
+  },
+  "llm_direct_qwen3-14b": {
+   "n": 1092,
+   "macro_f1": 0.31070061979603086,
+   "f1_DEGRADED": 0.0
+  },
+  "llm_rag_gpt-oss-20b": {
+   "n": 1092,
+   "macro_f1": 0.35865314578824925,
+   "f1_DEGRADED": 0.10084033613445378
+  },
+  "llm_rag_qwen3-14b": {
+   "n": 1092,
+   "macro_f1": 0.3942013434146049,
+   "f1_DEGRADED": 0.08196721311475409
+  },
+  "lookup": {
+   "n": 13064,
+   "macro_f1": 0.6268227191598583,
+   "f1_DEGRADED": 0.0
+  }
+ },
+ "oom_labels_kg_pred": {
+  "OOM": 1115,
+  "RUNS": 179,
+  "DEGRADED": 43,
+  "FAILS": 21
+ },
+ "oom_label_sources": {
+  "oom": 1358
+ }
+}

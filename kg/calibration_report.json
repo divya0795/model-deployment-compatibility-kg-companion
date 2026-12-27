@@ -1,0 +1,64 @@
+{
+ "mem_gpu": {
+  "n": 464,
+  "coef": {
+   "w_weights": 1.19375289729343,
+   "w_kv": 0.0,
+   "c_vocab": 2.573171855403219,
+   "c0": 0.0
+  },
+  "median_abs_rel_err": 0.1348320862677322,
+  "under_estimates": 148
+ },
+ "mem_cpu": {
+  "n": 310,
+  "coef": {
+   "w_weights": 0.9916208450106273,
+   "w_kv": 1.0686362653947241,
+   "c_vocab": 0.3226540227904021,
+   "c0": 358320129.3905259
+  },
+  "median_abs_rel_err": 0.02075748873642963,
+  "under_estimates": 51
+ },
+ "quant_model": {
+  "n": 503,
+  "coef": {
+   "b0": -9.380874473383093,
+   "b_bpw": -0.9808591983297542,
+   "b_lp": 1.210040593377398,
+   "b_mlx": 0.2723710580983377
+  },
+  "resid_sd": 2.4930658389069733
+ },
+ "rule_C_metal_kernel": {
+  "fires_dev": 72,
+  "correct": 72,
+  "precision": 1.0,
+  "enabled": true
+ },
+ "rule_C_cpu_kernel": {
+  "fires_dev": 0,
+  "correct": 0,
+  "precision": null,
+  "enabled": false
+ },
+ "rule_I_fails": {
+  "fires_dev": 1168,
+  "correct": 316,
+  "precision": 0.2705479452054795,
+  "enabled": false
+ },
+ "rule_I_degraded": {
+  "fires_dev": 144,
+  "correct": 55,
+  "precision": 0.3819444444444444,
+  "enabled": false
+ },
+ "rule_D_pre_missing": {
+  "fires_dev": 0,
+  "correct": 0,
+  "precision": null,
+  "enabled": false
+ }
+}

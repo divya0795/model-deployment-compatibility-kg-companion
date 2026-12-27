@@ -1,0 +1,56 @@
+% Compatibility rules (Datalog, stratified negation). Evaluated by datalog.py.
+% A query Q = (artifact A, engine release E, backend B, device D) at a 2,048-token context.
+% Base predicates (build_kg.py): fmt/2 arch/2 pre/2 tok_model/2 has_pre/1 ttype/2 gguf_ver/2
+%   mlxq/2 mlx_mode/2 weight_class/2 | built/2 pre_known/2 type_known/2 metal_kernel/2
+%   cpu_kernel/2 gguf_max/2 rejects_v1/1 warns_missing_pre/1 model_type/2 gpu_quant/2 mode_known/2
+%   weight_glob/2 | q/1 q_artifact/2 q_release/2 q_backend/2 q_device/2 | mem_est/2 budget/2
+%   exp_ratio/2 issue_hit/3 | enabled/1 (rules switched on by calibration on development data)
+% Rule ids in [brackets] are what explanations cite.
+
+% stratum 1 ---------------------------------------------------------------- FAILS
+% llama.cpp: the architecture string in general.architecture must have a graph builder
+% (switch over llm_arch in the model-construction code of that release).
+[F_arch_gguf] fails(Q, unknown_arch, X) :- q_artifact(Q, A), q_release(Q, E), fmt(A, gguf), arch(A, X), not built(E, X).
+% mlx-lm: config.json model_type (after MODEL_REMAPPING) must name a module in mlx_lm/models.
+[F_arch_mlx] fails(Q, unknown_arch, X) :- q_artifact(Q, A), q_release(Q, E), fmt(A, mlx), arch(A, X), not model_type(E, X).
+% llama.cpp throws "unknown pre-tokenizer type" for a tokenizer.ggml.pre it does not compare against.
+[F_pre] fails(Q, unknown_pretokenizer, P) :- q_artifact(Q, A), q_release(Q, E), fmt(A, gguf), pre(A, P), ne(P, "default"), not pre_known(E, P).
+% A tensor type id outside the release's ggml_type enum cannot be read (gguf.cpp range check).
+[F_type] fails(Q, tensor_type, T) :- q_artifact(Q, A), q_release(Q, E), fmt(A, gguf), ttype(A, T), not type_known(E, T).
+% GGUF container version newer than the release reads, or v1 where v1 support was removed.
+[F_gguf_ver] fails(Q, file_format, V) :- q_artifact(Q, A), q_release(Q, E), gguf_ver(A, V), gguf_max(E, M), gt(V, M).
+[F_gguf_v1] fails(Q, file_format, 1) :- q_artifact(Q, A), q_release(Q, E), gguf_ver(A, 1), rejects_v1(E).
+% mlx: quantization mode unknown to the mlx core release (e.g. mxfp4 before 0.29).
+[F_mlx_mode] fails(Q, tensor_type, M) :- q_artifact(Q, A), q_release(Q, E), fmt(A, mlx), mlx_mode(A, M), not mode_known(E, M).
+% mlx GPU: no Metal kernel instantiated for this (mode, group size, bits) (e.g. 3-bit before 0.20).
+[F_mlx_kernel] fails(Q, tensor_type, K) :- q_artifact(Q, A), q_release(Q, E), q_backend(Q, gpu), fmt(A, mlx), mlxq(A, K), mlx_mode(A, M), mode_known(E, M), not gpu_quant(E, K).
+% mlx-lm only loads weight files matching its glob (weight*.safetensors dropped in later releases).
+[F_mlx_files] fails(Q, file_format, C) :- q_artifact(Q, A), q_release(Q, E), fmt(A, mlx), weight_class(A, C), not weight_glob(E, C).
+% Candidate rules: kept only if calibration on development outcomes enables them (precision >= 0.8).
+[C_metal_kernel] fails(Q, backend_op, T) :- enabled(c_metal_kernel), q_artifact(Q, A), q_release(Q, E), q_backend(Q, gpu), fmt(A, gguf), ttype(A, T), type_known(E, T), not metal_kernel(E, T), not cpu_only_type(T).
+[C_cpu_kernel] fails(Q, backend_op, T) :- enabled(c_cpu_kernel), q_artifact(Q, A), q_release(Q, E), q_backend(Q, cpu), fmt(A, gguf), ttype(A, T), type_known(E, T), not cpu_kernel(E, T), not cpu_only_type(T).
+% Known bug from a validated, pre-cut-off issue fact whose affected range covers this release.
+[I_fails] fails(Q, issue, I) :- enabled(i_fails), issue_hit(Q, I, fails).
+
+% stratum 2 ---------------------------------------------------------------- OOM
+[S_fail] any_fail(Q) :- fails(Q, C, X).
+% Estimated footprint (weights + KV cache at 2,048 tokens + compute buffers, coefficients fitted
+% on development runs) above the device budget for this backend.
+[O_mem] oom(Q, M) :- q(Q), not any_fail(Q), mem_est(Q, M), budget(Q, Bud), gt(M, Bud).
+
+% stratum 3 ---------------------------------------------------------------- DEGRADED
+[S_oom] any_oom(Q) :- oom(Q, M).
+% Expected perplexity ratio of this quantization at this model size above 1 + delta (model fitted on
+% development references; delta = 0.10, study_design.md).
+[D_quant] degraded(Q, quantization, R) :- q(Q), not any_fail(Q), not any_oom(Q), q_artifact(Q, A), exp_ratio(A, R), gt(R, 1.10).
+% llama.cpp itself warns "missing pre-tokenizer type ... GENERATION QUALITY WILL BE DEGRADED" for a
+% BPE vocabulary without tokenizer.ggml.pre.
+[D_pre_missing] degraded(Q, missing_pretokenizer, A) :- enabled(d_pre_missing), q(Q), not any_fail(Q), not any_oom(Q), q_artifact(Q, A), q_release(Q, E), fmt(A, gguf), tok_model(A, gpt2), not has_pre(A), warns_missing_pre(E).
+[I_degraded] degraded(Q, issue, I) :- enabled(i_degraded), q(Q), not any_fail(Q), not any_oom(Q), issue_hit(Q, I, degraded).
+
+% stratum 4 ---------------------------------------------------------------- verdict
+[S_deg] any_degraded(Q) :- degraded(Q, C, X).
+[V_fails] verdict(Q, "FAILS") :- any_fail(Q).
+[V_oom] verdict(Q, "OOM") :- any_oom(Q).
+[V_deg] verdict(Q, "DEGRADED") :- any_degraded(Q).
+[V_runs] verdict(Q, "RUNS") :- q(Q), not any_fail(Q), not any_oom(Q), not any_degraded(Q).

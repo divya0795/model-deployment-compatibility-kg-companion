@@ -1,0 +1,123 @@
+{
+ "frozen_commit": "9cf5970ad9e906ab7f093675c467e72a73521e64",
+ "methods": {
+  "learned_replica": {
+   "all": {
+    "n": 18036,
+    "macro_f1": 0.7607835219485721,
+    "accuracy": 0.800232867598137,
+    "recall_RUNS": 0.6925011790598963,
+    "n_RUNS": 6361,
+    "recall_FAILS": 0.9523350987000482,
+    "n_FAILS": 8308,
+    "recall_OOM": 0.5220913107511046,
+    "n_OOM": 1358,
+    "recall_DEGRADED": 0.7003484320557491,
+    "n_DEGRADED": 2009
+   },
+   "all_ci": [
+    0.6851852781137182,
+    0.8277623598556023
+   ],
+   "per_class_f1": {
+    "RUNS": 0.7797840325721367,
+    "FAILS": 0.8335001316829076,
+    "OOM": 0.6492673992673993,
+    "DEGRADED": 0.7805825242718447
+   },
+   "paired_kg_minus_this": {
+    "n_queries": 18036,
+    "n_bases": 45,
+    "diff": 0.08182860682076021,
+    "ci": [
+     0.010957724512930866,
+     0.1585557114191002
+    ],
+    "share_le_0": 0.009
+   },
+   "stratum_novel/post": 0.6829618303341043,
+   "stratum_novel/pre": 0.23473142016188372,
+   "stratum_seen/post": 0.7107963240416999,
+   "stratum_seen/pre": 0.29338943764273817
+  },
+  "learned_facts": {
+   "all": {
+    "n": 18036,
+    "macro_f1": 0.8086926408544816,
+    "accuracy": 0.8440341539143934,
+    "recall_RUNS": 0.708221977676466,
+    "n_RUNS": 6361,
+    "recall_FAILS": 0.9966297544535387,
+    "n_FAILS": 8308,
+    "recall_OOM": 0.6207658321060383,
+    "n_OOM": 1358,
+    "recall_DEGRADED": 0.7939273270283723,
+    "n_DEGRADED": 2009
+   },
+   "all_ci": [
+    0.7409256525976871,
+    0.8689631893555548
+   ],
+   "per_class_f1": {
+    "RUNS": 0.8064804869316148,
+    "FAILS": 0.8876500857632933,
+    "OOM": 0.7295543054954565,
+    "DEGRADED": 0.8110856852275616
+   },
+   "paired_kg_minus_this": {
+    "n_queries": 18036,
+    "n_bases": 45,
+    "diff": 0.03391948791485078,
+    "ci": [
+     -0.026572371850120846,
+     0.09938576137117916
+    ],
+    "share_le_0": 0.139
+   },
+   "stratum_novel/post": 0.7731653953393925,
+   "stratum_novel/pre": 0.37771447653575113,
+   "stratum_seen/post": 0.783370164667646,
+   "stratum_seen/pre": 0.384437292280915
+  },
+  "learned_facts_noage": {
+   "all": {
+    "n": 18036,
+    "macro_f1": 0.8726805474637594,
+    "accuracy": 0.9073519627411843,
+    "recall_RUNS": 0.8358748624430121,
+    "n_RUNS": 6361,
+    "recall_FAILS": 0.9778526721232547,
+    "n_FAILS": 8308,
+    "recall_OOM": 0.7363770250368189,
+    "n_OOM": 1358,
+    "recall_DEGRADED": 0.9576903932304629,
+    "n_DEGRADED": 2009
+   },
+   "all_ci": [
+    0.8433736868299844,
+    0.9020266063714205
+   ],
+   "per_class_f1": {
+    "RUNS": 0.8807354646347524,
+    "FAILS": 0.9547537901045952,
+    "OOM": 0.7905138339920948,
+    "DEGRADED": 0.8647191011235955
+   },
+   "paired_kg_minus_this": {
+    "n_queries": 18036,
+    "n_bases": 45,
+    "diff": -0.030068418694427113,
+    "ci": [
+     -0.0607262686353105,
+     0.0013558186703775954
+    ],
+    "share_le_0": 0.966
+   },
+   "stratum_novel/post": 0.8252509293502701,
+   "stratum_novel/pre": 0.8461557313016732,
+   "stratum_seen/post": 0.8213158777488551,
+   "stratum_seen/pre": 0.8450618161057839
+  }
+ },
+ "replica_agreement_with_archived_learned": 0.9988356620093147
+}

@@ -1,0 +1,40 @@
+{
+ "counts": {
+  "not relevant": 244,
+  "True": 166,
+  "names no architecture or quantization in the graph vocabulary": 83,
+  "backend cuda not in the graph": 106,
+  "backend vulkan not in the graph": 46,
+  "backend sycl not in the graph": 3,
+  "backend other not in the graph": 11,
+  "backend rocm not in the graph": 18,
+  "backend hip not in the graph": 1
+ },
+ "agreement": {
+  "relevant": {
+   "agree": 551,
+   "n": 678,
+   "share": 0.813
+  },
+  "arch": {
+   "agree": 286,
+   "n": 380,
+   "share": 0.753
+  },
+  "quant": {
+   "agree": 305,
+   "n": 380,
+   "share": 0.803
+  },
+  "backend": {
+   "agree": 311,
+   "n": 380,
+   "share": 0.818
+  },
+  "symptom": {
+   "agree": 364,
+   "n": 380,
+   "share": 0.958
+  }
+ }
+}

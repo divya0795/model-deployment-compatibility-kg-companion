@@ -1,0 +1,26 @@
+{
+ "wss_fraction": 0.7800000508626302,
+ "delta": 0.1,
+ "references": 73,
+ "counts": {
+  "dev/DEGRADED": 846,
+  "dev/FAILS": 3204,
+  "dev/OOM": 312,
+  "dev/RUNS": 1938,
+  "test/DEGRADED": 2009,
+  "test/FAILS": 8308,
+  "test/OOM": 1358,
+  "test/RUNS": 6361,
+  "test/UNLABELLED": 48
+ },
+ "stability": {
+  "llama.cpp": {
+   "n": 238,
+   "identical": 238
+  },
+  "mlx-lm": {
+   "n": 49,
+   "identical": 49
+  }
+ }
+}
