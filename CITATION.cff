@@ -16,11 +16,17 @@ authors:
     given-names: Divya
     orcid: "https://orcid.org/0009-0005-4691-3395"
     affiliation: "Microsoft Corporation, Apex, NC, USA"
+  - family-names: Avula
+    given-names: Thejesh
+    orcid: "https://orcid.org/0009-0009-6219-9071"
+    affiliation: "Microsoft Corporation, Seattle, WA, USA"
 preferred-citation:
   type: article
   title: "Will It Run? A Compatibility Knowledge Graph for Deploying Open-Weight Language Models"
   authors:
     - family-names: Chukkapalli
       given-names: Divya
+    - family-names: Avula
+      given-names: Thejesh
   year: 2026
   journal: "International Journal of Software Engineering and Knowledge Engineering (submitted)"
