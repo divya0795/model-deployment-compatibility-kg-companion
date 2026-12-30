@@ -1,0 +1,291 @@
+{
+ "W random": {
+  "all": {
+   "both_sides": {
+    "k": 273,
+    "n": 290,
+    "share": 0.9414,
+    "ci": [
+     0.9081,
+     0.9631
+    ]
+   },
+   "needs_alone": {
+    "k": 253,
+    "n": 290,
+    "share": 0.8724,
+    "ci": [
+     0.8291,
+     0.906
+    ]
+   },
+   "floor_set_by_need": {
+    "k": 253,
+    "n": 254,
+    "share": 0.9961,
+    "ci": [
+     0.978,
+     0.9993
+    ]
+   },
+   "floor_set_by_demand": {
+    "k": 20,
+    "n": 36,
+    "share": 0.5556,
+    "ci": [
+     0.3958,
+     0.7046
+    ]
+   },
+   "both_sides_by_floor": {
+    "floors": 47,
+    "ci": [
+     0.81,
+     1.0
+    ]
+   }
+  },
+  "published": {
+   "both_sides": {
+    "k": 211,
+    "n": 212,
+    "share": 0.9953,
+    "ci": [
+     0.9738,
+     0.9992
+    ]
+   },
+   "needs_alone": {
+    "k": 192,
+    "n": 212,
+    "share": 0.9057,
+    "ci": [
+     0.8588,
+     0.9381
+    ]
+   },
+   "floor_set_by_need": {
+    "k": 192,
+    "n": 192,
+    "share": 1.0,
+    "ci": [
+     0.9804,
+     1.0
+    ]
+   },
+   "floor_set_by_demand": {
+    "k": 19,
+    "n": 20,
+    "share": 0.95,
+    "ci": [
+     0.7639,
+     0.9911
+    ]
+   },
+   "both_sides_by_floor": {
+    "floors": 36,
+    "ci": [
+     0.98,
+     1.0
+    ]
+   }
+  }
+ },
+ "W top": {
+  "all": {
+   "both_sides": {
+    "k": 81,
+    "n": 85,
+    "share": 0.9529,
+    "ci": [
+     0.8852,
+     0.9816
+    ]
+   },
+   "needs_alone": {
+    "k": 76,
+    "n": 85,
+    "share": 0.8941,
+    "ci": [
+     0.8109,
+     0.9433
+    ]
+   },
+   "floor_set_by_need": {
+    "k": 76,
+    "n": 78,
+    "share": 0.9744,
+    "ci": [
+     0.9112,
+     0.9929
+    ]
+   },
+   "floor_set_by_demand": {
+    "k": 5,
+    "n": 7,
+    "share": 0.7143,
+    "ci": [
+     0.3589,
+     0.9178
+    ]
+   },
+   "both_sides_by_floor": {
+    "floors": 28,
+    "ci": [
+     0.875,
+     1.0
+    ]
+   }
+  },
+  "published": {
+   "both_sides": {
+    "k": 78,
+    "n": 82,
+    "share": 0.9512,
+    "ci": [
+     0.8812,
+     0.9809
+    ]
+   },
+   "needs_alone": {
+    "k": 75,
+    "n": 82,
+    "share": 0.9146,
+    "ci": [
+     0.8341,
+     0.958
+    ]
+   },
+   "floor_set_by_need": {
+    "k": 75,
+    "n": 77,
+    "share": 0.974,
+    "ci": [
+     0.9102,
+     0.9928
+    ]
+   },
+   "floor_set_by_demand": {
+    "k": 3,
+    "n": 5,
+    "share": 0.6,
+    "ci": [
+     0.2307,
+     0.8824
+    ]
+   },
+   "both_sides_by_floor": {
+    "floors": 26,
+    "ci": [
+     0.868,
+     1.0
+    ]
+   }
+  }
+ },
+ "X against the earlier boundary test": {
+  "same boundary, other file": {
+   "tested": 114,
+   "right": {
+    "k": 111,
+    "n": 112,
+    "share": 0.9911,
+    "ci": [
+     0.9512,
+     0.9984
+    ]
+   },
+   "set_by_a_demand": 1
+  },
+  "new boundary": {
+   "tested": 34,
+   "right": {
+    "k": 29,
+    "n": 33,
+    "share": 0.8788,
+    "ci": [
+     0.7267,
+     0.9518
+    ]
+   },
+   "set_by_a_demand": 33
+  },
+  "same boundary and file": {
+   "tested": 71,
+   "right": {
+    "k": 66,
+    "n": 67,
+    "share": 0.9851,
+    "ci": [
+     0.9202,
+     0.9974
+    ]
+   },
+   "set_by_a_demand": 0
+  }
+ },
+ "D files loaded before in development": 11,
+ "predicted refusals resting on a demand only": [
+  121,
+  730
+ ],
+ "demand floors random": {
+  "open": 2715,
+  "demand": {
+   "k": 294,
+   "n": 2715,
+   "share": 0.1083,
+   "ci": [
+    0.0971,
+    0.1205
+   ]
+  },
+  "vocabulary_scores": 118,
+  "without_them": {
+   "k": 176,
+   "n": 2715,
+   "share": 0.0648,
+   "ci": [
+    0.0562,
+    0.0747
+   ]
+  }
+ },
+ "demand floors top": {
+  "open": 381,
+  "demand": {
+   "k": 23,
+   "n": 381,
+   "share": 0.0604,
+   "ci": [
+    0.0406,
+    0.089
+   ]
+  },
+  "vocabulary_scores": 0,
+  "without_them": {
+   "k": 23,
+   "n": 381,
+   "share": 0.0604,
+   "ci": [
+    0.0406,
+    0.089
+   ]
+  }
+ },
+ "Mistral-Nemo shape floor": {
+  "files": 96,
+  "every_llama_value_occurs_in_a_file_b3434_loads": 15
+ },
+ "releases that changed the loading code": [
+  737,
+  8674
+ ],
+ "floor by loading": {
+  "releases": 8674,
+  "with_a_published_program": 7176,
+  "loads_per_file_by_bisection": 13,
+  "first_published": "b2487",
+  "open_random_files_with_floor_before_it": 653
+ }
+}

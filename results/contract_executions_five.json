@@ -1,0 +1,1905 @@
+{
+"files": 203,
+"cells": 4872,
+"confusion": {
+"failed=True,predicted_fail=False": 20,
+"failed=False,predicted_fail=False": 2576,
+"failed=True,predicted_fail=True": 2276
+},
+"wrong_cells": 20,
+"builds": [
+"b3269",
+"b3855",
+"b4406",
+"b4891",
+"b5559",
+"b6173",
+"b6908",
+"b7739",
+"b8607",
+"b9642",
+"b10730",
+"b12885"
+],
+"floor_consistent": 195,
+"never_worked_in_sample": 0,
+"files_that_stop_loading": 0,
+"causes": {
+"file_format": 16,
+"other": 4
+},
+"inconsistent": [
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q8_0.gguf@17f4f76390",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf@4f0c246f12",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q2_K.gguf@6022276206",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-IQ4_NL.gguf@f253c86336",
+"floor": "b2221",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-f16.gguf@a4bbabf29b",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q8_0.gguf@2b9f6a783b",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_K_M.gguf@c1f82a567b",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_0.gguf@4b090ceaad",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+}
+],
+"wrong": [
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_0.gguf@4b090ceaad",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_0.gguf@4b090ceaad",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_K_M.gguf@c1f82a567b",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_K_M.gguf@c1f82a567b",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q8_0.gguf@2b9f6a783b",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q8_0.gguf@2b9f6a783b",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-f16.gguf@a4bbabf29b",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-f16.gguf@a4bbabf29b",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-IQ4_NL.gguf@f253c86336",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-IQ4_NL.gguf@f253c86336",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q2_K.gguf@6022276206",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q2_K.gguf@6022276206",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf@4f0c246f12",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf@4f0c246f12",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q8_0.gguf@17f4f76390",
+"build": "b3269",
+"backend": "cpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q8_0.gguf@17f4f76390",
+"build": "b3269",
+"backend": "gpu",
+"failed": true,
+"cause": "file_format",
+"detail": "llama_load_model_from_file: failed to load model",
+"predicted": []
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q4_K_M.gguf@49a6f7c3f5",
+"build": "b10730",
+"backend": "gpu",
+"failed": true,
+"cause": "other",
+"detail": "[1]10.6712,[2]14.1986,[3]nan,",
+"predicted": []
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q4_K_M.gguf@49a6f7c3f5",
+"build": "b9642",
+"backend": "gpu",
+"failed": true,
+"cause": "other",
+"detail": "[1]10.6620,[2]14.2319,[3]nan,",
+"predicted": []
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q8_0.gguf@f225918d5c",
+"build": "b10730",
+"backend": "gpu",
+"failed": true,
+"cause": "other",
+"detail": "[1]10.0409,[2]13.3959,[3]nan,",
+"predicted": []
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q8_0.gguf@f225918d5c",
+"build": "b9642",
+"backend": "gpu",
+"failed": true,
+"cause": "other",
+"detail": "[1]10.0378,[2]13.3902,[3]nan,",
+"predicted": []
+}
+],
+"per_file": [
+{
+"file": "unsloth/Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-F16.gguf@3325f40502",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q8_0.gguf@8d70f1dccd",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf@18727206c5",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q2_K.gguf@20d7c3d07e",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-UD-IQ1_S.gguf@f6b1c82e08",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-1.7B-GGUF/Qwen3-1.7B-BF16.gguf@0c2ffa878b",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-1.7B-GGUF/Qwen3-1.7B-Q8_0.gguf@0c2ffa878b",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-1.7B-GGUF/Qwen3-1.7B-Q4_K_M.gguf@bd59ef4c1c",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-1.7B-GGUF/Qwen3-1.7B-Q2_K.gguf@bd59ef4c1c",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-1.7B-GGUF/Qwen3-1.7B-UD-IQ1_S.gguf@cfa1c6334e",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "ggml-org/gemma-3-1b-it-GGUF/gemma-3-1b-it-f16.gguf@61333bac85",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "ggml-org/gemma-3-1b-it-GGUF/gemma-3-1b-it-Q8_0.gguf@61333bac85",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "ggml-org/gemma-3-1b-it-GGUF/gemma-3-1b-it-Q4_K_M.gguf@61333bac85",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/Qwen2.5-VL-3B-Instruct-f16.gguf@5037fcf163",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/Qwen2.5-VL-3B-Instruct-Q8_0.gguf@5037fcf163",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf@5037fcf163",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "unsloth/Phi-4-mini-instruct-GGUF/Phi-4-mini-instruct.BF16.gguf@78eb92a46f",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/Phi-4-mini-instruct-GGUF/Phi-4-mini-instruct.Q8_0.gguf@78eb92a46f",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/Phi-4-mini-instruct-GGUF/Phi-4-mini-instruct-Q4_K_M.gguf@78eb92a46f",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/Phi-4-mini-instruct-GGUF/Phi-4-mini-instruct-Q2_K.gguf@78eb92a46f",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF/Qwen2.5-VL-7B-Instruct-BF16.gguf@68bb8bc4b7",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF/Qwen2.5-VL-7B-Instruct-Q8_0.gguf@68bb8bc4b7",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF/Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf@dbf5a762c3",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF/Qwen2.5-VL-7B-Instruct-Q2_K.gguf@dbf5a762c3",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF/Qwen2.5-VL-7B-Instruct-UD-IQ1_S.gguf@c53a32e6b8",
+"floor": "b4327",
+"status": "open",
+"last_failing": "b3855",
+"first_working": "b4406",
+"consistent": true
+},
+{
+"file": "unsloth/gemma-3-4b-it-GGUF/gemma-3-4b-it-BF16.gguf@6c4f000f4b",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/gemma-3-4b-it-GGUF/gemma-3-4b-it-Q8_0.gguf@db0db94573",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/gemma-3-4b-it-GGUF/gemma-3-4b-it-Q4_K_M.gguf@5c28c76ebf",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/gemma-3-4b-it-GGUF/gemma-3-4b-it-Q2_K.gguf@5c28c76ebf",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/gemma-3-4b-it-GGUF/gemma-3-4b-it-UD-IQ1_S.gguf@3a679f9c5b",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-8B-Instruct-GGUF/Qwen3-VL-8B-Instruct-BF16.gguf@88e76bb209",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-8B-Instruct-GGUF/Qwen3-VL-8B-Instruct-Q8_0.gguf@eb7a94cabf",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-8B-Instruct-GGUF/Qwen3-VL-8B-Instruct-Q4_K_M.gguf@c211810e62",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-8B-Instruct-GGUF/Qwen3-VL-8B-Instruct-Q2_K.gguf@a1cdc4a426",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-8B-Instruct-GGUF/Qwen3-VL-8B-Instruct-UD-IQ1_S.gguf@f286d6e58f",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-2B-Instruct-GGUF/Qwen3-VL-2B-Instruct-BF16.gguf@a37ea6e5aa",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-2B-Instruct-GGUF/Qwen3-VL-2B-Instruct-Q8_0.gguf@bc3ba86bf5",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-2B-Instruct-GGUF/Qwen3-VL-2B-Instruct-Q4_K_M.gguf@c60e76d825",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-2B-Instruct-GGUF/Qwen3-VL-2B-Instruct-Q2_K.gguf@5ced60a8ed",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3-VL-2B-Instruct-GGUF/Qwen3-VL-2B-Instruct-UD-IQ1_S.gguf@1f5953208b",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q8_0.gguf@17f4f76390",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf@4f0c246f12",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-Q2_K.gguf@6022276206",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/Meta-Llama-3.1-8B-Instruct-IQ4_NL.gguf@f253c86336",
+"floor": "b2221",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Qwen2.5-7B-Instruct-GGUF/Qwen2.5-7B-Instruct-f16.gguf@2735875906",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Qwen2.5-7B-Instruct-GGUF/Qwen2.5-7B-Instruct-Q8_0.gguf@8c236981da",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Qwen2.5-7B-Instruct-GGUF/Qwen2.5-7B-Instruct-Q4_K_M.gguf@8c2fd26a84",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Qwen2.5-7B-Instruct-GGUF/Qwen2.5-7B-Instruct-Q2_K.gguf@0d79ee775c",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Qwen2.5-7B-Instruct-GGUF/Qwen2.5-7B-Instruct-Q4_0.gguf@3c6744e591",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-f16.gguf@a4bbabf29b",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q8_0.gguf@2b9f6a783b",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_K_M.gguf@c1f82a567b",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "bartowski/Llama-3.2-3B-Instruct-GGUF/Llama-3.2-3B-Instruct-Q4_0.gguf@4b090ceaad",
+"floor": "b1087",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": false
+},
+{
+"file": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF/DeepSeek-R1-Distill-Qwen-7B-F16.gguf@a0e93ce680",
+"floor": "b4514",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF/DeepSeek-R1-Distill-Qwen-7B-Q8_0.gguf@dbde95184e",
+"floor": "b4514",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf@e52e395468",
+"floor": "b4514",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF/DeepSeek-R1-Distill-Qwen-7B-Q2_K.gguf@2754bb1bb3",
+"floor": "b4514",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "ggml-org/SmolLM3-3B-GGUF/SmolLM3-f16.gguf@4965cb60b1",
+"floor": "b5847",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "ggml-org/SmolLM3-3B-GGUF/SmolLM3-Q8_0.gguf@4965cb60b1",
+"floor": "b5847",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "ggml-org/SmolLM3-3B-GGUF/SmolLM3-Q4_K_M.gguf@4965cb60b1",
+"floor": "b5847",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "unsloth/GLM-4.6V-Flash-GGUF/GLM-4.6V-Flash-BF16.gguf@d8d66ce228",
+"floor": "b5115",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/GLM-4.6V-Flash-GGUF/GLM-4.6V-Flash-Q8_0.gguf@821c95f5ad",
+"floor": "b5115",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/GLM-4.6V-Flash-GGUF/GLM-4.6V-Flash-Q4_K_M.gguf@be0e7fcb4a",
+"floor": "b5115",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/GLM-4.6V-Flash-GGUF/GLM-4.6V-Flash-Q2_K.gguf@b169b0e2d0",
+"floor": "b5115",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/GLM-4.6V-Flash-GGUF/GLM-4.6V-Flash-UD-IQ1_S.gguf@873f23a356",
+"floor": "b5115",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF/Ministral-3-14B-Reasoning-2512-Q8_0.gguf@9e99e283eb",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF/Ministral-3-14B-Reasoning-2512-Q4_K_M.gguf@389e9514e5",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF/Ministral-3-14B-Reasoning-2512-Q2_K.gguf@e425474320",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF/Ministral-3-14B-Reasoning-2512-UD-IQ1_S.gguf@a261a995a6",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "bartowski/gemma-2-9b-it-GGUF/gemma-2-9b-it-Q8_0-f16.gguf@3bfe6370b3",
+"floor": "b3259",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/gemma-2-9b-it-GGUF/gemma-2-9b-it-Q8_0.gguf@94c181e6f3",
+"floor": "b3259",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/gemma-2-9b-it-GGUF/gemma-2-9b-it-Q4_K_M.gguf@9e6247fc64",
+"floor": "b3259",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/gemma-2-9b-it-GGUF/gemma-2-9b-it-Q2_K.gguf@bb792522fe",
+"floor": "b3259",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/gemma-2-2b-it-GGUF/gemma-2-2b-it-Q8_0.gguf@569f58e117",
+"floor": "b3259",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/gemma-2-2b-it-GGUF/gemma-2-2b-it-Q4_K_M.gguf@76b5050025",
+"floor": "b3259",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-BF16.gguf@c451ab2e66",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q8_0.gguf@2eefb82589",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf@1b83c277dc",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q2_K.gguf@4bb33de7f4",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "unsloth/Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-UD-IQ1_S.gguf@bfce55d06a",
+"floor": "b7216",
+"status": "open",
+"last_failing": "b6908",
+"first_working": "b7739",
+"consistent": true
+},
+{
+"file": "bartowski/microsoft_Phi-4-mini-reasoning-GGUF/microsoft_Phi-4-mini-reasoning-bf16.gguf@5fdeb8944d",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "bartowski/microsoft_Phi-4-mini-reasoning-GGUF/microsoft_Phi-4-mini-reasoning-Q8_0.gguf@316336f1e6",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "bartowski/microsoft_Phi-4-mini-reasoning-GGUF/microsoft_Phi-4-mini-reasoning-Q4_K_M.gguf@13f3992cd9",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "bartowski/microsoft_Phi-4-mini-reasoning-GGUF/microsoft_Phi-4-mini-reasoning-Q2_K.gguf@75eaffd407",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "bartowski/microsoft_Phi-4-mini-reasoning-GGUF/microsoft_Phi-4-mini-reasoning-IQ4_NL.gguf@f17a5fc6e1",
+"floor": "b4792",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-9B-GGUF/Qwen3.5-9B-BF16.gguf@10ea75b813",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-9B-GGUF/Qwen3.5-9B-Q8_0.gguf@35708cb3ec",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf@99a1b21855",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-9B-GGUF/Qwen3.5-9B-UD-IQ2_M.gguf@b99dac310e",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-9B-GGUF/Qwen3.5-9B-IQ4_NL.gguf@75452f2b43",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-4B-GGUF/Qwen3.5-4B-BF16.gguf@b5044a21d7",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-4B-GGUF/Qwen3.5-4B-Q8_0.gguf@bd31bd8cda",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-4B-GGUF/Qwen3.5-4B-Q4_K_M.gguf@720bb031aa",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-4B-GGUF/Qwen3.5-4B-UD-IQ2_M.gguf@5f544fe96e",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "unsloth/Qwen3.5-4B-GGUF/Qwen3.5-4B-IQ4_NL.gguf@57b27af253",
+"floor": "b7990",
+"status": "open",
+"last_failing": "b7739",
+"first_working": "b8607",
+"consistent": true
+},
+{
+"file": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF/LiquidAI_LFM2.5-1.2B-Instruct-bf16.gguf@754d8f1865",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF/LiquidAI_LFM2.5-1.2B-Instruct-Q8_0.gguf@ec60f10138",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF/LiquidAI_LFM2.5-1.2B-Instruct-Q4_K_M.gguf@7264038ebc",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF/LiquidAI_LFM2.5-1.2B-Instruct-Q2_K.gguf@e60538ca71",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF/LiquidAI_LFM2.5-1.2B-Instruct-IQ4_NL.gguf@5931d34252",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-BF16.gguf@c0215e3517",
+"floor": "b6315",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q8_0.gguf@1f34a820af",
+"floor": "b6315",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf@648e6c5487",
+"floor": "b6315",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-UD-IQ2_M.gguf@7645e5ad42",
+"floor": "b6315",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-IQ4_NL.gguf@bf6da0e04a",
+"floor": "b6315",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/medgemma-1.5-4b-it-GGUF/medgemma-1.5-4b-it-BF16.gguf@18ae77f140",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/medgemma-1.5-4b-it-GGUF/medgemma-1.5-4b-it-Q8_0.gguf@8e96ee2378",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/medgemma-1.5-4b-it-GGUF/medgemma-1.5-4b-it-Q4_K_M.gguf@f2b0c97fc2",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/medgemma-1.5-4b-it-GGUF/medgemma-1.5-4b-it-Q2_K.gguf@75f5a0f3c4",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/medgemma-1.5-4b-it-GGUF/medgemma-1.5-4b-it-UD-IQ1_S.gguf@9b69d92faa",
+"floor": "b4875",
+"status": "open",
+"last_failing": "b4406",
+"first_working": "b4891",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-VL-3B-GGUF/LFM2.5-VL-3B-BF16.gguf@22f0637145",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-VL-3B-GGUF/LFM2.5-VL-3B-Q8_0.gguf@1c8676c50c",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-VL-3B-GGUF/LFM2.5-VL-3B-Q4_K_M.gguf@ebd66942c3",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-VL-3B-GGUF/LFM2.5-VL-3B-UD-IQ2_M.gguf@bad28d415b",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-VL-3B-GGUF/LFM2.5-VL-3B-IQ4_NL.gguf@a945d3d208",
+"floor": "b5873",
+"status": "open",
+"last_failing": "b5559",
+"first_working": "b6173",
+"consistent": true
+},
+{
+"file": "bartowski/LFM3-1.7B-GGUF/LFM3-1.7B-bf16.gguf@c24ff5057f",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/LFM3-1.7B-GGUF/LFM3-1.7B-Q8_0.gguf@5a29de2897",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/LFM3-1.7B-GGUF/LFM3-1.7B-Q4_K_M.gguf@a955a7537d",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/LFM3-1.7B-GGUF/LFM3-1.7B-Q2_K.gguf@39f7f5dc1a",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/LFM3-1.7B-GGUF/LFM3-1.7B-IQ4_NL.gguf@0346f0141e",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-BF16.gguf@cbab5cad20",
+"floor": "b6709",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-Q8_0.gguf@e88d069b02",
+"floor": "b6709",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-UD-Q4_K_M.gguf@9d7d98eb7a",
+"floor": "b6709",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-UD-IQ2_M.gguf@6f552da61f",
+"floor": "b6709",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "unsloth/LFM2.5-8B-A1B-GGUF/LFM2.5-8B-A1B-MXFP4_MOE.gguf@77121ab27d",
+"floor": "b6709",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "lmstudio-community/LFM3-VL-2B-GGUF/LFM3-VL-2B-Q8_0.gguf@d9e17dbb04",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "lmstudio-community/LFM3-VL-2B-GGUF/LFM3-VL-2B-Q4_K_M.gguf@7be926d14d",
+"floor": "b11938",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Ling-3.0-tiny-GGUF/Ling-3.0-tiny-bf16.gguf@1fe3869ac8",
+"floor": "b10470",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Ling-3.0-tiny-GGUF/Ling-3.0-tiny-Q8_0.gguf@48b7e6a36b",
+"floor": "b10470",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Ling-3.0-tiny-GGUF/Ling-3.0-tiny-Q4_K_M.gguf@0ecd32339e",
+"floor": "b10470",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Ling-3.0-tiny-GGUF/Ling-3.0-tiny-Q2_K.gguf@606735ad40",
+"floor": "b10470",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Ling-3.0-tiny-GGUF/Ling-3.0-tiny-IQ4_NL.gguf@910fe46d78",
+"floor": "b10470",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/ibm-granite_granite-4.1-3b-GGUF/ibm-granite_granite-4.1-3b-bf16.gguf@b5d04ecb6e",
+"floor": "b6692",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/ibm-granite_granite-4.1-3b-GGUF/ibm-granite_granite-4.1-3b-Q8_0.gguf@6afb109b6d",
+"floor": "b6692",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/ibm-granite_granite-4.1-3b-GGUF/ibm-granite_granite-4.1-3b-Q4_K_M.gguf@7a94362334",
+"floor": "b6692",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/ibm-granite_granite-4.1-3b-GGUF/ibm-granite_granite-4.1-3b-Q2_K.gguf@4f72c776f1",
+"floor": "b6692",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/ibm-granite_granite-4.1-3b-GGUF/ibm-granite_granite-4.1-3b-IQ4_NL.gguf@3ef1a183dd",
+"floor": "b6692",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/Nanbeige_Nanbeige4.2-3B-GGUF/Nanbeige_Nanbeige4.2-3B-bf16.gguf@5be6b86e67",
+"floor": "b10153",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Nanbeige_Nanbeige4.2-3B-GGUF/Nanbeige_Nanbeige4.2-3B-Q8_0.gguf@b4ba314c44",
+"floor": "b10153",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Nanbeige_Nanbeige4.2-3B-GGUF/Nanbeige_Nanbeige4.2-3B-Q4_K_M.gguf@210b0d6d6c",
+"floor": "b10153",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Nanbeige_Nanbeige4.2-3B-GGUF/Nanbeige_Nanbeige4.2-3B-Q2_K.gguf@f03834e08a",
+"floor": "b10153",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "bartowski/Nanbeige_Nanbeige4.2-3B-GGUF/Nanbeige_Nanbeige4.2-3B-IQ4_NL.gguf@2a99dc953a",
+"floor": "b10153",
+"status": "open",
+"last_failing": "b9642",
+"first_working": "b10730",
+"consistent": true
+},
+{
+"file": "unsloth/granite-4.1-8b-GGUF/granite-4.1-8b-BF16.gguf@6f9671f73e",
+"floor": "b3774",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": true
+},
+{
+"file": "unsloth/granite-4.1-8b-GGUF/granite-4.1-8b-Q8_0.gguf@107b18ec1f",
+"floor": "b3774",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": true
+},
+{
+"file": "unsloth/granite-4.1-8b-GGUF/granite-4.1-8b-Q4_K_M.gguf@2b2048618c",
+"floor": "b3774",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": true
+},
+{
+"file": "unsloth/granite-4.1-8b-GGUF/granite-4.1-8b-UD-IQ2_M.gguf@36b36b0abb",
+"floor": "b3774",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": true
+},
+{
+"file": "unsloth/granite-4.1-8b-GGUF/granite-4.1-8b-IQ4_NL.gguf@98c7303c35",
+"floor": "b3774",
+"status": "open",
+"last_failing": "b3269",
+"first_working": "b3855",
+"consistent": true
+},
+{
+"file": "bartowski/MiniCPM5-2B-GGUF/MiniCPM5-2B-bf16.gguf@4863448663",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/MiniCPM5-2B-GGUF/MiniCPM5-2B-Q8_0.gguf@7d4415756c",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/MiniCPM5-2B-GGUF/MiniCPM5-2B-Q4_K_M.gguf@4f4abc910f",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/MiniCPM5-2B-GGUF/MiniCPM5-2B-Q2_K.gguf@40858dacea",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/MiniCPM5-2B-GGUF/MiniCPM5-2B-IQ4_NL.gguf@b4f0a4e753",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-bf16.gguf@44557d0236",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q8_0.gguf@0e3db92c91",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf@ebc77448b0",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q2_K.gguf@6724e3598a",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-IQ4_NL.gguf@e6623ae57a",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q8_0.gguf@f225918d5c",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q4_K_M.gguf@49a6f7c3f5",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-Q2_K.gguf@157a087513",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF/Mellum2.1-12B-A2.5B-Instruct-IQ4_NL.gguf@bb516057f0",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "ggml-org/Mage-VL-Cowork-GGUF/Mage-VL-Cowork-BF16.gguf@bd54c17504",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "ggml-org/Mage-VL-Cowork-GGUF/Mage-VL-Cowork-Q8_0.gguf@bd54c17504",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "ggml-org/Mage-VL-Cowork-GGUF/Mage-VL-Cowork-Q4_K_M.gguf@bd54c17504",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-7B-GGUF/K2-Horizon-7B-bf16.gguf@ec9f420102",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-7B-GGUF/K2-Horizon-7B-Q8_0.gguf@62a855835b",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-7B-GGUF/K2-Horizon-7B-Q4_K_M.gguf@fb2ac457be",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-7B-GGUF/K2-Horizon-7B-Q2_K.gguf@b141a4f8b7",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-7B-GGUF/K2-Horizon-7B-IQ4_NL.gguf@f1d6fa0743",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF/Mellum2.1-12B-A2.5B-Thinking-Q8_0.gguf@185fcb6bf5",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF/Mellum2.1-12B-A2.5B-Thinking-Q4_K_M.gguf@dfa395fe25",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF/Mellum2.1-12B-A2.5B-Thinking-Q2_K.gguf@2014550e91",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF/Mellum2.1-12B-A2.5B-Thinking-IQ4_NL.gguf@5c527ca827",
+"floor": "b9482",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-3.7B-GGUF/K2-Horizon-3.7B-bf16.gguf@63b8984965",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-3.7B-GGUF/K2-Horizon-3.7B-Q8_0.gguf@fc646eb0b7",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-3.7B-GGUF/K2-Horizon-3.7B-Q4_K_M.gguf@86aa7a1ca9",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-3.7B-GGUF/K2-Horizon-3.7B-Q2_K.gguf@3da33162a0",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/K2-Horizon-3.7B-GGUF/K2-Horizon-3.7B-IQ4_NL.gguf@87380f02ad",
+"floor": "b11454",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-1.7B-GGUF/Spark-X2.6-1.7B-bf16.gguf@e67cd71d45",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-1.7B-GGUF/Spark-X2.6-1.7B-Q8_0.gguf@773cff66e1",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-1.7B-GGUF/Spark-X2.6-1.7B-Q4_K_M.gguf@c6252cc1ef",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-1.7B-GGUF/Spark-X2.6-1.7B-Q2_K.gguf@ffa5f2892f",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/Spark-X2.6-1.7B-GGUF/Spark-X2.6-1.7B-IQ4_NL.gguf@3dbff3eea0",
+"floor": "b10828",
+"status": "open",
+"last_failing": "b10730",
+"first_working": "b12885",
+"consistent": true
+},
+{
+"file": "bartowski/ai9stars_G9v3-3B-GGUF/ai9stars_G9v3-3B-bf16.gguf@78b4414f5b",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/ai9stars_G9v3-3B-GGUF/ai9stars_G9v3-3B-Q8_0.gguf@ec6711dc84",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/ai9stars_G9v3-3B-GGUF/ai9stars_G9v3-3B-Q4_K_M.gguf@db119dd546",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/ai9stars_G9v3-3B-GGUF/ai9stars_G9v3-3B-Q2_K.gguf@15a5857598",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/ai9stars_G9v3-3B-GGUF/ai9stars_G9v3-3B-IQ4_NL.gguf@5b37f760ca",
+"floor": "b9354",
+"status": "open",
+"last_failing": "b8607",
+"first_working": "b9642",
+"consistent": true
+},
+{
+"file": "bartowski/prism-ml_Bonsai-8B-unpacked-GGUF/prism-ml_Bonsai-8B-unpacked-bf16.gguf@ddb9332754",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "bartowski/prism-ml_Bonsai-8B-unpacked-GGUF/prism-ml_Bonsai-8B-unpacked-Q8_0.gguf@6e25f18b61",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "bartowski/prism-ml_Bonsai-8B-unpacked-GGUF/prism-ml_Bonsai-8B-unpacked-Q4_K_M.gguf@6a25a79aff",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "bartowski/prism-ml_Bonsai-8B-unpacked-GGUF/prism-ml_Bonsai-8B-unpacked-Q2_K.gguf@5257a67600",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "bartowski/prism-ml_Bonsai-8B-unpacked-GGUF/prism-ml_Bonsai-8B-unpacked-IQ4_NL.gguf@21d22fb50b",
+"floor": "b5092",
+"status": "open",
+"last_failing": "b4891",
+"first_working": "b5559",
+"consistent": true
+},
+{
+"file": "bartowski/finerich_8B-GGUF/finerich_8B-bf16.gguf@b339e2a3bf",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/finerich_8B-GGUF/finerich_8B-Q8_0.gguf@5c37d683fc",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/finerich_8B-GGUF/finerich_8B-Q4_K_M.gguf@fdf7d0e7b5",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/finerich_8B-GGUF/finerich_8B-Q2_K.gguf@0f4f4800c0",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/finerich_8B-GGUF/finerich_8B-IQ4_NL.gguf@ee3662ba7f",
+"floor": "b6887",
+"status": "open",
+"last_failing": "b6173",
+"first_working": "b6908",
+"consistent": true
+},
+{
+"file": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF/Saathimed_AxonMed-7B-Flash-bf16.gguf@b17e32e803",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF/Saathimed_AxonMed-7B-Flash-Q8_0.gguf@baadeb50d6",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF/Saathimed_AxonMed-7B-Flash-Q4_K_M.gguf@fb412b06b4",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF/Saathimed_AxonMed-7B-Flash-Q2_K.gguf@f2257d03ce",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+},
+{
+"file": "bartowski/Saathimed_AxonMed-7B-Flash-GGUF/Saathimed_AxonMed-7B-Flash-IQ4_NL.gguf@4a8d0039a9",
+"floor": "b2813",
+"status": "open",
+"last_failing": null,
+"first_working": "b3269",
+"consistent": true
+}
+]
+}

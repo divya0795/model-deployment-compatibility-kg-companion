@@ -1,0 +1,56 @@
+{
+ "executions": {
+  "loads": 2436,
+  "fail": 1146,
+  "six: refused": 1146,
+  "six: refused but loads": 0,
+  "six: accepted but fails": 0,
+  "both: refused": 1146,
+  "both: refused but loads": 0,
+  "both: accepted but fails": 0,
+  "both: accepted but fails, part of a split file": 0
+ },
+ "boundary_six": {
+  "loads": 403,
+  "fail": 237,
+  "six: refused": 212,
+  "six: refused but loads": 0,
+  "six: accepted but fails": 25,
+  "both: refused": 229,
+  "both: refused but loads": 0,
+  "both: accepted but fails": 8,
+  "both: accepted but fails, part of a split file": 6,
+  "demand missing tensor": 5,
+  "demand check": 4,
+  "demand tensor shape": 4,
+  "demand missing key": 3,
+  "demand key type": 1
+ },
+ "boundary_regress": {
+  "loads": 12,
+  "fail": 6,
+  "six: refused": 6,
+  "six: refused but loads": 0,
+  "six: accepted but fails": 0,
+  "both: refused": 6,
+  "both: refused but loads": 0,
+  "both: accepted but fails": 0,
+  "both: accepted but fails, part of a split file": 0
+ },
+ "census_check": {
+  "loads": 598,
+  "fail": 186,
+  "six: refused": 151,
+  "six: refused but loads": 0,
+  "six: accepted but fails": 35,
+  "both: refused": 162,
+  "both: refused but loads": 0,
+  "both: accepted but fails": 24,
+  "both: accepted but fails, part of a split file": 22,
+  "demand missing tensor": 6,
+  "demand check": 1,
+  "demand key type": 1,
+  "demand tensor shape": 1,
+  "demand missing key": 2
+ }
+}

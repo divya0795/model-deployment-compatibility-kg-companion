@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this companion archive, please cite the manuscript referenced under preferred-citation."
-title: "Companion archive for: Will It Run? A Compatibility Knowledge Graph for Deploying Open-Weight Language Models"
+title: "Companion archive for: The Missing Version Constraint: Inferring Which Releases Can Load a Model File"
 type: dataset
 license: CC-BY-4.0
 repository-code: "https://github.com/divya0795/model-deployment-compatibility-kg-companion"
@@ -11,6 +11,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25680041"
     description: "Version DOI on Zenodo for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25681251"
+    description: "Version DOI on Zenodo for v1.0.2"
 authors:
   - family-names: Chukkapalli
     given-names: Divya
@@ -22,11 +25,11 @@ authors:
     affiliation: "Microsoft Corporation, Seattle, WA, USA"
 preferred-citation:
   type: article
-  title: "Will It Run? A Compatibility Knowledge Graph for Deploying Open-Weight Language Models"
+  title: "The Missing Version Constraint: Inferring Which Releases Can Load a Model File"
   authors:
     - family-names: Chukkapalli
       given-names: Divya
     - family-names: Avula
       given-names: Thejesh
   year: 2026
-  journal: "International Journal of Software Engineering and Knowledge Engineering (submitted)"
+  journal: "Journal of Systems and Software (in preparation)"

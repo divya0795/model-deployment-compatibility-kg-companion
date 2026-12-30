@@ -1,0 +1,754 @@
+{
+ "llama.cpp": {
+  "random": {
+   "files": 2857,
+   "no_release_of_the_day_loads": 145,
+   "right": {
+    "names": [
+     1968,
+     68.9
+    ],
+    "names and tensors": [
+     2548,
+     89.2
+    ],
+    "names, tensors and demands seen before": [
+     2821,
+     98.7
+    ]
+   },
+   "need_a_demand": 309,
+   "need_a_demand_not_seen_before": 36,
+   "thinned": {
+    "1/2": {
+     "not_seen_before_mean": 48.1,
+     "lowest": 42,
+     "highest": 56
+    },
+    "1/4": {
+     "not_seen_before_mean": 63.2,
+     "lowest": 50,
+     "highest": 87
+    }
+   },
+   "cases": [
+    [
+     "('bloom', 'missing tensor', 'output.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('nanbeige', 'tensor shape', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('nemotron_h_moe', 'tensor shape', 'blk.#.ffn_gate_inp.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('llama4', 'check', 'assertion hparams.n_moe_layer_step > # && Llama # requires n_moe_layer_step > #')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen4exp', 'check', 'std::runtime_error ( cannot find tokenizer merges in model file\\\\n )')",
+     "none",
+     1
+    ],
+    [
+     "('llama', 'check', 'std::runtime_error ( cannot find tokenizer scores in model file\\\\n )')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen35', 'missing tensor', 'blk.#.attn_norm.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('chatglm', 'missing tensor', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('bert', 'missing key', 'bert.pooling_type')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'missing key', 'general.name')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'missing tensor', 'output.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('inkling2_loop', 'missing tensor', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('qwen4exp', 'missing tensor', 'blk.#.ffn_down_exps.weight')",
+     "none",
+     1
+    ],
+    [
+     "('qwen35moe', 'missing tensor', 'blk.#.attn_norm.weight')",
+     "none",
+     1
+    ],
+    [
+     "('llama', 'check', 'std::runtime_error ( cannot find tokenizer merges in model file\\\\n )')",
+     "none",
+     1
+    ],
+    [
+     "('exaone', 'missing tensor', 'output.weight')",
+     "none",
+     1
+    ],
+    [
+     "('internlm2', 'tensor shape', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('llama', 'check', 'assertion hparams.n_expert <= LLAMA_MAX_EXPERTS')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'tensor shape', 'rope_freqs.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen3moe', 'missing tensor', 'output.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'tensor shape', 'blk.#.attn_q.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen2moe', 'tensor shape', 'blk.#.ffn_gate_exps.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'tensor shape', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('gpt2', 'missing tensor', 'output.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'tensor shape', 'output.weight')",
+     "none",
+     1
+    ],
+    [
+     "('bert', 'missing tensor', 'token_types.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('starcoder', 'missing tensor', 'output.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('bert', 'missing key', 'general.name')",
+     "floor",
+     1
+    ],
+    [
+     "('bert', 'tensor shape', 'cls.output.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('olmo2', 'tensor shape', 'blk.#.attn_k_norm.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'missing key', 'llama.attention.layer_norm_rms_epsilon')",
+     "none",
+     1
+    ],
+    [
+     "('falcon', 'check', 'std::runtime_error ( cannot find tokenizer scores in model file\\\\n )')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen35', 'missing key', 'qwen#.rope.dimension_sections')",
+     "none",
+     1
+    ],
+    [
+     "('llama', 'missing tensor', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('qwen3', 'missing tensor', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('llama', 'missing key', 'llama.context_length')",
+     "none",
+     1
+    ]
+   ],
+   "ageing": [
+    {
+     "day": "2025-01-01",
+     "releases_then": 2197,
+     "files": 1970,
+     "name_or_tensor_unknown_then": 912,
+     "right": {
+      "names": [
+       620,
+       31.5
+      ],
+      "names and tensors": [
+       902,
+       45.8
+      ],
+      "names, tensors and demands seen before": [
+       1026,
+       52.1
+      ]
+     }
+    },
+    {
+     "day": "2025-07-01",
+     "releases_then": 3178,
+     "files": 1307,
+     "name_or_tensor_unknown_then": 584,
+     "right": {
+      "names": [
+       519,
+       39.7
+      ],
+      "names and tensors": [
+       637,
+       48.7
+      ],
+      "names, tensors and demands seen before": [
+       714,
+       54.6
+      ]
+     }
+    },
+    {
+     "day": "2026-01-01",
+     "releases_then": 4474,
+     "files": 970,
+     "name_or_tensor_unknown_then": 453,
+     "right": {
+      "names": [
+       388,
+       40.0
+      ],
+      "names and tensors": [
+       470,
+       48.5
+      ],
+      "names, tensors and demands seen before": [
+       512,
+       52.8
+      ]
+     }
+    },
+    {
+     "day": "2026-07-01",
+     "releases_then": 6010,
+     "files": 543,
+     "name_or_tensor_unknown_then": 116,
+     "right": {
+      "names": [
+       293,
+       54.0
+      ],
+      "names and tensors": [
+       398,
+       73.3
+      ],
+      "names, tensors and demands seen before": [
+       416,
+       76.6
+      ]
+     }
+    }
+   ]
+  },
+  "top": {
+   "files": 478,
+   "no_release_of_the_day_loads": 153,
+   "right": {
+    "names": [
+     360,
+     75.3
+    ],
+    "names and tensors": [
+     452,
+     94.6
+    ],
+    "names, tensors and demands seen before": [
+     466,
+     97.5
+    ]
+   },
+   "need_a_demand": 26,
+   "need_a_demand_not_seen_before": 12,
+   "thinned": {
+    "1/2": {
+     "not_seen_before_mean": 14.15,
+     "lowest": 12,
+     "highest": 17
+    },
+    "1/4": {
+     "not_seen_before_mean": 16.5,
+     "lowest": 13,
+     "highest": 20
+    }
+   },
+   "cases": [
+    [
+     "('bert', 'missing key', 'bert.pooling_layer')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen4exp', 'missing key', 'qwen#exp.context_length')",
+     "none",
+     1
+    ],
+    [
+     "('deepseek2', 'missing key', 'deepseek#.attention.q_lora_rank')",
+     "floor",
+     1
+    ],
+    [
+     "('dflash', 'missing tensor', 'output_hc_fn.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('nemotron_h_moe', 'tensor shape', 'blk.#.ffn_down_exps.weight')",
+     "none",
+     1
+    ],
+    [
+     "('qwen4exp', 'missing tensor', 'per_layer_token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('qwen4exp', 'missing key', 'tokenizer.ggml.model')",
+     "none",
+     1
+    ],
+    [
+     "('gemma4', 'missing tensor', 'blk.#.attn_k.weight')",
+     "floor",
+     1
+    ],
+    [
+     "('dflash', 'missing key', 'tokenizer.ggml.model')",
+     "none",
+     1
+    ],
+    [
+     "('kimi-k3', 'missing tensor', 'token_embd.weight')",
+     "none",
+     1
+    ],
+    [
+     "('nomic-bert', 'missing key', 'nomic-bert.pooling_layer')",
+     "none",
+     1
+    ],
+    [
+     "('deepseek2', 'missing key', 'deepseek#.rope.scaling.yarn_log_multiplier')",
+     "floor",
+     1
+    ]
+   ],
+   "ageing": [
+    {
+     "day": "2025-01-01",
+     "releases_then": 2197,
+     "files": 366,
+     "name_or_tensor_unknown_then": 355,
+     "right": {
+      "names": [
+       9,
+       2.5
+      ],
+      "names and tensors": [
+       10,
+       2.7
+      ],
+      "names, tensors and demands seen before": [
+       10,
+       2.7
+      ]
+     }
+    },
+    {
+     "day": "2025-07-01",
+     "releases_then": 3178,
+     "files": 341,
+     "name_or_tensor_unknown_then": 329,
+     "right": {
+      "names": [
+       9,
+       2.6
+      ],
+      "names and tensors": [
+       9,
+       2.6
+      ],
+      "names, tensors and demands seen before": [
+       9,
+       2.6
+      ]
+     }
+    },
+    {
+     "day": "2026-01-01",
+     "releases_then": 4474,
+     "files": 321,
+     "name_or_tensor_unknown_then": 288,
+     "right": {
+      "names": [
+       19,
+       5.9
+      ],
+      "names and tensors": [
+       30,
+       9.3
+      ],
+      "names, tensors and demands seen before": [
+       30,
+       9.3
+      ]
+     }
+    },
+    {
+     "day": "2026-07-01",
+     "releases_then": 6010,
+     "files": 244,
+     "name_or_tensor_unknown_then": 123,
+     "right": {
+      "names": [
+       51,
+       20.9
+      ],
+      "names and tensors": [
+       114,
+       46.7
+      ],
+      "names, tensors and demands seen before": [
+       115,
+       47.1
+      ]
+     }
+    }
+   ]
+  },
+  "checks": {
+   "distinct": 61,
+   "seen_in_one_file_only": 32,
+   "median_days_from_first_to_second_file": 2.8
+  }
+ },
+ "transformers": {
+  "random": {
+   "files": 1979,
+   "no_release_of_the_day_loads": 43,
+   "right": {
+    "names": [
+     1967,
+     99.4
+    ],
+    "names and tensors": [
+     1967,
+     99.4
+    ],
+    "names, tensors and demands seen before": [
+     1972,
+     99.6
+    ]
+   },
+   "need_a_demand": 12,
+   "need_a_demand_not_seen_before": 7,
+   "thinned": {
+    "1/2": {
+     "not_seen_before_mean": 9.15,
+     "lowest": 7,
+     "highest": 11
+    },
+    "1/4": {
+     "not_seen_before_mean": 10.45,
+     "lowest": 8,
+     "highest": 12
+    }
+   },
+   "cases": [
+    [
+     "('qwen3_omni_moe', 'AttributeError', 'return super().__getattribute__(key)')",
+     "floor",
+     1
+    ],
+    [
+     "('gemma4_text', 'AmbiguousGlobalPerLayerAttributeError', 'raise AmbiguousGlobalPerLayerAttributeError(')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'ValueError', 'raise ValueError(f\"`rope_scaling`\\'s factor field must be a float >= 1, got {factor}\")')",
+     "floor",
+     1
+    ],
+    [
+     "('detr', 'TypeError', 'return json.dumps(config_dict, indent=2, sort_keys=True) + \"\\\\n\"')",
+     "floor",
+     1
+    ],
+    [
+     "('llama', 'ValueError', 'raise ValueError(')",
+     "floor",
+     1
+    ],
+    [
+     "('qwen3', 'ValueError', 'raise ValueError(')",
+     "none",
+     1
+    ],
+    [
+     "('gemma4', 'AmbiguousGlobalPerLayerAttributeError', 'raise AmbiguousGlobalPerLayerAttributeError(')",
+     "floor",
+     1
+    ]
+   ],
+   "ageing": [
+    {
+     "day": "2025-01-01",
+     "releases_then": 132,
+     "files": 906,
+     "name_or_tensor_unknown_then": 259,
+     "right": {
+      "names": [
+       640,
+       70.6
+      ],
+      "names and tensors": [
+       640,
+       70.6
+      ],
+      "names, tensors and demands seen before": [
+       642,
+       70.9
+      ]
+     }
+    },
+    {
+     "day": "2025-07-01",
+     "releases_then": 150,
+     "files": 615,
+     "name_or_tensor_unknown_then": 98,
+     "right": {
+      "names": [
+       513,
+       83.4
+      ],
+      "names and tensors": [
+       513,
+       83.4
+      ],
+      "names, tensors and demands seen before": [
+       515,
+       83.7
+      ]
+     }
+    },
+    {
+     "day": "2026-01-01",
+     "releases_then": 165,
+     "files": 400,
+     "name_or_tensor_unknown_then": 73,
+     "right": {
+      "names": [
+       323,
+       80.8
+      ],
+      "names and tensors": [
+       323,
+       80.8
+      ],
+      "names, tensors and demands seen before": [
+       324,
+       81.0
+      ]
+     }
+    },
+    {
+     "day": "2026-07-01",
+     "releases_then": 190,
+     "files": 190,
+     "name_or_tensor_unknown_then": 12,
+     "right": {
+      "names": [
+       172,
+       90.5
+      ],
+      "names and tensors": [
+       172,
+       90.5
+      ],
+      "names, tensors and demands seen before": [
+       172,
+       90.5
+      ]
+     }
+    }
+   ]
+  },
+  "top": {
+   "files": 373,
+   "no_release_of_the_day_loads": 75,
+   "right": {
+    "names": [
+     373,
+     100.0
+    ],
+    "names and tensors": [
+     373,
+     100.0
+    ],
+    "names, tensors and demands seen before": [
+     373,
+     100.0
+    ]
+   },
+   "need_a_demand": 0,
+   "need_a_demand_not_seen_before": 0,
+   "thinned": {
+    "1/2": {
+     "not_seen_before_mean": 0,
+     "lowest": 0,
+     "highest": 0
+    },
+    "1/4": {
+     "not_seen_before_mean": 0,
+     "lowest": 0,
+     "highest": 0
+    }
+   },
+   "cases": [],
+   "ageing": [
+    {
+     "day": "2025-01-01",
+     "releases_then": 132,
+     "files": 145,
+     "name_or_tensor_unknown_then": 134,
+     "right": {
+      "names": [
+       11,
+       7.6
+      ],
+      "names and tensors": [
+       11,
+       7.6
+      ],
+      "names, tensors and demands seen before": [
+       11,
+       7.6
+      ]
+     }
+    },
+    {
+     "day": "2025-07-01",
+     "releases_then": 150,
+     "files": 104,
+     "name_or_tensor_unknown_then": 90,
+     "right": {
+      "names": [
+       13,
+       12.5
+      ],
+      "names and tensors": [
+       13,
+       12.5
+      ],
+      "names, tensors and demands seen before": [
+       13,
+       12.5
+      ]
+     }
+    },
+    {
+     "day": "2026-01-01",
+     "releases_then": 165,
+     "files": 83,
+     "name_or_tensor_unknown_then": 75,
+     "right": {
+      "names": [
+       7,
+       8.4
+      ],
+      "names and tensors": [
+       7,
+       8.4
+      ],
+      "names, tensors and demands seen before": [
+       7,
+       8.4
+      ]
+     }
+    },
+    {
+     "day": "2026-07-01",
+     "releases_then": 190,
+     "files": 34,
+     "name_or_tensor_unknown_then": 15,
+     "right": {
+      "names": [
+       19,
+       55.9
+      ],
+      "names and tensors": [
+       19,
+       55.9
+      ],
+      "names, tensors and demands seen before": [
+       19,
+       55.9
+      ]
+     }
+    }
+   ]
+  },
+  "checks": {
+   "distinct": 24,
+   "seen_in_one_file_only": 16,
+   "median_days_from_first_to_second_file": 0.0
+  }
+ }
+}

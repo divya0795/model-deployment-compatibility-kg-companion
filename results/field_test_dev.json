@@ -1,0 +1,257 @@
+{
+ "counts": {
+  "issues": 2938,
+  "with a model dump": 687,
+  "usable": 541,
+  "hash not upstream": 34,
+  "no build": 50,
+  "outcome undetermined": 58,
+  "ambiguous build": 1,
+  "not a release": 3
+ },
+ "outcomes": {
+  "loaded": 496,
+  "other_failure": 37,
+  "contract": 8
+ },
+ "kinds": {
+  "arch": 5,
+  "pre": 3
+ },
+ "architectures": 57,
+ "contract": {
+  "tp": 8,
+  "fn": 0,
+  "fp": 3,
+  "tn": 530,
+  "n": 541,
+  "accuracy": 0.9944547134935305,
+  "sensitivity": 1.0,
+  "specificity": 0.9943714821763602,
+  "balanced": 0.9971857410881801,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9839357429718876,
+    1.0
+   ],
+   "sensitivity": [
+    1.0,
+    1.0
+   ],
+   "specificity": [
+    0.9836734693877551,
+    1.0
+   ],
+   "balanced": [
+    0.9918367346938776,
+    1.0
+   ]
+  }
+ },
+ "documented": {
+  "tp": 0,
+  "fn": 8,
+  "fp": 49,
+  "tn": 484,
+  "n": 541,
+  "accuracy": 0.8946395563770795,
+  "sensitivity": 0.0,
+  "specificity": 0.9080675422138836,
+  "balanced": 0.4540337711069418,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.7205387205387206,
+    0.9598603839441536
+   ],
+   "sensitivity": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    0.7384615384615385,
+    0.9715909090909091
+   ],
+   "balanced": [
+    0.36923076923076925,
+    0.48579545454545453
+   ]
+  }
+ },
+ "always": {
+  "tp": 0,
+  "fn": 8,
+  "fp": 0,
+  "tn": 533,
+  "n": 541,
+  "accuracy": 0.9852125693160814,
+  "sensitivity": 0.0,
+  "specificity": 1.0,
+  "balanced": 0.5,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9657534246575342,
+    0.9952830188679245
+   ],
+   "sensitivity": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    1.0
+   ],
+   "balanced": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "compatible_but_other_failure": [
+  37,
+  530
+ ],
+ "by_backend": {
+  "cuda": {
+   "tp": 2,
+   "fn": 0,
+   "fp": 0,
+   "tn": 248,
+   "n": 250,
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0,
+   "balanced": 1.0,
+   "has_both": true
+  },
+  "metal": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 62,
+   "n": 62,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "none named": {
+   "tp": 6,
+   "fn": 0,
+   "fp": 2,
+   "tn": 98,
+   "n": 106,
+   "accuracy": 0.9811320754716981,
+   "sensitivity": 1.0,
+   "specificity": 0.98,
+   "balanced": 0.99,
+   "has_both": true
+  },
+  "rocm": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 10,
+   "n": 10,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "sycl": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 24,
+   "n": 24,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "vulkan": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 1,
+   "tn": 88,
+   "n": 89,
+   "accuracy": 0.9887640449438202,
+   "sensitivity": 0.0,
+   "specificity": 0.9887640449438202,
+   "balanced": 0.4943820224719101,
+   "has_both": false
+  }
+ },
+ "disagreements": [
+  {
+   "issue": 7939,
+   "build": 3148,
+   "hash": "e65bbf60",
+   "needs": {
+    "arch": "qwen2",
+    "tok": "gpt2",
+    "pre": "codeqwen",
+    "types": [
+     "F32",
+     "Q4_0",
+     "Q6_K"
+    ],
+    "version": 3
+   },
+   "outcome": "loaded",
+   "error": null,
+   "predicted": [
+    "pre"
+   ]
+  },
+  {
+   "issue": 8250,
+   "build": 3281,
+   "hash": "023b8807",
+   "needs": {
+    "arch": "codeshell",
+    "tok": "gpt2",
+    "pre": "codeshell",
+    "types": [
+     "F16",
+     "F32"
+    ],
+    "version": 3
+   },
+   "outcome": "loaded",
+   "error": null,
+   "predicted": [
+    "pre"
+   ]
+  },
+  {
+   "issue": 15547,
+   "build": 6246,
+   "hash": "b1ab9182",
+   "needs": {
+    "arch": "seed_oss",
+    "tok": "gpt2",
+    "pre": "seed-coder",
+    "types": [
+     "F32",
+     "Q6_K"
+    ],
+    "version": 3
+   },
+   "outcome": "loaded",
+   "error": null,
+   "predicted": [
+    "arch"
+   ]
+  }
+ ],
+ "kind_agrees": [
+  8,
+  8
+ ]
+}

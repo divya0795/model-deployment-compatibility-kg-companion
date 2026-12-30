@@ -1,6 +1,4 @@
 # Data availability
 
-The companion archive holds the extractors, rules, evaluator, harness, labels, predictions,
-analysis scripts and the pre-registered design with its change log, and the 6,670 run records
-with full logs as one file (`results/runs.tar.gz`, 24 MB). It is archived on Zenodo
+The companion archive holds the contract history of all 8,674 llama.cpp releases and of 34 TensorFlow Lite releases, the judgement of 216 `transformers` releases on 2,352 configuration files, the loading code of every llama.cpp release, the extractors, the interpreter and the resolver, the census sample with full headers and floors, all loads, the sampled TensorFlow Lite files with their declared minimums, the engine pins of the four applications, the field reports as links with the values read from them, and the pre-specified design with its change log. The earlier execution study is included with its rules, harness, labels, predictions and 6,670 run records. It is archived on Zenodo
 (DOI: [10.5281/zenodo.25680040](https://doi.org/10.5281/zenodo.25680040)) with a source mirror at <https://github.com/divya0795/model-deployment-compatibility-kg-companion>.

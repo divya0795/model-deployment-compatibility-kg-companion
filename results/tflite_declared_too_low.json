@@ -1,0 +1,356 @@
+[
+ {
+  "id": "0x3/gemma3-1b-it-int4.task",
+  "file": "gemma3-1b-it-int4.tflite",
+  "size": 520275040,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "CraneAILabs/ganda-gemma-1b-litert",
+  "file": "ganda-gemma-1b.tflite",
+  "size": 1019956680,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "EmogheneAkpomedaye/EmbeddingGEMMA-300M-LiteRT",
+  "file": "embedding_gemma_no_normalize_q8.tflite",
+  "size": 322397904,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "runs": {
+   "2.17.0": "ERROR Didn't find op for builtin opcode 'STABLEHLO_COMPOSITE' version '1'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.18.0": "LOADED"
+  }
+ },
+ {
+  "id": "NicholasYYY/yolov1o-aquascape",
+  "file": "yolov10_aquascape.tflite",
+  "size": 97598248,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "Reza2kn/mega-asr-litert",
+  "file": "litert/mega-asr-llm_embeds_q4_block32_ekv1024.tflite",
+  "size": 974832672,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "Vocabook/DeepSeek-R1-Distill-Qwen-1.5B",
+  "file": "DeepSeek-R1-Distill-Qwen-1.5B_seq128_q8_ekv1280.tflite",
+  "size": 1806773448,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "Yagna1/functiongemma-270m-mobile-actions",
+  "file": "mobile/functiongemma_q8_ekv512.tflite",
+  "size": 279807408,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "runs": {
+   "2.17.0": "ERROR Didn't find op for builtin opcode 'STABLEHLO_COMPOSITE' version '1'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.18.0": "LOADED"
+  }
+ },
+ {
+  "id": "haik1999/gemma3-1b-it-int4.task",
+  "file": "gemma3-1b-it-int4.tflite",
+  "size": 520275040,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "keras-sd/decoder-tflite",
+  "file": "decoder.tflite",
+  "size": 50063640,
+  "declared": "2.6.0",
+  "floor": "2.7",
+  "set_by": [
+   "BROADCAST_ARGS/1"
+  ],
+  "runs": {
+   "2.6.0": "ERROR Op builtin_code out of range: 145. Are you using old TFLite binary with newer model?Registration failed. ",
+   "2.7.0": "LOADED"
+  }
+ },
+ {
+  "id": "litert-community/DeepSeek-R1-Distill-Qwen-1.5B",
+  "file": "DeepSeek-R1-Distill-Qwen-1.5B_multi-prefill-seq_f32_ekv1280.tflite",
+  "size": 7121909824,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "logasja/auramask-ensemble-ashby",
+  "file": "model.tflite",
+  "size": 273816760,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/auramask-ensemble-inkwell",
+  "file": "model.tflite",
+  "size": 273816760,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/auramask-ensemble-juno",
+  "file": "model.tflite",
+  "size": 273816760,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/auramask-ensemble-rise",
+  "file": "model.tflite",
+  "size": 273816760,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-1977",
+  "file": "model.tflite",
+  "size": 68508204,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-amaro",
+  "file": "model.tflite",
+  "size": 72851616,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-ashby",
+  "file": "model.tflite",
+  "size": 68508308,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-helena",
+  "file": "model.tflite",
+  "size": 68508340,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-kelvin",
+  "file": "model.tflite",
+  "size": 68508340,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-reyes",
+  "file": "model.tflite",
+  "size": 68508340,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-stinson",
+  "file": "model.tflite",
+  "size": 68508340,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "logasja/instagram-sutro",
+  "file": "model.tflite",
+  "size": 68508340,
+  "declared": "2.12.0",
+  "floor": "2.13",
+  "set_by": [
+   "CAST/5"
+  ],
+  "runs": {
+   "2.12.0": "ERROR Didn't find op for builtin opcode 'CAST' version '5'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.13.0": "LOADED"
+  }
+ },
+ {
+  "id": "mlboydaisuke/Parakeet-TDT-0.6B-v3-LiteRT",
+  "file": "parakeet_tdt_0.6b_v3_30s_i8_stateful.tflite",
+  "size": 629689824,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "sangwan001/voice-flow-moonshine-tiny-litert",
+  "file": "moonshine_tiny_5s_f32_Qualcomm_SM8650.tflite",
+  "size": 77392336,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "runs": {
+   "2.17.0": "ERROR Didn't find op for builtin opcode 'STABLEHLO_COMPOSITE' version '1'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.18.0": "LOADED"
+  }
+ },
+ {
+  "id": "sg2023/gemma3-270m-it-sms-verification_code_extraction-fp16-tflite",
+  "file": "sms_verification_code_extraction_fp16_ekv4096.tflite",
+  "size": 538589072,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "skipped": "350 MB or larger"
+ },
+ {
+  "id": "timmyboy26/stable-diffusion-v1-5-LiteRT-NPU",
+  "file": "mt6991/clip.tflite",
+  "size": 209757436,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "runs": {
+   "2.17.0": "ERROR Didn't find op for builtin opcode 'STABLEHLO_COMPOSITE' version '1'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.18.0": "LOADED"
+  }
+ },
+ {
+  "id": "vijayk-huggingface/orchestrix-actions",
+  "file": "orchestrix-actions.tflite",
+  "size": 279678744,
+  "declared": "2.17.0",
+  "floor": "2.18",
+  "set_by": [
+   "STABLEHLO_COMPOSITE/1"
+  ],
+  "runs": {
+   "2.17.0": "ERROR Didn't find op for builtin opcode 'STABLEHLO_COMPOSITE' version '1'. An older version of this builtin might be supported. Are you using an old TFLite binary with a newer model? Registration failed. ",
+   "2.18.0": "LOADED"
+  }
+ }
+]

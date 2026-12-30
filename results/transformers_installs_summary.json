@@ -1,0 +1,211 @@
+{
+ "Y1": {
+  "cases": 300,
+  "decided": 300,
+  "right": 295,
+  "share": 98.3,
+  "ci": [
+   96.2,
+   99.3
+  ],
+  "loads": 484,
+  "predicted_loads": [
+   300,
+   300
+  ],
+  "predicted_refusals": [
+   179,
+   184
+  ],
+  "refused_at_the_predicted_line": 179,
+  "refusals_by_kind": {
+   "need": 160,
+   "demand": 24
+  },
+  "floor set by a need": [
+   160,
+   160
+  ],
+  "floor set by a demand": [
+   19,
+   24
+  ],
+  "one load only, floor 4.0.0": 116
+ },
+ "Y2": {
+  "cases": 27,
+  "decided": 27,
+  "right": 26,
+  "share": 96.3,
+  "ci": [
+   81.7,
+   99.3
+  ],
+  "loads": 54,
+  "predicted_loads": [
+   27,
+   27
+  ],
+  "predicted_refusals": [
+   26,
+   27
+  ],
+  "refused_at_the_predicted_line": 26,
+  "refusals_by_kind": {
+   "demand": 26,
+   "need": 1
+  }
+ },
+ "Y3": {
+  "cases": 38,
+  "decided": 38,
+  "right": 38,
+  "share": 100.0,
+  "ci": [
+   90.8,
+   100.0
+  ],
+  "loads": 76,
+  "predicted_loads": [
+   38,
+   38
+  ],
+  "predicted_refusals": [
+   38,
+   38
+  ],
+  "refused_at_the_predicted_line": 38,
+  "refusals_by_kind": {
+   "need": 37,
+   "demand": 1
+  }
+ },
+ "Y3 by sample": {
+  "random": [
+   12,
+   12
+  ],
+  "top": [
+   26,
+   26
+  ]
+ },
+ "releases": {
+  "tokenizers relaxed": 20,
+  "as published": 79
+ },
+ "wrong": [
+  {
+   "part": "Y1",
+   "role": "before",
+   "release": "5.4.0",
+   "repository": "ArchSpace-Collection/OLMo3-3B-stage2",
+   "predicted": "refuses",
+   "line": "raise TypeError(",
+   "observed": [
+    "loads",
+    "Olmo3Config"
+   ],
+   "versions": [
+    "huggingface-hub==1.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.11.0",
+    "transformers==5.4.0"
+   ]
+  },
+  {
+   "part": "Y1",
+   "role": "before",
+   "release": "5.4.0",
+   "repository": "MubarakB/m2m100-lg-to-en",
+   "predicted": "refuses",
+   "line": "raise TypeError(",
+   "observed": [
+    "loads",
+    "M2M100Config"
+   ],
+   "versions": [
+    "huggingface-hub==1.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.11.0",
+    "transformers==5.4.0"
+   ]
+  },
+  {
+   "part": "Y1",
+   "role": "before",
+   "release": "5.4.0",
+   "repository": "anassaleh218/mbart-en-ar-translation",
+   "predicted": "refuses",
+   "line": "raise TypeError(",
+   "observed": [
+    "loads",
+    "MBartConfig"
+   ],
+   "versions": [
+    "huggingface-hub==1.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.11.0",
+    "transformers==5.4.0"
+   ]
+  },
+  {
+   "part": "Y1",
+   "role": "before",
+   "release": "5.4.0",
+   "repository": "krm/BARTkrame-abstract",
+   "predicted": "refuses",
+   "line": "raise TypeError(",
+   "observed": [
+    "loads",
+    "MBartConfig"
+   ],
+   "versions": [
+    "huggingface-hub==1.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.11.0",
+    "transformers==5.4.0"
+   ]
+  },
+  {
+   "part": "Y1",
+   "role": "before",
+   "release": "5.4.0",
+   "repository": "lizz4rd/bartpho-word-question-answering",
+   "predicted": "refuses",
+   "line": "raise TypeError(",
+   "observed": [
+    "loads",
+    "MBartConfig"
+   ],
+   "versions": [
+    "huggingface-hub==1.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.11.0",
+    "transformers==5.4.0"
+   ]
+  },
+  {
+   "part": "Y2",
+   "role": "before repair",
+   "release": "5.4.0",
+   "repository": "sshleifer/tiny-mbart",
+   "predicted": "refuses",
+   "line": "raise TypeError(",
+   "observed": [
+    "loads",
+    "MBartConfig"
+   ],
+   "versions": [
+    "huggingface-hub==1.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.11.0",
+    "transformers==5.4.0"
+   ]
+  }
+ ],
+ "with the dependencies of the day": [
+  606,
+  606
+ ]
+}

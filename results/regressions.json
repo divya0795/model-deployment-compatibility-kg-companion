@@ -1,0 +1,140 @@
+{
+ "releases_with_a_loss": 8,
+ "releases_with_a_loss_later_undone": 4,
+ "architectures_later_undone": 6,
+ "losses": {
+  "b2249": [
+   {
+    "architecture": "mpt",
+    "tensors": 1,
+    "example": "output.weight",
+    "back_in": "b2459",
+    "days": 24.8
+   }
+  ],
+  "b3990": [
+   {
+    "architecture": "grok",
+    "tensors": 3,
+    "example": "blk.%d.ffn_down.%d.weight",
+    "back_in": null,
+    "days": null
+   },
+   {
+    "architecture": "llama",
+    "tensors": 3,
+    "example": "blk.%d.ffn_down.%d.weight",
+    "back_in": null,
+    "days": null
+   },
+   {
+    "architecture": "minicpm",
+    "tensors": 3,
+    "example": "blk.%d.ffn_down.%d.weight",
+    "back_in": null,
+    "days": null
+   }
+  ],
+  "b4464": [
+   {
+    "architecture": "phimoe",
+    "tensors": 24,
+    "example": "blk.%d.attn_k.bias",
+    "back_in": "b4512",
+    "days": 7.9
+   }
+  ],
+  "b7434": [
+   {
+    "architecture": "lfm2",
+    "tensors": 1,
+    "example": "token_embd_norm.weight",
+    "back_in": "b7438",
+    "days": 0.2
+   },
+   {
+    "architecture": "lfm2moe",
+    "tensors": 1,
+    "example": "token_embd_norm.weight",
+    "back_in": "b7464",
+    "days": 1.4
+   }
+  ],
+  "b7438": [
+   {
+    "architecture": "lfm2moe",
+    "tensors": 1,
+    "example": "output_norm.weight",
+    "back_in": null,
+    "days": null
+   }
+  ],
+  "b8517": [
+   {
+    "architecture": "granitemoe",
+    "tensors": 3,
+    "example": "blk.%d.ffn_down_shexp.weight",
+    "back_in": "b8694",
+    "days": 13.1
+   },
+   {
+    "architecture": "minicpm",
+    "tensors": 2,
+    "example": "rope_factors_long.weight",
+    "back_in": "b8580",
+    "days": 4.3
+   }
+  ],
+  "b9480": [
+   {
+    "architecture": "qwen35",
+    "tensors": 2,
+    "example": "blk.%d.ffn_gate_inp_shexp.weight",
+    "back_in": null,
+    "days": null
+   }
+  ],
+  "b10894": [
+   {
+    "architecture": "bert",
+    "tensors": 4,
+    "example": "blk.%d.ffn_down_exps.weight",
+    "back_in": null,
+    "days": null
+   },
+   {
+    "architecture": "jina-bert-v3",
+    "tensors": 9,
+    "example": "blk.%d.ffn_down_exps.weight",
+    "back_in": null,
+    "days": null
+   },
+   {
+    "architecture": "nomic-bert",
+    "tensors": 8,
+    "example": "blk.%d.ffn_down_exps.weight",
+    "back_in": null,
+    "days": null
+   },
+   {
+    "architecture": "nomic-bert-moe",
+    "tensors": 6,
+    "example": "blk.%d.ffn_gate.weight",
+    "back_in": null,
+    "days": null
+   }
+  ]
+ },
+ "releases_that_drop_another_value": {
+  "arch": 3,
+  "tok": 0,
+  "pre": 1,
+  "type": 1
+ },
+ "loaded": {
+  "events": 5,
+  "loads": 20,
+  "as_predicted": 20,
+  "built": 7
+ }
+}

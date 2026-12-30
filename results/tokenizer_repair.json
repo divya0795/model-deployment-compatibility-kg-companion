@@ -1,0 +1,210 @@
+[
+ {
+  "repository": "RichardErkhov/4yo1_-_sapie-gguf",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "sojung520/Llama-3-Open-Ko-8B-ysj-gguf",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "v000000/SwallowMaid-8B-L3-SPPO-abliterated-Q8_0-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "mradermacher/OpenCodeEdit-DSC-6.7B-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "RichardErkhov/HiroseKoichi_-_L3-8B-Lunar-Stheno-gguf",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "winhsss/Nina_model_v2",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "LoneStriker/Everyone-Coder-33b-v2-Base-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "KalaiarasiS14/Meta-Llama-3-8B-Instruct-Q4_0-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "SkyNotion/NeuralDaredevil-8B-abliterated-Q4_K_M-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "mradermacher/Kosmos-Aurora_faustus-8B-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "RichardErkhov/andrijdavid_-_Llama3-1B-Base-gguf",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "Recaru/Llama-3-KoEn-8B-Instruct-preview-Q5_K_M-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "LiteLLMs/Hermes-2-Pro-Llama-3-8B-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "mradermacher/Mirai-Nova-Llama3-LocalAI-8B-v0.2-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "mradermacher/Halu-OAS-8B-Llama3-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ },
+ {
+  "repository": "chienweichang/Llama-3-Taiwan-8B-Instruct-128k-GGUF",
+  "runs": {
+   "b1309": [
+    "other failure",
+    "ERROR: byte not found in vocab: '"
+   ],
+   "b1311": [
+    "passed",
+    ""
+   ]
+  }
+ }
+]

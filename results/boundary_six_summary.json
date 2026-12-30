@@ -1,0 +1,296 @@
+{
+ "boundaries": 191,
+ "starts": 184,
+ "ends": 7,
+ "published": {
+  "outcomes": {
+   "the accepting release misses a tensor": 5,
+   "exact": 144,
+   "both releases stop at another key": 3,
+   "the accepting release replaces the tokenizer and crashes": 1,
+   "one part of a split file": 5
+  },
+  "exact": {
+   "k": 144,
+   "n": 153,
+   "share": 0.9412,
+   "ci": [
+    0.892,
+    0.9687
+   ]
+  },
+  "consecutive": 134,
+  "max_apart": 2,
+  "accepting_side": {
+   "passed": 137,
+   "other failure": 7
+  },
+  "cause": {
+   "arch": 53,
+   "pre": 26,
+   "type": 10,
+   "tensors": 35,
+   "tokenizer": 3,
+   "arch+pre": 13,
+   "arch+tokenizer": 3,
+   "arch+type": 1
+  },
+  "first": "b2540",
+  "last": "b13559"
+ },
+ "built": {
+  "outcomes": {
+   "exact": 25,
+   "the refusing release reads an unknown type and aborts": 6,
+   "both releases stop at another key": 1,
+   "one part of a split file": 1
+  },
+  "exact": {
+   "k": 25,
+   "n": 32,
+   "share": 0.7812,
+   "ci": [
+    0.6124,
+    0.8898
+   ]
+  },
+  "consecutive": 25,
+  "max_apart": 1,
+  "accepting_side": {
+   "passed": 23,
+   "other failure": 2
+  },
+  "cause": {
+   "gguf_version": 1,
+   "arch": 16,
+   "tensors": 4,
+   "pre": 3,
+   "arch+pre": 1
+  },
+  "first": "b1087",
+  "last": "b13445"
+ },
+ "all": {
+  "outcomes": {
+   "the accepting release misses a tensor": 5,
+   "exact": 169,
+   "both releases stop at another key": 4,
+   "the accepting release replaces the tokenizer and crashes": 1,
+   "one part of a split file": 6,
+   "the refusing release reads an unknown type and aborts": 6
+  },
+  "exact": {
+   "k": 169,
+   "n": 185,
+   "share": 0.9135,
+   "ci": [
+    0.8641,
+    0.9461
+   ]
+  },
+  "consecutive": 159,
+  "max_apart": 2,
+  "accepting_side": {
+   "passed": 160,
+   "other failure": 9
+  },
+  "cause": {
+   "arch": 69,
+   "pre": 29,
+   "type": 10,
+   "tensors": 39,
+   "tokenizer": 3,
+   "arch+pre": 14,
+   "arch+tokenizer": 3,
+   "gguf_version": 1,
+   "arch+type": 1
+  },
+  "first": "b1087",
+  "last": "b13559"
+ },
+ "not_exact": [
+  [
+   "start",
+   "b2785",
+   "mradermacher/starchat-alpha-GGUF",
+   "published",
+   "the accepting release misses a tensor"
+  ],
+  [
+   "end",
+   "b2761",
+   "mradermacher/ablation-155-a151.dpofinal-shisa-v2-mistral-nemo-12b-GGUF",
+   "published",
+   "both releases stop at another key"
+  ],
+  [
+   "end",
+   "b3051",
+   "Merlinoz11/DeepPulse-Embedding-m3-Q8_0-GGUF",
+   "published",
+   "the accepting release replaces the tokenizer and crashes"
+  ],
+  [
+   "start",
+   "b3333",
+   "RKNNAI/RK182X-LLM-glm-edge-1.5b-chat",
+   "published",
+   "the accepting release misses a tensor"
+  ],
+  [
+   "start",
+   "b3595",
+   "itlwas/EXAONE-Deep-2.4B-Q4_K_M-GGUF",
+   "published",
+   "the accepting release misses a tensor"
+  ],
+  [
+   "start",
+   "b5137",
+   "mradermacher/GLM-4.7-Flash-ultimate-uncensored-heretic-GGUF",
+   "published",
+   "both releases stop at another key"
+  ],
+  [
+   "start",
+   "b5902",
+   "Thireus/Kimi-K2.5-THIREUS-IQ5_KS_R4-SPECIAL_SPLIT",
+   "published",
+   "one part of a split file"
+  ],
+  [
+   "start",
+   "b6906",
+   "unsloth/MiniMax-M2-GGUF",
+   "published",
+   "one part of a split file"
+  ],
+  [
+   "start",
+   "b1792",
+   "mradermacher/Atlas-7B-i1-GGUF",
+   "built",
+   "the refusing release reads an unknown type and aborts"
+  ],
+  [
+   "start",
+   "b8036",
+   "golgotrece/GLM5.3-Cyber-Q6-GGUF",
+   "published",
+   "one part of a split file"
+  ],
+  [
+   "start",
+   "b1827",
+   "mradermacher/miqu-openhermes-full-i1-GGUF",
+   "built",
+   "the refusing release reads an unknown type and aborts"
+  ],
+  [
+   "start",
+   "b9354",
+   "zLLM-Lab/zllm-minicpm5-2b-qnn-sm8635",
+   "published",
+   "both releases stop at another key"
+  ],
+  [
+   "start",
+   "b2172",
+   "mradermacher/TongSearch-QR-1.5B-i1-GGUF",
+   "built",
+   "the refusing release reads an unknown type and aborts"
+  ],
+  [
+   "start",
+   "b10448",
+   "meshllm/Kimi-K3-UD-Q4_K_XL-layers",
+   "published",
+   "the accepting release misses a tensor"
+  ],
+  [
+   "start",
+   "b2221",
+   "mradermacher/InternVL3-78B-Instruct-i1-GGUF",
+   "built",
+   "the refusing release reads an unknown type and aborts"
+  ],
+  [
+   "start",
+   "b2253",
+   "mradermacher/ogno-monarch-jaskier-merge-7b-OH-PREF-DPO-v3-i1-GGUF",
+   "built",
+   "the refusing release reads an unknown type and aborts"
+  ],
+  [
+   "start",
+   "b10660",
+   "Maximilian228/Qwen3.8-Flash-Next-NVFP4-GPTQ-Strata",
+   "published",
+   "the accepting release misses a tensor"
+  ],
+  [
+   "start",
+   "b10813",
+   "Xylolabs/Hy4-GGUF",
+   "published",
+   "one part of a split file"
+  ],
+  [
+   "start",
+   "b2275",
+   "mradermacher/Forgotten-Safeword-12B-v4.0-i1-GGUF",
+   "built",
+   "both releases stop at another key"
+  ],
+  [
+   "start",
+   "b2281",
+   "mradermacher/SuperMente-7B-i1-GGUF",
+   "built",
+   "the refusing release reads an unknown type and aborts"
+  ],
+  [
+   "start",
+   "b12755",
+   "peasantsmith/Hy4.1-Flash-Maya-GGUF",
+   "published",
+   "one part of a split file"
+  ],
+  [
+   "start",
+   "b4417",
+   "Thireus/DeepSeek-V3-0324-THIREUS-Q3_K-SPECIAL_SPLIT",
+   "built",
+   "one part of a split file"
+  ]
+ ],
+ "predicted_refusals": {
+  "n": 212,
+  "failed": 212
+ },
+ "newest": {
+  "files": 21,
+  "refused": 21,
+  "release": "b13718"
+ },
+ "open_files_with_a_confirmed_floor": {
+  "random": {
+   "k": 2620,
+   "n": 2741,
+   "share": 0.9559,
+   "ci": [
+    0.9475,
+    0.9629
+   ]
+  },
+  "top": {
+   "k": 368,
+   "n": 391,
+   "share": 0.9412,
+   "ci": [
+    0.9133,
+    0.9605
+   ]
+  }
+ }
+}

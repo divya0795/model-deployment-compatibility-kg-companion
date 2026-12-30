@@ -1,0 +1,155 @@
+{
+ "floors": 150,
+ "counts": {
+  "exact": 121,
+  "no published program at the floor": 26,
+  "published program does not start": 3
+ },
+ "tested": 121,
+ "exact": 121,
+ "share": 1.0,
+ "previous_program_is_the_previous_release": 114,
+ "releases_between_median": 1,
+ "releases_between_max": 3,
+ "at_floor": {
+  "loaded": 111,
+  "other failure": 10
+ },
+ "set_by": {
+  "pre": 29,
+  "arch": 60,
+  "type": 8,
+  "tokenizer": 3,
+  "arch+pre": 17,
+  "arch+tokenizer": 3,
+  "arch+type": 1
+ },
+ "not_exact": [
+  [
+   "b3248",
+   "RichardErkhov/LumiOpen_-_Viking-13B-gguf",
+   "published program does not start",
+   "full",
+   [
+    "program does not start",
+    "program does not start"
+   ],
+   [
+    "pre"
+   ]
+  ],
+  [
+   "b4417",
+   "mradermacher/DeepSeek-R1-Pruned-50B-GGUF",
+   "published program does not start",
+   "full",
+   [
+    "program does not start",
+    "program does not start"
+   ],
+   [
+    "pre"
+   ]
+  ],
+  [
+   "b4514",
+   "DevQuasar/Writer.palmyra-mini-thinking-a-GGUF",
+   "published program does not start",
+   "full",
+   [
+    "program does not start",
+    "program does not start"
+   ],
+   [
+    "pre"
+   ]
+  ]
+ ],
+ "first": "b2540",
+ "last": "b13559",
+ "census_files_whose_floor_was_confirmed": {
+  "random": [
+   1627,
+   2758
+  ],
+  "top": [
+   374,
+   395
+  ]
+ },
+ "skipped_floors": [
+  "b1087",
+  "b1223",
+  "b1515",
+  "b1658",
+  "b1709",
+  "b1792",
+  "b1827",
+  "b1939",
+  "b2015",
+  "b2038",
+  "b2087",
+  "b2127",
+  "b2144",
+  "b2172",
+  "b2221",
+  "b2223",
+  "b2253",
+  "b2275",
+  "b2281",
+  "b2308",
+  "b3595",
+  "b9341",
+  "b11452",
+  "b12920",
+  "b13209",
+  "b13445"
+ ],
+ "built_from_source": {
+  "floors": 29,
+  "exact": 21,
+  "not_exact": [
+   "b1792",
+   "b1827",
+   "b2015",
+   "b2172",
+   "b2221",
+   "b2253",
+   "b2275",
+   "b2281"
+  ],
+  "skipped": {},
+  "set_by": {
+   "arch": 14,
+   "pre": 4,
+   "arch+pre": 2,
+   "gguf_version": 1
+  },
+  "programs": {
+   "llama-tokenize": 9,
+   "tokenize": 8,
+   "main": 12
+  },
+  "at_floor": {
+   "loaded": 18,
+   "other failure": 3
+  },
+  "silent_crash": [
+   "b2087",
+   "b2127",
+   "b2144",
+   "b2223",
+   "b2308"
+  ]
+ },
+ "census_files_confirmed_with_builds": {
+  "random": [
+   2643,
+   2758
+  ],
+  "top": [
+   394,
+   395
+  ]
+ }
+}

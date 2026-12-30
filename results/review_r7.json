@@ -1,0 +1,241 @@
+{
+ "llama.cpp": {
+  "random": {
+   "day_of_upload": {
+    "none": 145,
+    "with a floor": 2712,
+    "names": 1859,
+    "names and tensors": 2427,
+    "with demands seen before": 2692,
+    "a demand decides, floor": 285,
+    "of them b1285": 118
+   },
+   "frozen": [
+    {
+     "day": "2025-01-01",
+     "files": 1970,
+     "frozen table right": 1026,
+     "frozen contract right": 1032,
+     "same answer for the releases that existed": 1940
+    },
+    {
+     "day": "2025-07-01",
+     "files": 1307,
+     "frozen table right": 714,
+     "frozen contract right": 719,
+     "same answer for the releases that existed": 1299
+    },
+    {
+     "day": "2026-01-01",
+     "files": 970,
+     "frozen table right": 512,
+     "frozen contract right": 516,
+     "same answer for the releases that existed": 966
+    },
+    {
+     "day": "2026-07-01",
+     "files": 543,
+     "frozen table right": 416,
+     "frozen contract right": 416,
+     "same answer for the releases that existed": 534
+    }
+   ],
+   "first of a kind": {
+    "first files": 36,
+    "floor": 20,
+    "floor, loaded on both sides": 10,
+    "of these right": 9,
+    "floor b1285": 2,
+    "none": 16,
+    "none, loaded with the newest program": 14,
+    "of these refused": 14
+   }
+  },
+  "top": {
+   "day_of_upload": {
+    "with a floor": 325,
+    "names": 228,
+    "names and tensors": 309,
+    "with demands seen before": 320,
+    "none": 153,
+    "a demand decides, floor": 16,
+    "of them b1285": 0
+   },
+   "frozen": [
+    {
+     "day": "2025-01-01",
+     "files": 366,
+     "frozen table right": 10,
+     "frozen contract right": 10,
+     "same answer for the releases that existed": 366
+    },
+    {
+     "day": "2025-07-01",
+     "files": 341,
+     "frozen table right": 9,
+     "frozen contract right": 9,
+     "same answer for the releases that existed": 339
+    },
+    {
+     "day": "2026-01-01",
+     "files": 321,
+     "frozen table right": 30,
+     "frozen contract right": 32,
+     "same answer for the releases that existed": 319
+    },
+    {
+     "day": "2026-07-01",
+     "files": 244,
+     "frozen table right": 115,
+     "frozen contract right": 115,
+     "same answer for the releases that existed": 239
+    }
+   ],
+   "first of a kind": {
+    "first files": 12,
+    "floor": 5,
+    "floor, loaded on both sides": 4,
+    "of these right": 4,
+    "floor b1285": 0,
+    "none": 7,
+    "none, loaded with the newest program": 6,
+    "of these refused": 6
+   }
+  },
+  "largest account in the random sample": {
+   "files": 928,
+   "of": 2857,
+   "share": 32.5,
+   "daily_table_without_it": {
+    "names": [
+     1331,
+     69.0
+    ],
+    "names and tensors": [
+     1735,
+     89.9
+    ],
+    "names, tensors and demands seen before": [
+     1902,
+     98.6
+    ]
+   }
+  },
+  "ladder without that account": {
+   "type": 32.3,
+   "container": 46.7,
+   "name": 68.0,
+   "tensor": 89.8,
+   "item": 97.0,
+   "relation": 100.0
+  }
+ },
+ "transformers": {
+  "random": {
+   "day_of_upload": {
+    "with a floor": 1936,
+    "names": 1925,
+    "names and tensors": 1925,
+    "with demands seen before": 1930,
+    "none": 43,
+    "a demand decides, floor": 11,
+    "of them b1285": 0
+   },
+   "frozen": [
+    {
+     "day": "2025-01-01",
+     "files": 906,
+     "frozen table right": 642,
+     "frozen contract right": 645,
+     "same answer for the releases that existed": 903
+    },
+    {
+     "day": "2025-07-01",
+     "files": 615,
+     "frozen table right": 515,
+     "frozen contract right": 516,
+     "same answer for the releases that existed": 614
+    },
+    {
+     "day": "2026-01-01",
+     "files": 400,
+     "frozen table right": 324,
+     "frozen contract right": 325,
+     "same answer for the releases that existed": 399
+    },
+    {
+     "day": "2026-07-01",
+     "files": 190,
+     "frozen table right": 172,
+     "frozen contract right": 173,
+     "same answer for the releases that existed": 189
+    }
+   ]
+  },
+  "top": {
+   "day_of_upload": {
+    "with a floor": 298,
+    "names": 298,
+    "names and tensors": 298,
+    "with demands seen before": 298,
+    "none": 75
+   },
+   "frozen": [
+    {
+     "day": "2025-01-01",
+     "files": 145,
+     "frozen table right": 11,
+     "frozen contract right": 11,
+     "same answer for the releases that existed": 145
+    },
+    {
+     "day": "2025-07-01",
+     "files": 104,
+     "frozen table right": 13,
+     "frozen contract right": 13,
+     "same answer for the releases that existed": 104
+    },
+    {
+     "day": "2026-01-01",
+     "files": 83,
+     "frozen table right": 7,
+     "frozen contract right": 7,
+     "same answer for the releases that existed": 83
+    },
+    {
+     "day": "2026-07-01",
+     "files": 34,
+     "frozen table right": 19,
+     "frozen contract right": 19,
+     "same answer for the releases that existed": 34
+    }
+   ]
+  }
+ },
+ "six months older": {
+  "random": {
+   "files": 981,
+   "share": 39.1,
+   "interval resampling owners": [
+    34.9,
+    45.9
+   ],
+   "interval resampling floors": [
+    21.9,
+    57.1
+   ]
+  },
+  "top": {
+   "files": 325,
+   "share": 80.3,
+   "interval resampling owners": [
+    74.2,
+    85.7
+   ],
+   "interval resampling floors": [
+    67.0,
+    91.3
+   ]
+  }
+ }
+}

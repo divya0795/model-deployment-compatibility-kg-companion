@@ -1,0 +1,736 @@
+{
+"releases": [
+"1.5",
+"2.22",
+34
+],
+"entries": 441,
+"outcome": {
+"equal": 351,
+"table higher": 52,
+"table too low": 37,
+"never registered": 1
+},
+"different": [
+[
+"BROADCAST_TO",
+4,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"CONV_2D",
+7,
+"2.11.0",
+"2.12",
+"open",
+"table too low"
+],
+[
+"DEPTHWISE_CONV_2D",
+4,
+"2.2.0",
+"2.3",
+"open",
+"table too low"
+],
+[
+"DEPTHWISE_CONV_2D",
+6,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"DEPTHWISE_CONV_2D",
+7,
+"2.11.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"ADD",
+6,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"SPACE_TO_BATCH_ND",
+4,
+"2.12.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"BATCH_TO_SPACE_ND",
+4,
+"2.12.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"CAST",
+1,
+"1.5.0",
+"1.7",
+"open",
+"table too low"
+],
+[
+"CAST",
+5,
+"2.12.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"CAST",
+7,
+"2.17.0",
+"2.19",
+"open",
+"table too low"
+],
+[
+"CAST",
+9,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"CONCATENATION",
+6,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"CONCATENATION",
+7,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"EMBEDDING_LOOKUP",
+1,
+"1.13.0",
+"1.5",
+"open",
+"table higher"
+],
+[
+"FAKE_QUANT",
+1,
+"1.5.0",
+"1.10",
+"open",
+"table too low"
+],
+[
+"FULLY_CONNECTED",
+5,
+"2.0.0",
+"1.15",
+"open",
+"table higher"
+],
+[
+"FULLY_CONNECTED",
+9,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"FULLY_CONNECTED",
+10,
+"2.11.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"GATHER",
+8,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"GATHER_ND",
+6,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"SVDF",
+3,
+"2.2.0",
+"2.3",
+"open",
+"table too low"
+],
+[
+"SVDF",
+4,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"MAXIMUM",
+1,
+"1.14.0",
+"1.8",
+"open",
+"table higher"
+],
+[
+"MINIMUM",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"MUL",
+8,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"PAD",
+6,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"PADV2",
+6,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"SOFTMAX",
+4,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"TRANSPOSE",
+7,
+"2.14.4",
+"2.20",
+"open",
+"table too low"
+],
+[
+"TRANSPOSE",
+9,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"LSTM",
+1,
+"1.7.0",
+"1.5",
+"open",
+"table higher"
+],
+[
+"LSTM",
+4,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"UNIDIRECTIONAL_SEQUENCE_LSTM",
+1,
+"1.13.1",
+"1.6",
+"open",
+"table higher"
+],
+[
+"UNIDIRECTIONAL_SEQUENCE_LSTM",
+3,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"BIDIRECTIONAL_SEQUENCE_LSTM",
+1,
+"1.14.0",
+"1.7",
+"open",
+"table higher"
+],
+[
+"BIDIRECTIONAL_SEQUENCE_RNN",
+1,
+"1.14.0",
+"1.6",
+"open",
+"table higher"
+],
+[
+"BIDIRECTIONAL_SEQUENCE_RNN",
+3,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"REDUCE_PROD",
+2,
+"2.6.0",
+"2.7",
+"open",
+"table too low"
+],
+[
+"RESIZE_BILINEAR",
+1,
+"1.7.0",
+"1.5",
+"open",
+"table higher"
+],
+[
+"RNN",
+3,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"SPLIT",
+1,
+"1.5.0",
+"1.7",
+"open",
+"table too low"
+],
+[
+"SPLIT",
+5,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"SPLIT_V",
+3,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"ARG_MIN",
+1,
+"1.9.0",
+"1.10",
+"open",
+"table too low"
+],
+[
+"TRANSPOSE_CONV",
+4,
+"2.13.0",
+"2.12",
+"open",
+"table higher"
+],
+[
+"PACK",
+4,
+"2.13.0",
+"2.14",
+"open",
+"table too low"
+],
+[
+"PACK",
+5,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"SLICE",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"SLICE",
+8,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"TANH",
+1,
+"1.14.0",
+"1.5",
+"open",
+"table higher"
+],
+[
+"UNPACK",
+6,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"LOGISTIC",
+1,
+"1.14.0",
+"1.5",
+"open",
+"table higher"
+],
+[
+"LOG_SOFTMAX",
+1,
+"1.14.0",
+"1.7",
+"open",
+"table higher"
+],
+[
+"MIRROR_PAD",
+3,
+"2.12.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"UNIDIRECTIONAL_SEQUENCE_RNN",
+1,
+"1.14.0",
+"1.6",
+"open",
+"table higher"
+],
+[
+"UNIDIRECTIONAL_SEQUENCE_RNN",
+3,
+"2.3.0",
+"2.4",
+"open",
+"table too low"
+],
+[
+"DEQUANTIZE",
+1,
+"1.13.1",
+"1.7",
+"open",
+"table higher"
+],
+[
+"DEQUANTIZE",
+2,
+"1.14.0",
+"1.13",
+"open",
+"table higher"
+],
+[
+"DEQUANTIZE",
+4,
+"2.2.0",
+"1.15",
+"open",
+"table higher"
+],
+[
+"DEQUANTIZE",
+9,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"EQUAL",
+1,
+"1.14.0",
+"1.10",
+"open",
+"table higher"
+],
+[
+"NOT_EQUAL",
+1,
+"1.14.0",
+"1.10",
+"open",
+"table higher"
+],
+[
+"GREATER",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"GREATER_EQUAL",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"LESS",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"LESS_EQUAL",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"SELECT",
+1,
+"1.14.0",
+"1.9",
+"open",
+"table higher"
+],
+[
+"SELECT",
+4,
+"2.12.0",
+"2.14",
+"open",
+"table too low"
+],
+[
+"SELECT_V2",
+2,
+"2.12.0",
+"2.14",
+"open",
+"table too low"
+],
+[
+"FLOOR_DIV",
+1,
+"1.14.0",
+"1.11",
+"open",
+"table higher"
+],
+[
+"QUANTIZE",
+5,
+"2.21.0",
+"2.22",
+"open",
+"table too low"
+],
+[
+"QUANTIZE",
+6,
+"2.21.0",
+"2.22",
+"open",
+"table too low"
+],
+[
+"RELU_N1_TO_1",
+1,
+"1.5.0",
+"1.6",
+"open",
+"table too low"
+],
+[
+"EXP",
+2,
+"2.12.0",
+"2.13",
+"open",
+"table too low"
+],
+[
+"COS",
+2,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"SIN",
+2,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"LOG",
+1,
+"1.14.0",
+"1.10",
+"open",
+"table higher"
+],
+[
+"FILL",
+5,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"REVERSE_V2",
+4,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"BROADCAST_ARGS",
+1,
+"2.6.0",
+"2.7",
+"open",
+"table too low"
+],
+[
+"RANDOM_STANDARD_NORMAL",
+1,
+"2.8.0",
+"2.7",
+"open",
+"table higher"
+],
+[
+"GELU",
+1,
+"2.9.0",
+"2.8",
+"open",
+"table higher"
+],
+[
+"GELU",
+3,
+"2.23.0",
+"2.22",
+"open",
+"table higher"
+],
+[
+"DYNAMIC_UPDATE_SLICE",
+2,
+"2.17.0",
+"2.18",
+"open",
+"table too low"
+],
+[
+"STABLEHLO_COMPOSITE",
+1,
+"2.17.0",
+"2.18",
+"open",
+"table too low"
+],
+[
+"STABLEHLO_AND",
+1,
+"2.17.0",
+"2.18",
+"open",
+"table too low"
+],
+[
+"STABLEHLO_SHIFT_LEFT",
+1,
+"2.17.0",
+"2.18",
+"open",
+"table too low"
+],
+[
+"STABLEHLO_CBRT",
+1,
+"2.17.0",
+null,
+"never",
+"never registered"
+],
+[
+"STABLEHLO_CASE",
+1,
+"2.17.0",
+"2.19",
+"open",
+"table too low"
+]
+]
+}

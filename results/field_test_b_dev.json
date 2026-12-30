@@ -1,0 +1,238 @@
+{
+ "counts": {
+  "ollama": {
+   "issues": 2331,
+   "with a loader error or log": 67,
+   "version missing or ambiguous": 7,
+   "usable": 55,
+   "outcome undetermined": 4,
+   "version without a pin": 1
+  },
+  "llama-cpp-python": {
+   "issues": 210,
+   "with a loader error or log": 15,
+   "version missing or ambiguous": 11,
+   "usable": 4
+  },
+  "llama.cpp, no dump": {
+   "issues": 1490,
+   "with a loader error or log": 5,
+   "no resolvable upstream build": 3,
+   "usable": 2
+  },
+  "other repositories": {
+   "issues": 346,
+   "with a loader error or log": 131,
+   "no resolvable upstream build": 115,
+   "usable": 16
+  }
+ },
+ "outcomes": {
+  "ollama": {
+   "loaded": 44,
+   "contract": 6,
+   "other_failure": 5
+  },
+  "llama-cpp-python": {
+   "loaded": 3,
+   "contract": 1
+  },
+  "llama.cpp, no dump": {
+   "contract": 2
+  },
+  "other repositories": {
+   "loaded": 7,
+   "contract": 8,
+   "other_failure": 1
+  }
+ },
+ "kinds": {
+  "pre": 2,
+  "arch": 15
+ },
+ "architectures": 30,
+ "pooled": {
+  "tp": 15,
+  "fn": 2,
+  "fp": 0,
+  "tn": 60,
+  "n": 77,
+  "accuracy": 0.974025974025974,
+  "sensitivity": 0.8823529411764706,
+  "specificity": 1.0,
+  "balanced": 0.9411764705882353,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9166666666666666,
+    1.0
+   ],
+   "sensitivity": [
+    0.6666666666666666,
+    1.0
+   ],
+   "specificity": [
+    1.0,
+    1.0
+   ],
+   "balanced": [
+    0.8333333333333333,
+    1.0
+   ]
+  }
+ },
+ "always": {
+  "tp": 0,
+  "fn": 17,
+  "fp": 0,
+  "tn": 60,
+  "n": 77,
+  "accuracy": 0.7792207792207793,
+  "sensitivity": 0.0,
+  "specificity": 1.0,
+  "balanced": 0.5,
+  "has_both": true
+ },
+ "dated": {
+  "tp": 11,
+  "fn": 2,
+  "fp": 0,
+  "tn": 60,
+  "n": 73,
+  "accuracy": 0.9726027397260274,
+  "sensitivity": 0.8461538461538461,
+  "specificity": 1.0,
+  "balanced": 0.9230769230769231,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9111111111111111,
+    1.0
+   ],
+   "sensitivity": [
+    0.5454545454545454,
+    1.0
+   ],
+   "specificity": [
+    1.0,
+    1.0
+   ],
+   "balanced": [
+    0.7727272727272727,
+    1.0
+   ]
+  }
+ },
+ "by_source": {
+  "ollama": {
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 49,
+   "n": 55,
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0,
+   "balanced": 1.0,
+   "has_both": true
+  },
+  "llama-cpp-python": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 3,
+   "n": 4,
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0,
+   "balanced": 1.0,
+   "has_both": true
+  },
+  "llama.cpp, no dump": {
+   "tp": 2,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "n": 2,
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 0.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "other repositories": {
+   "tp": 6,
+   "fn": 2,
+   "fp": 0,
+   "tn": 8,
+   "n": 16,
+   "accuracy": 0.875,
+   "sensitivity": 0.75,
+   "specificity": 1.0,
+   "balanced": 0.875,
+   "has_both": true
+  }
+ },
+ "exact_version": {
+  "tp": 10,
+  "fn": 0,
+  "fp": 0,
+  "tn": 59,
+  "n": 69,
+  "accuracy": 1.0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "balanced": 1.0,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    1.0,
+    1.0
+   ],
+   "sensitivity": [
+    1.0,
+    1.0
+   ],
+   "specificity": [
+    1.0,
+    1.0
+   ],
+   "balanced": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "disagreements": [
+  {
+   "source": "other repositories",
+   "issue": "unslothai/unsloth/issues/23685",
+   "created": "2026-12-15",
+   "version": "b13146 (number only)",
+   "needs": {
+    "arch": "qwen4exp",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "qwen4exp",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "XHToken/Spark-X2.6/issues/10",
+   "created": "2026-09-08",
+   "version": "b10829 (number only)",
+   "needs": {
+    "arch": "spark2_5",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "spark2_5",
+   "outcome": "contract",
+   "predicted": []
+  }
+ ]
+}

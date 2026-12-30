@@ -1,0 +1,75 @@
+{
+ "b1742": {
+  "tensors": 2461,
+  "dimensions": 3730,
+  "dimensions known": 3730,
+  "names known": 2461,
+  "files": 94,
+  "refused": 19,
+  "neither refused nor at the tensors": 0
+ },
+ "b3268": {
+  "tensors": 3694,
+  "dimensions": 5503,
+  "dimensions known": 5503,
+  "names known": 3694,
+  "files": 129,
+  "refused": 20,
+  "neither refused nor at the tensors": 0
+ },
+ "b4404": {
+  "tensors": 5112,
+  "dimensions": 7405,
+  "dimensions known": 7405,
+  "names known": 5112,
+  "files": 137,
+  "refused": 12,
+  "neither refused nor at the tensors": 0
+ },
+ "b5787": {
+  "tensors": 5985,
+  "dimensions": 8831,
+  "dimensions known": 8829,
+  "names known": 5985,
+  "files": 158,
+  "refused": 5,
+  "neither refused nor at the tensors": 0
+ },
+ "b7598": {
+  "tensors": 7475,
+  "dimensions": 11339,
+  "dimensions known": 11316,
+  "names known": 7475,
+  "files": 175,
+  "refused": 5,
+  "neither refused nor at the tensors": 0
+ },
+ "b9851": {
+  "tensors": 32167,
+  "dimensions": 52581,
+  "dimensions known": 52558,
+  "names known": 32167,
+  "files": 219,
+  "refused": 10,
+  "neither refused nor at the tensors": 0
+ },
+ "b13719": {
+  "tensors": 52280,
+  "dimensions": 88689,
+  "dimensions known": 88302,
+  "names known": 51685,
+  "files": 238,
+  "refused": 5,
+  "neither refused nor at the tensors": 0
+ },
+ "all": {
+  "tensors": 109174,
+  "dimensions": 178078,
+  "dimensions known": 177643,
+  "names known": 108579,
+  "files": 1150,
+  "refused": 76,
+  "share_dimensions": 0.9976,
+  "share_names": 0.9945
+ }
+}

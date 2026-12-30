@@ -1,0 +1,18 @@
+{
+ "note": "Why the hand-kept table names too early a release for the two entries behind 26 of the 37 files (read from the project's history on 2026-12-29)",
+ "CAST/5": {
+  "merged": "2023-01-17",
+  "commit": "e0d0e494a1dbdcd0827ff21738eff99f21438bf5",
+  "table": "2.12.0",
+  "in_v2.12.0": "commit is an ancestor of the tag, but register.cc there has max_version 4: withdrawn before the release",
+  "in_v2.13.0": "max_version 5, table entry still 2.12.0"
+ },
+ "STABLEHLO_COMPOSITE/1": {
+  "merged": "2024-06-17",
+  "commit": "f4f2393888af78879dc9b299786023fe87fbbcfc",
+  "table": "2.17.0",
+  "tree_version_at_merge": "2.18",
+  "v2.17.0_branch_point": "2024-06-04",
+  "first_release_with_it": "2.18"
+ }
+}

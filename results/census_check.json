@@ -1,0 +1,153 @@
+{
+ "random": {
+  "drawn": 200,
+  "no_program": 0,
+  "old_undecided": 2,
+  "old_agreement": {
+   "k": 195,
+   "n": 198,
+   "share": 0.9848,
+   "ci": [
+    0.9564,
+    0.9948
+   ]
+  },
+  "old_fails": {
+   "k": 82,
+   "n": 198,
+   "share": 0.4141,
+   "ci": [
+    0.3478,
+    0.4838
+   ]
+  },
+  "old_predicted": {
+   "k": 79,
+   "n": 198,
+   "share": 0.399,
+   "ci": [
+    0.3333,
+    0.4685
+   ]
+  },
+  "refused_but_loads": [],
+  "accepted_but_fails": [
+   [
+    "riposta/CrossbowReviewer-9B",
+    "b8559",
+    "llama_model_load: error loading model: missing tensor 'blk.32.attn_norm.weight'"
+   ],
+   [
+    "PollardWeights/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Pollard",
+    "b8826",
+    "llama_model_load: error loading model: error loading model hyperparameters: key nemotron_h_moe.expert_used_count has wrong type arr but expected type u32; llama_model_load_from_file_impl: failed to load model; llama_params_fit: encountered an error while trying to fit params to free device memory: f"
+   ],
+   [
+    "selimk92/Qwen3.5-2B-Weight-Edited-GGUF",
+    "b8967",
+    "llama_model_load: error loading model: missing tensor 'blk.24.attn_norm.weight'"
+   ]
+  ],
+  "new_undecided": 8,
+  "newest_loads": {
+   "k": 188,
+   "n": 192,
+   "share": 0.9792,
+   "ci": [
+    0.9477,
+    0.9919
+   ]
+  },
+  "newest_fails": [
+   [
+    "Ilya626/35B-SDFT",
+    "0.00.090.225 E llama_model_load: error loading model: error loading model vocabulary: cannot find tokenizer merges in model file; 0.00.090.229 E llama_model_load_from_file_impl: failed to load model; 0.00.090.250 E common_fit_params: encountered an error while trying to fit params to free device mem"
+   ],
+   [
+    "chaples55/Agnes-3.0-Qwen-Avalon-IQ4_XS-GGUF",
+    "0.00.440.870 E llama_model_load: error loading model: check_tensor_dims: tensor 'blk.0.ffn_down_exps.weight' not found"
+   ],
+   [
+    "pually1720/Swift-Qwen4-Omni-35B-A4.7B-JP-GGUF",
+    "0.04.761.220 E llama_model_load: error loading model: check_tensor_dims: tensor 'per_layer_token_embd.weight' not found"
+   ],
+   [
+    "FJ-Martinez/NemoChonk-Nano-95B-A7B-Preview-VortiaxFlow-GGUF",
+    "0.00.403.164 E llama_model_load: error loading model: done_getting_tensors: wrong number of tensors; expected 1080, got 1075"
+   ]
+  ]
+ },
+ "top": {
+  "drawn": 100,
+  "no_program": 0,
+  "old_undecided": 2,
+  "old_agreement": {
+   "k": 96,
+   "n": 98,
+   "share": 0.9796,
+   "ci": [
+    0.9286,
+    0.9944
+   ]
+  },
+  "old_fails": {
+   "k": 75,
+   "n": 98,
+   "share": 0.7653,
+   "ci": [
+    0.6724,
+    0.8382
+   ]
+  },
+  "old_predicted": {
+   "k": 73,
+   "n": 98,
+   "share": 0.7449,
+   "ci": [
+    0.6505,
+    0.8208
+   ]
+  },
+  "refused_but_loads": [],
+  "accepted_but_fails": [
+   [
+    "unsloth/GLM-4.7-Flash-GGUF",
+    "b5943",
+    "llama_model_load: error loading model: error loading model hyperparameters: key not found in model: deepseek2.rope.scaling.yarn_log_multiplier; llama_model_load_from_file_impl: failed to load model; common_init_from_params: failed to load model '/Users/USER/idea4102-cache/v6/top-d7354b450e/d7354b45"
+   ],
+   [
+    "LoyalAI/loyal-6gb",
+    "b9672",
+    "0.08.402.696 E llama_model_load: error loading model: missing tensor 'blk.64.attn_norm.weight'"
+   ]
+  ],
+  "new_undecided": 10,
+  "newest_loads": {
+   "k": 86,
+   "n": 90,
+   "share": 0.9556,
+   "ci": [
+    0.8912,
+    0.9826
+   ]
+  },
+  "newest_fails": [
+   [
+    "Jmica/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF",
+    "0.00.215.479 D load: control token:    132 '<sty:end:authority_assertion>' is not marked as EOG; 0.00.215.486 D load: control token:    121 '<sty:stt:authority_assertion>' is not marked as EOG; 0.00.254.083 E llama_model_load: error loading model: check_tensor_dims: tensor 'blk.1.ffn_down_exps.weigh"
+   ],
+   [
+    "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+    "0.00.056.283 E llama_model_load: error loading model: error loading model vocabulary: key not found in model: tokenizer.ggml.model; 0.00.056.286 E llama_model_load_from_file_impl: failed to load model; 0.00.056.307 E common_fit_params: encountered an error while trying to fit params to free device m"
+   ],
+   [
+    "LoyalAI/loyal-6gb",
+    "0.00.089.137 E llama_model_load: error loading model: error loading model hyperparameters: unsupported prism.hadamard.sign_mode: explicit-post; 0.00.089.139 E llama_model_load_from_file_impl: failed to load model; 0.00.089.160 E common_fit_params: encountered an error while trying to fit params to f"
+   ],
+   [
+    "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "0.00.230.614 E llama_model_load: error loading model: check_tensor_dims: tensor 'per_layer_token_embd.weight' not found"
+   ]
+  ]
+ }
+}

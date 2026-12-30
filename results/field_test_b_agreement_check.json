@@ -1,0 +1,269 @@
+{
+ "sample": "20 agreements with a contract failure and 20 without, drawn at random (seed 4102) from the second field test, read against the issue text once, without a second reader",
+ "counts": {
+  "right": 37,
+  "wrong pairing": 3
+ },
+ "digests_removed": {
+  "removed": [
+   [
+    "duanyytop/agents-radar/issues/4732",
+    true
+   ],
+   [
+    "HuggerHustle/ai-radar/issues/466",
+    true
+   ],
+   [
+    "kouweizhu/agents-radar/issues/81",
+    true
+   ]
+  ],
+  "failures": 85,
+  "sensitivity": 0.871,
+  "specificity": 0.989,
+  "balanced": 0.93
+ },
+ "rows": [
+  {
+   "issue": "ollama/ollama/issues/5369",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "unslothai/unsloth/issues/5842",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/9682",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "kouweizhu/agents-radar/issues/81",
+   "outcome": "contract",
+   "reading": "wrong pairing",
+   "note": "news digest: build number and error come from different items"
+  },
+  {
+   "issue": "ollama/ollama/issues/13324",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/14524",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/14499",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ggml-org/llama.cpp/issues/25116",
+   "outcome": "contract",
+   "reading": "right",
+   "note": "the unknown name is real; the logged error names a missing key"
+  },
+  {
+   "issue": "city96/ComfyUI-GGUF/issues/133",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/15499",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "unxmaal/SoHoT/issues/953",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ggml-org/llama.cpp/issues/23161",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/12896",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/13177",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ggml-org/llama.cpp/issues/23706",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/9493",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/4907",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/20267",
+   "outcome": "contract",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "duanyytop/agents-radar/issues/4732",
+   "outcome": "contract",
+   "reading": "wrong pairing",
+   "note": "news digest: build number and error come from different items"
+  },
+  {
+   "issue": "ollama/ollama/issues/17638",
+   "outcome": "contract",
+   "reading": "wrong pairing",
+   "note": "the error is quoted from another program (llama-server b10331), not from the stated Ollama release"
+  },
+  {
+   "issue": "ollama/ollama/issues/8068",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/10923",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/14351",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/7081",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/11842",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "abetlen/llama-cpp-python/issues/948",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/9499",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/15033",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/7148",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/11008",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/11292",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/17024",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/12982",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/8188",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "abetlen/llama-cpp-python/issues/1288",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/13338",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/5668",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/16533",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "mostlygeek/llama-swap/issues/402",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  },
+  {
+   "issue": "ollama/ollama/issues/4492",
+   "outcome": "loaded",
+   "reading": "right",
+   "note": null
+  }
+ ]
+}

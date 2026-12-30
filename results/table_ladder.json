@@ -1,0 +1,989 @@
+{
+ "llama.cpp": {
+  "random": {
+   "ladder": {
+    "type": {
+     "right": 851,
+     "files": 2715,
+     "share": 31.3,
+     "median_days_early": 107.1,
+     "more_than_30_days_early": 1449,
+     "share_more_than_30": 53.4
+    },
+    "container": {
+     "right": 1229,
+     "files": 2715,
+     "share": 45.3,
+     "median_days_early": 184.1,
+     "more_than_30_days_early": 1449,
+     "share_more_than_30": 53.4
+    },
+    "name": {
+     "right": 1848,
+     "files": 2715,
+     "share": 68.1,
+     "median_days_early": 170.9,
+     "more_than_30_days_early": 740,
+     "share_more_than_30": 27.3
+    },
+    "tensor": {
+     "right": 2421,
+     "files": 2715,
+     "share": 89.2,
+     "median_days_early": 32.3,
+     "more_than_30_days_early": 184,
+     "share_more_than_30": 6.8
+    },
+    "item": {
+     "right": 2597,
+     "files": 2715,
+     "share": 95.7,
+     "median_days_early": 1.8,
+     "more_than_30_days_early": 24,
+     "share_more_than_30": 0.9
+    },
+    "relation": {
+     "right": 2715,
+     "files": 2715,
+     "share": 100.0,
+     "median_days_early": null,
+     "more_than_30_days_early": 0,
+     "share_more_than_30": 0.0
+    }
+   },
+   "set_by": {
+    "item": {
+     "files": 176,
+     "share": 6.5,
+     "interval_resampling_floors": [
+      1.0,
+      17.7
+     ],
+     "floors": 16
+    },
+    "relation": {
+     "files": 118,
+     "share": 4.3,
+     "interval_resampling_floors": [
+      0.3,
+      13.8
+     ],
+     "floors": 9
+    }
+   },
+   "set_by_item_or_relation": {
+    "files": 294,
+    "share": 10.8,
+    "interval_resampling_floors": [
+     2.1,
+     25.5
+    ],
+    "floors": 24
+   },
+   "set_by_item, floor b1285": 118,
+   "right_in_test_W": {
+    "type": [
+     72,
+     290
+    ],
+    "container": [
+     111,
+     290
+    ],
+    "name": [
+     188,
+     290
+    ],
+    "tensor": [
+     253,
+     290
+    ],
+    "item": [
+     258,
+     290
+    ],
+    "relation": [
+     273,
+     290
+    ]
+   },
+   "floor b1285 in test W": [
+    0,
+    15
+   ],
+   "one row with a condition": {
+    "files_that_meet_it": 99,
+    "of_them_floor_as_the_row_says": 97,
+    "relation_floors": 118,
+    "relation_floors_at_b3436": 96,
+    "of_them_covered": 96,
+    "share_right_with_it": 99.2
+   },
+   "names only, without b1285": {
+    "wrong": 176,
+    "median_days_early": 1.8,
+    "under_3_days": 93,
+    "more_than_30": 66
+   },
+   "cases": [
+    [
+     "item",
+     "b1285",
+     "llama",
+     "check",
+     "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     116
+    ],
+    [
+     "relation",
+     "b3436",
+     "llama",
+     "tensor shape",
+     "blk.%d.attn_q.weight",
+     96
+    ],
+    [
+     "item",
+     "b4923",
+     "gpt2",
+     "missing tensor",
+     "output.weight",
+     18
+    ],
+    [
+     "item",
+     "b3564",
+     "phi3",
+     "missing key",
+     "phi3.attention.sliding_window",
+     8
+    ],
+    [
+     "relation",
+     "b10212",
+     "qwen35",
+     "missing tensor",
+     "blk.%d.attn_norm.weight",
+     7
+    ],
+    [
+     "item",
+     "b2363",
+     "llama",
+     "missing tensor",
+     "output.weight",
+     6
+    ],
+    [
+     "item",
+     "b8751",
+     "gemma4",
+     "missing tensor",
+     "blk.%d.attn_k.weight",
+     5
+    ],
+    [
+     "item",
+     "b2167",
+     "bert",
+     "missing key",
+     "bert.pooling_layer",
+     4
+    ],
+    [
+     "relation",
+     "b10212",
+     "qwen35moe",
+     "missing tensor",
+     "blk.%d.attn_norm.weight",
+     3
+    ],
+    [
+     "item",
+     "b2327",
+     "bert",
+     "missing key",
+     "bert.pooling_type",
+     3
+    ],
+    [
+     "item",
+     "b6000",
+     "deepseek2",
+     "missing key",
+     "deepseek2.rope.scaling.yarn_log_multiplier",
+     3
+    ],
+    [
+     "relation",
+     "b11669",
+     "nemotron_h_moe",
+     "tensor shape",
+     "blk.%d.ffn_gate_inp.weight",
+     2
+    ],
+    [
+     "relation",
+     "b10749",
+     "gemma4-assistant",
+     "check",
+     "assertion hparams.n_layer_nextn < hparams.n_layer_all",
+     2
+    ],
+    [
+     "relation",
+     "b3633",
+     "llama",
+     "tensor shape",
+     "rope_freqs.weight",
+     2
+    ],
+    [
+     "item",
+     "b5540",
+     "bert",
+     "missing tensor",
+     "token_types.weight",
+     2
+    ],
+    [
+     "relation",
+     "b3173",
+     "qwen2moe",
+     "tensor shape",
+     "blk.%d.ffn_gate_exps.weight",
+     2
+    ],
+    [
+     "item",
+     "b1285",
+     "falcon",
+     "check",
+     "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     2
+    ],
+    [
+     "item",
+     "b4923",
+     "bloom",
+     "missing tensor",
+     "output.weight",
+     1
+    ],
+    [
+     "relation",
+     "b2687",
+     "llama",
+     "missing key",
+     "general.name",
+     1
+    ],
+    [
+     "item",
+     "b6602",
+     "minicpm",
+     "missing key",
+     "minicpm.embedding_scale",
+     1
+    ],
+    [
+     "item",
+     "b4915",
+     "exaone",
+     "missing tensor",
+     "output.weight",
+     1
+    ],
+    [
+     "item",
+     "b2167",
+     "nomic-bert",
+     "missing key",
+     "nomic-bert.pooling_layer",
+     1
+    ],
+    [
+     "item",
+     "b2665",
+     "llama",
+     "check",
+     "assertion hparams.n_expert <= LLAMA_MAX_EXPERTS",
+     1
+    ],
+    [
+     "item",
+     "b5480",
+     "qwen3moe",
+     "missing tensor",
+     "output.weight",
+     1
+    ],
+    [
+     "relation",
+     "b10749",
+     "nemotron_h_moe",
+     "key type",
+     "nemotron_h_moe.feed_forward_length has 53 entries, 52 expected",
+     1
+    ],
+    [
+     "item",
+     "b2923",
+     "starcoder",
+     "missing tensor",
+     "output.weight",
+     1
+    ],
+    [
+     "item",
+     "b2687",
+     "bert",
+     "missing key",
+     "general.name",
+     1
+    ],
+    [
+     "relation",
+     "b5530",
+     "bert",
+     "tensor shape",
+     "cls.output.weight",
+     1
+    ],
+    [
+     "relation",
+     "b4896",
+     "olmo2",
+     "tensor shape",
+     "blk.%d.attn_k_norm.weight",
+     1
+    ],
+    [
+     "item",
+     "b2692",
+     "qwen2",
+     "missing tensor",
+     "output.weight",
+     1
+    ]
+   ]
+  },
+  "top": {
+   "ladder": {
+    "type": {
+     "right": 196,
+     "files": 381,
+     "share": 51.4,
+     "median_days_early": 96.5,
+     "more_than_30_days_early": 173,
+     "share_more_than_30": 45.4
+    },
+    "container": {
+     "right": 199,
+     "files": 381,
+     "share": 52.2,
+     "median_days_early": 96.5,
+     "more_than_30_days_early": 173,
+     "share_more_than_30": 45.4
+    },
+    "name": {
+     "right": 268,
+     "files": 381,
+     "share": 70.3,
+     "median_days_early": 94.8,
+     "more_than_30_days_early": 103,
+     "share_more_than_30": 27.0
+    },
+    "tensor": {
+     "right": 358,
+     "files": 381,
+     "share": 94.0,
+     "median_days_early": 86.2,
+     "more_than_30_days_early": 14,
+     "share_more_than_30": 3.7
+    },
+    "item": {
+     "right": 367,
+     "files": 381,
+     "share": 96.3,
+     "median_days_early": 86.2,
+     "more_than_30_days_early": 13,
+     "share_more_than_30": 3.4
+    },
+    "relation": {
+     "right": 381,
+     "files": 381,
+     "share": 100.0,
+     "median_days_early": null,
+     "more_than_30_days_early": 0,
+     "share_more_than_30": 0.0
+    }
+   },
+   "set_by": {
+    "item": {
+     "files": 9,
+     "share": 2.4,
+     "interval_resampling_floors": [
+      0.0,
+      6.8
+     ],
+     "floors": 3
+    },
+    "relation": {
+     "files": 14,
+     "share": 3.7,
+     "interval_resampling_floors": [
+      0.2,
+      10.0
+     ],
+     "floors": 4
+    }
+   },
+   "set_by_item_or_relation": {
+    "files": 23,
+    "share": 6.0,
+    "interval_resampling_floors": [
+     1.4,
+     13.7
+    ],
+    "floors": 7
+   },
+   "set_by_item, floor b1285": 0,
+   "right_in_test_W": {
+    "type": [
+     43,
+     85
+    ],
+    "container": [
+     44,
+     85
+    ],
+    "name": [
+     53,
+     85
+    ],
+    "tensor": [
+     76,
+     85
+    ],
+    "item": [
+     79,
+     85
+    ],
+    "relation": [
+     81,
+     85
+    ]
+   },
+   "floor b1285 in test W": [
+    0,
+    0
+   ],
+   "names only, without b1285": {
+    "wrong": 23,
+    "median_days_early": 86.2,
+    "under_3_days": 0,
+    "more_than_30": 14
+   },
+   "cases": [
+    [
+     "relation",
+     "b10749",
+     "gemma4-assistant",
+     "check",
+     "assertion hparams.n_layer_nextn < hparams.n_layer_all",
+     6
+    ],
+    [
+     "relation",
+     "b10212",
+     "qwen35",
+     "missing tensor",
+     "blk.%d.attn_norm.weight",
+     5
+    ],
+    [
+     "item",
+     "b2167",
+     "bert",
+     "missing key",
+     "bert.pooling_layer",
+     4
+    ],
+    [
+     "item",
+     "b8751",
+     "gemma4",
+     "missing tensor",
+     "blk.%d.attn_k.weight",
+     3
+    ],
+    [
+     "relation",
+     "b7127",
+     "deepseek2",
+     "missing key",
+     "deepseek2.attention.q_lora_rank",
+     1
+    ],
+    [
+     "relation",
+     "b11870",
+     "dflash",
+     "missing tensor",
+     "output_hc_fn.weight",
+     1
+    ],
+    [
+     "relation",
+     "b10749",
+     "nemotron_h_moe",
+     "key type",
+     "nemotron_h_moe.feed_forward_length has 53 entries, 52 expected",
+     1
+    ],
+    [
+     "item",
+     "b2167",
+     "nomic-bert",
+     "missing key",
+     "nomic-bert.pooling_layer",
+     1
+    ],
+    [
+     "item",
+     "b6000",
+     "deepseek2",
+     "missing key",
+     "deepseek2.rope.scaling.yarn_log_multiplier",
+     1
+    ]
+   ]
+  }
+ },
+ "transformers": {
+  "random": {
+   "ladder": {
+    "type": {
+     "right": 1821,
+     "files": 1941,
+     "share": 93.8,
+     "median_days_early": 467.0,
+     "more_than_30_days_early": 120,
+     "share_more_than_30": 6.2
+    },
+    "name": {
+     "right": 1920,
+     "files": 1941,
+     "share": 98.9,
+     "median_days_early": 351.0,
+     "more_than_30_days_early": 18,
+     "share_more_than_30": 0.9
+    },
+    "item": {
+     "right": 1940,
+     "files": 1941,
+     "share": 99.9,
+     "median_days_early": 1.0,
+     "more_than_30_days_early": 0,
+     "share_more_than_30": 0.0
+    },
+    "relation": {
+     "right": 1941,
+     "files": 1941,
+     "share": 100.0,
+     "median_days_early": null,
+     "more_than_30_days_early": 0,
+     "share_more_than_30": 0.0
+    }
+   },
+   "set_by": {
+    "name": {
+     "files": 99,
+     "share": 5.1,
+     "interval_resampling_floors": [
+      0.0,
+      21.3
+     ],
+     "floors": 1
+    },
+    "item": {
+     "files": 20,
+     "share": 1.0,
+     "interval_resampling_floors": [
+      0.2,
+      3.4
+     ],
+     "floors": 7
+    },
+    "relation": {
+     "files": 1,
+     "share": 0.1,
+     "interval_resampling_floors": [
+      0.0,
+      0.3
+     ],
+     "floors": 1
+    }
+   },
+   "set_by_item_or_relation": {
+    "files": 21,
+    "share": 1.1,
+    "interval_resampling_floors": [
+     0.2,
+     3.6
+    ],
+    "floors": 7
+   },
+   "all_but_type": {
+    "files": 120,
+    "share": 6.2,
+    "interval_resampling_floors": [
+     0.4,
+     23.3
+    ],
+    "floors": 8
+   },
+   "floor inside the window": {
+    "type": [
+     1080,
+     1200
+    ],
+    "name": [
+     1179,
+     1200
+    ],
+    "item": [
+     1199,
+     1200
+    ],
+    "relation": [
+     1200,
+     1200
+    ]
+   },
+   "installations": {
+    "type": [
+     276,
+     295
+    ],
+    "name": [
+     292,
+     295
+    ],
+    "item": [
+     295,
+     295
+    ],
+    "relation": [
+     295,
+     295
+    ]
+   },
+   "cases": [
+    [
+     "name",
+     "4.43.0",
+     "llama",
+     "ValueError",
+     "`rope_scaling` must be a dictionary with two fields, `type` and `facto",
+     98
+    ],
+    [
+     "item",
+     "5.15.0",
+     "gemma4",
+     "AmbiguousGlobalPerLayerAttributeError",
+     "'head_dim' is a per-layer attribute and may vary across layers. Access",
+     3
+    ],
+    [
+     "item",
+     "4.43.2",
+     "llama",
+     "KeyError",
+     "'rope_type'",
+     2
+    ],
+    [
+     "item",
+     "4.39.1",
+     "llava",
+     "AttributeError",
+     "can't set attribute 'vocab_size'",
+     2
+    ],
+    [
+     "item",
+     "5.1.0",
+     "qwen3_omni_moe",
+     "AttributeError",
+     "'Qwen3OmniMoeTalkerCodePredictorConfig' object has no attribute 'use_s",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "roberta",
+     "TypeError",
+     "Field 'id2label' with value {'0': 0, '1': 1, '2': 2, '3': 3, '4': 4} d",
+     1
+    ],
+    [
+     "item",
+     "5.5.0",
+     "gpt2",
+     "TypeError",
+     "Field 'resid_pdrop' expected float, got int (value: 0)",
+     1
+    ],
+    [
+     "item",
+     "5.15.0",
+     "gemma4_text",
+     "AmbiguousGlobalPerLayerAttributeError",
+     "'head_dim' is a per-layer attribute and may vary across layers. Access",
+     1
+    ],
+    [
+     "item",
+     "4.43.2",
+     "llama",
+     "ValueError",
+     "`rope_scaling`'s factor field must be a float >= 1, got 8",
+     1
+    ],
+    [
+     "item",
+     "5.24.0",
+     "detr",
+     "TypeError",
+     "Field 'dilation' expected bool, got NoneType (value: None)",
+     1
+    ],
+    [
+     "item",
+     "4.43.2",
+     "llama",
+     "ValueError",
+     "`rope_scaling`'s factor field must be a float >= 1, got 32",
+     1
+    ],
+    [
+     "relation",
+     "4.43.2",
+     "llama",
+     "ValueError",
+     "`rope_scaling`'s original_max_position_embeddings field must be less t",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "distilbert",
+     "TypeError",
+     "Field 'id2label' with value {'0': 0, '1': 1} doesn't match any type in",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "bert",
+     "TypeError",
+     "Field 'id2label' with value {'0': 0, '1': 40, '2': 80, '3': 120, '4': ",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "olmo3",
+     "AttributeError",
+     "'float' object has no attribute 'get'",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "bert",
+     "TypeError",
+     "Field 'id2label' with value {'0': 0, '1': 1} doesn't match any type in",
+     1
+    ],
+    [
+     "name",
+     "4.43.0",
+     "llava",
+     "ValueError",
+     "`rope_scaling` must be a dictionary with two fields, `type` and `facto",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "opt",
+     "TypeError",
+     "Field 'id2label' with value {'0': 0, '1': 1} doesn't match any type in",
+     1
+    ],
+    [
+     "item",
+     "5.18.0",
+     "convnextv2",
+     "TypeError",
+     "Field 'id2label' with value {'0': 0, '1': 1, '2': 2, '3': 3, '4': 4, '",
+     1
+    ]
+   ]
+  },
+  "top": {
+   "ladder": {
+    "type": {
+     "right": 360,
+     "files": 365,
+     "share": 98.6,
+     "median_days_early": 467.0,
+     "more_than_30_days_early": 5,
+     "share_more_than_30": 1.4
+    },
+    "name": {
+     "right": 362,
+     "files": 365,
+     "share": 99.2,
+     "median_days_early": 102.2,
+     "more_than_30_days_early": 3,
+     "share_more_than_30": 0.8
+    },
+    "item": {
+     "right": 364,
+     "files": 365,
+     "share": 99.7,
+     "median_days_early": 36.1,
+     "more_than_30_days_early": 1,
+     "share_more_than_30": 0.3
+    },
+    "relation": {
+     "right": 365,
+     "files": 365,
+     "share": 100.0,
+     "median_days_early": null,
+     "more_than_30_days_early": 0,
+     "share_more_than_30": 0.0
+    }
+   },
+   "set_by": {
+    "name": {
+     "files": 2,
+     "share": 0.5,
+     "interval_resampling_floors": [
+      0.0,
+      2.3
+     ],
+     "floors": 1
+    },
+    "item": {
+     "files": 2,
+     "share": 0.5,
+     "interval_resampling_floors": [
+      0.0,
+      1.8
+     ],
+     "floors": 2
+    },
+    "relation": {
+     "files": 1,
+     "share": 0.3,
+     "interval_resampling_floors": [
+      0.0,
+      1.1
+     ],
+     "floors": 1
+    }
+   },
+   "set_by_item_or_relation": {
+    "files": 3,
+    "share": 0.8,
+    "interval_resampling_floors": [
+     0.0,
+     2.4
+    ],
+    "floors": 3
+   },
+   "all_but_type": {
+    "files": 5,
+    "share": 1.4,
+    "interval_resampling_floors": [
+     0.2,
+     3.9
+    ],
+    "floors": 4
+   },
+   "floor inside the window": {
+    "type": [
+     259,
+     264
+    ],
+    "name": [
+     261,
+     264
+    ],
+    "item": [
+     263,
+     264
+    ],
+    "relation": [
+     264,
+     264
+    ]
+   },
+   "cases": [
+    [
+     "name",
+     "4.43.0",
+     "llama",
+     "ValueError",
+     "`rope_scaling` must be a dictionary with two fields, `type` and `facto",
+     2
+    ],
+    [
+     "item",
+     "5.18.0",
+     "gemma3",
+     "AttributeError",
+     "'float' object has no attribute 'get'",
+     1
+    ],
+    [
+     "item",
+     "4.39.1",
+     "llava",
+     "AttributeError",
+     "can't set attribute 'vocab_size'",
+     1
+    ],
+    [
+     "relation",
+     "5.20.0",
+     "vibevoice",
+     "ValueError",
+     "`diffusion_head_config.hidden_size` (3584) must match `text_config.hid",
+     1
+    ]
+   ]
+  }
+ },
+ "relations": {
+  "files": 107,
+  "every_size_occurs_in_a_file_that_loads": 99,
+  "by_floor": {
+   "b3436 True": 95,
+   "b11669 False": 2,
+   "b10749 False": 2,
+   "b3633 True": 2,
+   "b10749 True": 1,
+   "b3173 False": 2,
+   "b5530 True": 1,
+   "b3436 False": 1,
+   "b4896 False": 1
+  }
+ }
+}

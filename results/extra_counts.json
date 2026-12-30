@@ -1,0 +1,182 @@
+{
+ "ollama_release_age_at_report_days": {
+  "loaded": {
+   "n": 228,
+   "median": 5.5,
+   "p75": 11.2,
+   "p90": 22.6,
+   "over_30": 10
+  },
+  "contract": {
+   "n": 50,
+   "median": 3.3,
+   "p75": 22.2,
+   "p90": 69.1,
+   "over_30": 8
+  },
+  "other_failure": {
+   "n": 7,
+   "median": 5.9,
+   "p75": 21.2,
+   "p90": 24.6,
+   "over_30": 0
+  }
+ },
+ "contract_changing_releases": {
+  "2023": 17,
+  "2024": 99,
+  "2025": 84,
+  "2026": 162
+ },
+ "releases_per_year": {
+  "2023": 487,
+  "2024": 1710,
+  "2025": 2277,
+  "2026": 4200
+ },
+ "ollama_failures_own_engine_lists_the_architecture": 18,
+ "ollama_failures_advice": {
+  "counts": {
+   "a newer Ollama release loads it": 10,
+   "left out: the reporter's release accepts the value": 2,
+   "upstream loads it, no Ollama release does yet": 28,
+   "(of the two rows not loadable yet, loadable in a later Ollama release)": 29,
+   "no upstream release yet": 1,
+   "upstream never accepts it": 9
+  },
+  "issues": {
+   "a newer Ollama release loads it": [
+    "3281",
+    "4574",
+    "5369",
+    "4969",
+    "4939",
+    "4907",
+    "6016",
+    "5897",
+    "9493",
+    "10454"
+   ],
+   "left out: the reporter's release accepts the value": [
+    "3686",
+    "5627"
+   ],
+   "upstream loads it, no Ollama release does yet": [
+    "4629",
+    "4404",
+    "4002",
+    "9682",
+    "11816",
+    "11663",
+    "13049",
+    "12944",
+    "12897",
+    "12896",
+    "13324",
+    "14499",
+    "14481",
+    "14636",
+    "14631",
+    "14524",
+    "14513",
+    "14512",
+    "15834",
+    "15747",
+    "15546",
+    "15508",
+    "15499",
+    "15354",
+    "16164",
+    "19347",
+    "19186",
+    "19817"
+   ],
+   "no upstream release yet": [
+    "6721"
+   ],
+   "upstream never accepts it": [
+    "13194",
+    "13177",
+    "16014",
+    "16664",
+    "16547",
+    "17638",
+    "18486",
+    "20353",
+    "20267"
+   ]
+  }
+ },
+ "ollama_failures_advice_own_engine_counted": {
+  "counts": {
+   "a newer Ollama release loads it": 13,
+   "left out: the reporter's release accepts the value": 20,
+   "upstream loads it, no Ollama release does yet": 9,
+   "(of the two rows not loadable yet, loadable in a later Ollama release)": 10,
+   "no upstream release yet": 1,
+   "upstream never accepts it": 7
+  },
+  "issues": {
+   "a newer Ollama release loads it": [
+    "3281",
+    "4574",
+    "5369",
+    "4969",
+    "4939",
+    "4907",
+    "6016",
+    "5897",
+    "9493",
+    "10454",
+    "13177",
+    "16164",
+    "16014"
+   ],
+   "left out: the reporter's release accepts the value": [
+    "3686",
+    "5627",
+    "9682",
+    "12944",
+    "12897",
+    "12896",
+    "13324",
+    "14499",
+    "14481",
+    "14636",
+    "14631",
+    "14524",
+    "14513",
+    "14512",
+    "15834",
+    "15747",
+    "15546",
+    "15508",
+    "15499",
+    "15354"
+   ],
+   "upstream loads it, no Ollama release does yet": [
+    "4629",
+    "4404",
+    "4002",
+    "11816",
+    "11663",
+    "13049",
+    "19347",
+    "19186",
+    "19817"
+   ],
+   "no upstream release yet": [
+    "6721"
+   ],
+   "upstream never accepts it": [
+    "13194",
+    "16664",
+    "16547",
+    "17638",
+    "18486",
+    "20353",
+    "20267"
+   ]
+  }
+ }
+}

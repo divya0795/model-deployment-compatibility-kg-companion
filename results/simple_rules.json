@@ -1,0 +1,114 @@
+{
+ "cells": 4872,
+ "failing": 2296,
+ "always loads": {
+  "wrong": 2296,
+  "missed": 2296,
+  "false_alarms": 0,
+  "sensitivity": 0.0,
+  "specificity": 1.0,
+  "balanced": 0.5,
+  "ci": [
+   0.5,
+   0.5
+  ]
+ },
+ "release no older than the file": {
+  "wrong": 696,
+  "missed": 0,
+  "false_alarms": 696,
+  "sensitivity": 1.0,
+  "specificity": 0.73,
+  "balanced": 0.865,
+  "ci": [
+   0.811,
+   0.914
+  ]
+ },
+ "release no older than the base model's first GGUF": {
+  "wrong": 676,
+  "missed": 0,
+  "false_alarms": 676,
+  "sensitivity": 1.0,
+  "specificity": 0.738,
+  "balanced": 0.869,
+  "ci": [
+   0.814,
+   0.918
+  ]
+ },
+ "supported-model list": {
+  "wrong": 1356,
+  "missed": 1142,
+  "false_alarms": 214,
+  "sensitivity": 0.503,
+  "specificity": 0.917,
+  "balanced": 0.71,
+  "ci": [
+   0.632,
+   0.784
+  ]
+ },
+ "architecture only": {
+  "wrong": 328,
+  "missed": 328,
+  "false_alarms": 0,
+  "sensitivity": 0.857,
+  "specificity": 1.0,
+  "balanced": 0.929,
+  "ci": [
+   0.864,
+   0.98
+  ]
+ },
+ "contract (five kinds)": {
+  "wrong": 20,
+  "missed": 20,
+  "false_alarms": 0,
+  "sensitivity": 0.991,
+  "specificity": 1.0,
+  "balanced": 0.996,
+  "ci": [
+   0.989,
+   1.0
+  ]
+ },
+ "contract (six kinds)": {
+  "wrong": 4,
+  "missed": 4,
+  "false_alarms": 0,
+  "sensitivity": 0.998,
+  "specificity": 1.0,
+  "balanced": 0.999,
+  "ci": [
+   0.997,
+   1.0
+  ]
+ },
+ "contract (both sides)": {
+  "wrong": 4,
+  "missed": 4,
+  "false_alarms": 0,
+  "sensitivity": 0.998,
+  "specificity": 1.0,
+  "balanced": 0.999,
+  "ci": [
+   0.997,
+   1.0
+  ]
+ },
+ "days the upload date exceeds the floor, random": {
+  "n": 981,
+  "q25": 78,
+  "median": 258,
+  "q75": 614,
+  "over_180": 0.6024464831804281
+ },
+ "days the upload date exceeds the floor, top": {
+  "n": 325,
+  "q25": 5,
+  "median": 65,
+  "q75": 143,
+  "over_180": 0.18769230769230769
+ }
+}

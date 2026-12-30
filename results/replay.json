@@ -1,0 +1,386 @@
+{
+ "files": 3191,
+ "files_refused": 592,
+ "files_refused_that_existed": 45,
+ "releases_with_losses": 14,
+ "alarms": 10,
+ "list": [
+  {
+   "release": "b2139",
+   "date": "2024-02-13",
+   "headers_available": 55,
+   "refused_in_census": 17,
+   "refused_existing": 0,
+   "architectures": [],
+   "why": {},
+   "examples": []
+  },
+  {
+   "release": "b2680",
+   "date": "2024-04-16",
+   "headers_available": 109,
+   "refused_in_census": 2,
+   "refused_existing": 0,
+   "architectures": [],
+   "why": {},
+   "examples": []
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "headers_available": 129,
+   "refused_in_census": 491,
+   "refused_existing": 0,
+   "architectures": [],
+   "why": {},
+   "examples": []
+  },
+  {
+   "release": "b3051",
+   "date": "2024-05-30",
+   "headers_available": 186,
+   "refused_in_census": 7,
+   "refused_existing": 0,
+   "architectures": [],
+   "why": {},
+   "examples": []
+  },
+  {
+   "release": "b3456",
+   "date": "2024-07-25",
+   "headers_available": 279,
+   "refused_in_census": 8,
+   "refused_existing": 6,
+   "architectures": [
+    "phi3"
+   ],
+   "why": {
+    "missing key": 6
+   },
+   "examples": [
+    [
+     "MugenYume/phi-3.1-abliterated-Q4_K_M-GGUF",
+     "phi3",
+     "missing key",
+     "b3564",
+     16.2
+    ],
+    [
+     "aifeifei798/Phi-3-song-lyrics-1.1-Q8_0-GGUF",
+     "phi3",
+     "missing key",
+     "b3564",
+     16.2
+    ],
+    [
+     "e2jhiubyiiyvw/Phi-3-medium-128k-instruct-Q5_K_M-GGUF",
+     "phi3",
+     "missing key",
+     "b3564",
+     16.2
+    ],
+    [
+     "elysiantech/phi-3-mini-4k-instruct-GGUF",
+     "phi3",
+     "missing key",
+     "b3564",
+     16.2
+    ]
+   ]
+  },
+  {
+   "release": "b3990",
+   "date": "2024-10-30",
+   "headers_available": 516,
+   "refused_in_census": 7,
+   "refused_existing": 7,
+   "architectures": [
+    "llama"
+   ],
+   "why": {
+    "tensors": 7
+   },
+   "examples": [
+    [
+     "Artefact2/Proctora-GGUF",
+     "llama",
+     "tensors",
+     null,
+     null
+    ],
+    [
+     "TheBloke/Chupacabra-8x7B-MoE-GGUF",
+     "llama",
+     "tensors",
+     null,
+     null
+    ],
+    [
+     "TheBloke/notux-8x7b-v1-GGUF",
+     "llama",
+     "tensors",
+     null,
+     null
+    ],
+    [
+     "bartowski/Cerebrum-1.0-8x7b-GGUF-old",
+     "llama",
+     "tensors",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "release": "b4262",
+   "date": "2024-12-04",
+   "headers_available": 656,
+   "refused_in_census": 1,
+   "refused_existing": 1,
+   "architectures": [
+    "minicpm"
+   ],
+   "why": {
+    "missing key": 1
+   },
+   "examples": [
+    [
+     "RichardErkhov/Vikhrmodels_-_Mini-cpm-vikhr-gguf",
+     "minicpm",
+     "missing key",
+     "b6602",
+     296.5
+    ]
+   ]
+  },
+  {
+   "release": "b4282",
+   "date": "2024-12-07",
+   "headers_available": 666,
+   "refused_in_census": 9,
+   "refused_existing": 8,
+   "architectures": [
+    "falcon",
+    "gemma2",
+    "llama",
+    "qwen2"
+   ],
+   "why": {
+    "type": 8
+   },
+   "examples": [
+    [
+     "bartowski/Qwen2.5-7B-Instruct-GGUF",
+     "qwen2",
+     "type",
+     null,
+     null
+    ],
+    [
+     "mradermacher/Gemma-2-Ataraxy-9B-i1-GGUF",
+     "gemma2",
+     "type",
+     null,
+     null
+    ],
+    [
+     "mradermacher/MT-Gen3-GB-gemma-2-9B-GGUF",
+     "gemma2",
+     "type",
+     null,
+     null
+    ],
+    [
+     "mradermacher/WordWoven-2x7B-GGUF",
+     "llama",
+     "type",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "release": "b4351",
+   "date": "2024-12-18",
+   "headers_available": 712,
+   "refused_in_census": 2,
+   "refused_existing": 1,
+   "architectures": [
+    "llama"
+   ],
+   "why": {
+    "pre": 1
+   },
+   "examples": [
+    [
+     "lmstudio-community/Falcon3-7B-Instruct-GGUF",
+     "llama",
+     "pre",
+     "b4376",
+     4.9
+    ]
+   ]
+  },
+  {
+   "release": "b4464",
+   "date": "2025-01-12",
+   "headers_available": 823,
+   "refused_in_census": 2,
+   "refused_existing": 2,
+   "architectures": [
+    "llama"
+   ],
+   "why": {
+    "tensor shape": 2
+   },
+   "examples": [
+    [
+     "mradermacher/LoomAI-GGUF",
+     "llama",
+     "tensor shape",
+     null,
+     null
+    ],
+    [
+     "mradermacher/Sinhala-Translate-and-Dolly-Llama-7b-GGUF",
+     "llama",
+     "tensor shape",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "release": "b7434",
+   "date": "2025-12-16",
+   "headers_available": 1801,
+   "refused_in_census": 40,
+   "refused_existing": 9,
+   "architectures": [
+    "lfm2"
+   ],
+   "why": {
+    "tensors": 9
+   },
+   "examples": [
+    [
+     "LiquidAI/LFM2-700M-GGUF",
+     "lfm2",
+     "tensors",
+     "b7438",
+     0.2
+    ],
+    [
+     "mradermacher/Hala-700M-GGUF",
+     "lfm2",
+     "tensors",
+     "b7438",
+     0.2
+    ],
+    [
+     "mradermacher/LFM2-1.2B-LEAP-multi-counselor-GGUF",
+     "lfm2",
+     "tensors",
+     "b7438",
+     0.2
+    ],
+    [
+     "mradermacher/LFM2-350M-Math-GGUF",
+     "lfm2",
+     "tensors",
+     "b7438",
+     0.2
+    ]
+   ]
+  },
+  {
+   "release": "b8238",
+   "date": "2026-03-08",
+   "headers_available": 1951,
+   "refused_in_census": 1,
+   "refused_existing": 1,
+   "architectures": [
+    "llama4"
+   ],
+   "why": {
+    "check": 1
+   },
+   "examples": [
+    [
+     "DevQuasar/facebook.MobileLLM-R1-950M-GGUF",
+     "llama4",
+     "check",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "release": "b8517",
+   "date": "2026-03-25",
+   "headers_available": 2000,
+   "refused_in_census": 3,
+   "refused_existing": 1,
+   "architectures": [
+    "minicpm"
+   ],
+   "why": {
+    "tensors": 1
+   },
+   "examples": [
+    [
+     "openbmb/MiniCPM4-0.5B-QAT-Int4-GGUF",
+     "minicpm",
+     "tensors",
+     "b8580",
+     4.3
+    ]
+   ]
+  },
+  {
+   "release": "b10741",
+   "date": "2026-09-01",
+   "headers_available": 2568,
+   "refused_in_census": 10,
+   "refused_existing": 9,
+   "architectures": [
+    "gemma4-assistant",
+    "nemotron_h_moe"
+   ],
+   "why": {
+    "check": 7,
+    "key type": 2
+   },
+   "examples": [
+    [
+     "Disya/gemma-4-12B-it-qat-q4_0-unquantized-assistant-gguf",
+     "gemma4-assistant",
+     "check",
+     "b10749",
+     0.2
+    ],
+    [
+     "HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP",
+     "gemma4-assistant",
+     "check",
+     "b10749",
+     0.2
+    ],
+    [
+     "bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
+     "nemotron_h_moe",
+     "key type",
+     "b10749",
+     0.2
+    ],
+    [
+     "ggml-org/gemma-4-12B-it-GGUF",
+     "gemma4-assistant",
+     "check",
+     "b10749",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

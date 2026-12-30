@@ -1,0 +1,497 @@
+{
+ "files": 3191,
+ "files_that_lost_support": 592,
+ "events": 30,
+ "releases": 14,
+ "by_side": {
+  "needs": 21,
+  "demands": 9
+ },
+ "repaired": {
+  "needs": 15,
+  "demands": 7
+ },
+ "list": [
+  {
+   "release": "b2139",
+   "date": "2024-02-13",
+   "architecture": "bert",
+   "reason": "missing key",
+   "detail": "bert.pooling_layer",
+   "files": 17,
+   "random": 13,
+   "top": 4,
+   "accepted_again": [
+    "b2167",
+    "b2327"
+   ],
+   "never_again": 0,
+   "days": 3.2,
+   "example": "CompendiumLabs/bge-base-en-v1.5-gguf"
+  },
+  {
+   "release": "b2680",
+   "date": "2024-04-16",
+   "architecture": "bert",
+   "reason": "missing key",
+   "detail": "general.name",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [
+    "b2687"
+   ],
+   "never_again": 0,
+   "days": 0.6,
+   "example": "neuvatai/Vatvibes"
+  },
+  {
+   "release": "b2680",
+   "date": "2024-04-16",
+   "architecture": "llama",
+   "reason": "missing key",
+   "detail": "general.name",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [
+    "b2687"
+   ],
+   "never_again": 0,
+   "days": 0.6,
+   "example": "RichardErkhov/MTSAIR_-_multi_verse_model-gguf"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "bert",
+   "reason": "pre",
+   "detail": "",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [
+    "b4362"
+   ],
+   "never_again": 0,
+   "days": 234.0,
+   "example": "chasenorman/premise-selector-v4.36.0"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "bloom",
+   "reason": "pre",
+   "detail": "",
+   "files": 3,
+   "random": 3,
+   "top": 0,
+   "accepted_again": [
+    "b3146",
+    "b3587"
+   ],
+   "never_again": 0,
+   "days": 45.8,
+   "example": "RichardErkhov/MaLA-LM_-_lucky52-bloom-7b1-no-37-gguf"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "command-r",
+   "reason": "pre",
+   "detail": "",
+   "files": 3,
+   "random": 3,
+   "top": 0,
+   "accepted_again": [
+    "b2791"
+   ],
+   "never_again": 0,
+   "days": 5.6,
+   "example": "PhucMinh111/aya-cpo-50-Q4_K_M-GGUF"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "gpt2",
+   "reason": "pre",
+   "detail": "",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 1,
+   "days": null,
+   "example": "preethi0701/Biomedlm"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "llama",
+   "reason": "pre",
+   "detail": "",
+   "files": 87,
+   "random": 84,
+   "top": 3,
+   "accepted_again": [
+    "b2803",
+    "b2811",
+    "b2813",
+    "b3001",
+    "b3248",
+    "b3426",
+    "b3440",
+    "b4341",
+    "b5173",
+    "b5341",
+    "b5869",
+    "b9354"
+   ],
+   "never_again": 0,
+   "days": 8.2,
+   "example": "BrainWave-ML/SmolLM2-1.7b-orpo-chat-gguf"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "olmo",
+   "reason": "pre",
+   "detail": "",
+   "files": 4,
+   "random": 4,
+   "top": 0,
+   "accepted_again": [
+    "b2803"
+   ],
+   "never_again": 0,
+   "days": 8.2,
+   "example": "BricksDisplay/OuteTTS-0.3-1B-GGUF"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "phi2",
+   "reason": "pre",
+   "detail": "",
+   "files": 8,
+   "random": 8,
+   "top": 0,
+   "accepted_again": [
+    "b3324"
+   ],
+   "never_again": 0,
+   "days": 67.1,
+   "example": "BramVanroy/fietje-2-chat-gguf"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "phi3",
+   "reason": "pre",
+   "detail": "",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [
+    "b2811"
+   ],
+   "never_again": 0,
+   "days": 8.9,
+   "example": "Berom0227/Semantic-Concern-SLM-Phi-gguf"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "qwen2",
+   "reason": "pre",
+   "detail": "",
+   "files": 379,
+   "random": 372,
+   "top": 8,
+   "accepted_again": [
+    "b2813",
+    "b4514",
+    "b5853"
+   ],
+   "never_again": 0,
+   "days": 8.9,
+   "example": "111deblina/qwen-ats-model"
+  },
+  {
+   "release": "b2761",
+   "date": "2024-04-29",
+   "architecture": "stablelm",
+   "reason": "pre",
+   "detail": "",
+   "files": 4,
+   "random": 4,
+   "top": 0,
+   "accepted_again": [
+    "b2803",
+    "b2933"
+   ],
+   "never_again": 0,
+   "days": 8.2,
+   "example": "Dzluck/stable-code-instruct-3b-GGUF"
+  },
+  {
+   "release": "b3051",
+   "date": "2024-05-30",
+   "architecture": "bert",
+   "reason": "tokenizer",
+   "detail": "",
+   "files": 4,
+   "random": 4,
+   "top": 0,
+   "accepted_again": [
+    "b3229"
+   ],
+   "never_again": 0,
+   "days": 26.1,
+   "example": "Merlinoz11/DeepPulse-Embedding-m3-Q8_0-GGUF"
+  },
+  {
+   "release": "b3051",
+   "date": "2024-05-30",
+   "architecture": "llama",
+   "reason": "tokenizer",
+   "detail": "",
+   "files": 3,
+   "random": 1,
+   "top": 2,
+   "accepted_again": [
+    "b3229",
+    "b9270"
+   ],
+   "never_again": 0,
+   "days": 26.1,
+   "example": "HuggingFaceBio/Carbon-3B-GGUF"
+  },
+  {
+   "release": "b3456",
+   "date": "2024-07-25",
+   "architecture": "phi3",
+   "reason": "missing key",
+   "detail": "phi3.attention.sliding_window",
+   "files": 8,
+   "random": 8,
+   "top": 0,
+   "accepted_again": [
+    "b3564"
+   ],
+   "never_again": 0,
+   "days": 16.2,
+   "example": "MugenYume/phi-3.1-abliterated-Q4_K_M-GGUF"
+  },
+  {
+   "release": "b3990",
+   "date": "2024-10-30",
+   "architecture": "llama",
+   "reason": "tensors",
+   "detail": "",
+   "files": 7,
+   "random": 7,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 7,
+   "days": null,
+   "example": "Artefact2/Proctora-GGUF"
+  },
+  {
+   "release": "b4262",
+   "date": "2024-12-04",
+   "architecture": "minicpm",
+   "reason": "missing key",
+   "detail": "minicpm.embedding_scale",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [
+    "b6602"
+   ],
+   "never_again": 0,
+   "days": 296.5,
+   "example": "RichardErkhov/Vikhrmodels_-_Mini-cpm-vikhr-gguf"
+  },
+  {
+   "release": "b4282",
+   "date": "2024-12-07",
+   "architecture": "falcon",
+   "reason": "type",
+   "detail": "",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 1,
+   "days": null,
+   "example": "mradermacher/falcon-11B-i1-GGUF"
+  },
+  {
+   "release": "b4282",
+   "date": "2024-12-07",
+   "architecture": "gemma2",
+   "reason": "type",
+   "detail": "",
+   "files": 2,
+   "random": 2,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 2,
+   "days": null,
+   "example": "mradermacher/Gemma-2-Ataraxy-9B-i1-GGUF"
+  },
+  {
+   "release": "b4282",
+   "date": "2024-12-07",
+   "architecture": "llama",
+   "reason": "type",
+   "detail": "",
+   "files": 4,
+   "random": 4,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 4,
+   "days": null,
+   "example": "bartowski/NaturalLM-7B-Instruct-GGUF"
+  },
+  {
+   "release": "b4282",
+   "date": "2024-12-07",
+   "architecture": "qwen2",
+   "reason": "type",
+   "detail": "",
+   "files": 2,
+   "random": 1,
+   "top": 1,
+   "accepted_again": [],
+   "never_again": 2,
+   "days": null,
+   "example": "bartowski/Qwen2.5-7B-Instruct-GGUF"
+  },
+  {
+   "release": "b4351",
+   "date": "2024-12-18",
+   "architecture": "llama",
+   "reason": "pre",
+   "detail": "",
+   "files": 2,
+   "random": 2,
+   "top": 0,
+   "accepted_again": [
+    "b4376"
+   ],
+   "never_again": 0,
+   "days": 4.9,
+   "example": "lmstudio-community/Falcon3-7B-Instruct-GGUF"
+  },
+  {
+   "release": "b4464",
+   "date": "2025-01-12",
+   "architecture": "llama",
+   "reason": "tensor shape",
+   "detail": "token_embd.weight",
+   "files": 2,
+   "random": 2,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 2,
+   "days": null,
+   "example": "mradermacher/LoomAI-GGUF"
+  },
+  {
+   "release": "b7434",
+   "date": "2025-12-16",
+   "architecture": "lfm2",
+   "reason": "tensors",
+   "detail": "",
+   "files": 33,
+   "random": 24,
+   "top": 9,
+   "accepted_again": [
+    "b7438"
+   ],
+   "never_again": 0,
+   "days": 0.2,
+   "example": "AndyVampiro/Patricia_V12"
+  },
+  {
+   "release": "b7434",
+   "date": "2025-12-16",
+   "architecture": "lfm2moe",
+   "reason": "tensors",
+   "detail": "",
+   "files": 7,
+   "random": 4,
+   "top": 3,
+   "accepted_again": [
+    "b7464"
+   ],
+   "never_again": 0,
+   "days": 1.4,
+   "example": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
+  },
+  {
+   "release": "b8238",
+   "date": "2026-03-08",
+   "architecture": "llama4",
+   "reason": "check",
+   "detail": "std::runtime_error ( arch_name ( ) +  model cannot have zero experts )",
+   "files": 1,
+   "random": 1,
+   "top": 0,
+   "accepted_again": [],
+   "never_again": 1,
+   "days": null,
+   "example": "DevQuasar/facebook.MobileLLM-R1-950M-GGUF"
+  },
+  {
+   "release": "b8517",
+   "date": "2026-03-25",
+   "architecture": "minicpm",
+   "reason": "tensors",
+   "detail": "",
+   "files": 3,
+   "random": 2,
+   "top": 1,
+   "accepted_again": [
+    "b8580"
+   ],
+   "never_again": 0,
+   "days": 4.3,
+   "example": "ggml-org/VoxCPM2-GGUF"
+  },
+  {
+   "release": "b10741",
+   "date": "2026-09-01",
+   "architecture": "gemma4-assistant",
+   "reason": "check",
+   "detail": "assertion hparams.n_layer_nextn < hparams.n_layer_all",
+   "files": 8,
+   "random": 2,
+   "top": 6,
+   "accepted_again": [
+    "b10749"
+   ],
+   "never_again": 0,
+   "days": 0.2,
+   "example": "Disya/gemma-4-12B-it-qat-q4_0-unquantized-assistant-gguf"
+  },
+  {
+   "release": "b10741",
+   "date": "2026-09-01",
+   "architecture": "nemotron_h_moe",
+   "reason": "key type",
+   "detail": "nemotron_h_moe.feed_forward_length has 53 entries, 52 expected",
+   "files": 2,
+   "random": 1,
+   "top": 1,
+   "accepted_again": [
+    "b10749"
+   ],
+   "never_again": 0,
+   "days": 0.2,
+   "example": "bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF"
+  }
+ ]
+}

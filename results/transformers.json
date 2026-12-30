@@ -1,0 +1,874 @@
+{
+ "outcomes": {
+  "random": {
+   "eligible": 1979,
+   "no config.json": 874,
+   "gated": 38,
+   "own code": 84,
+   "no model_type": 23,
+   "not valid JSON": 2
+  },
+  "top": {
+   "no config.json": 61,
+   "eligible": 373,
+   "own code": 25,
+   "no model_type": 30,
+   "gated": 11
+  }
+ },
+ "environment_refusals": {},
+ "random": {
+  "files": 1979,
+  "open": 1941,
+  "dropped": 4,
+  "never": 34,
+  "floor_after_first": 1213,
+  "floor_set_by": {
+   "need": 1061,
+   "demand": 152
+  },
+  "demand_share": 7.8,
+  "demand_share_ci": [
+   6.7,
+   9.1
+  ],
+  "needs_alone_wrong": 152,
+  "needs_alone_days_early": 466,
+  "distinct_floors": 68,
+  "gap": 151,
+  "demand_lines": [
+   [
+    "raise ValueError( | llama",
+    99
+   ],
+   [
+    "raise TypeError( | mbart",
+    11
+   ],
+   [
+    "raise TypeError( | vision-encoder-decoder",
+    6
+   ],
+   [
+    "raise TypeError( | m2m_100",
+    5
+   ],
+   [
+    "raise AmbiguousGlobalPerLayerAttributeError( | gemma4",
+    3
+   ],
+   [
+    "raise TypeError( | olmo3",
+    2
+   ],
+   [
+    "raise ValueError(f\"`rope_scaling`'s factor field must be a float >= #, got {factor}\") | llama",
+    2
+   ],
+   [
+    "rope_type = rope_scaling[\"rope_type\"] | llama",
+    2
+   ],
+   [
+    "raise TypeError( | bert",
+    2
+   ],
+   [
+    "raise TypeError( | encoder-decoder",
+    2
+   ],
+   [
+    "super().__setattr__(key, value) | llava",
+    2
+   ],
+   [
+    "raise TypeError( | big_bird",
+    2
+   ]
+  ],
+  "dropped_why": [
+   [
+    "raise ValueError( | `problem_type=\"single_label_classification\"` requires `num_labels > 1`. For binary classif",
+    2
+   ],
+   [
+    "raise ValueError( | `num_hidden_layers` (1) must be equal to the number of `layer_types` (64)",
+    1
+   ],
+   [
+    "raise ValueError( | Unrecognized model type for subconfig: speech_to_text_2. Should contain one of gpt-sw3, af",
+    1
+   ]
+  ],
+  "never_why": [
+   [
+    "need step1",
+    12
+   ],
+   [
+    "need parler_tts",
+    2
+   ],
+   [
+    "need hybridbert",
+    2
+   ],
+   [
+    "need Sewy3",
+    1
+   ],
+   [
+    "need gpt2_causalm",
+    1
+   ],
+   [
+    "need roberta_causalm",
+    1
+   ],
+   [
+    "need gpt",
+    1
+   ],
+   [
+    "need loma",
+    1
+   ],
+   [
+    "need chess_transformer",
+    1
+   ],
+   [
+    "need wav2vec2-ebranchformer",
+    1
+   ],
+   [
+    "need cross-attention-sentence-classifier",
+    1
+   ],
+   [
+    "need RLDX-1",
+    1
+   ],
+   [
+    "need llaga",
+    1
+   ],
+   [
+    "need esmc_sae",
+    1
+   ],
+   [
+    "need i3",
+    1
+   ]
+  ],
+  "release_6_months_older_refuses": {
+   "all": [
+    253,
+    1945,
+    [
+     11.6,
+     14.6
+    ]
+   ],
+   "last_year": [
+    48,
+    407,
+    [
+     9.0,
+     15.3
+    ]
+   ]
+  },
+  "release_12_months_older_refuses": {
+   "all": [
+    520,
+    1945,
+    [
+     24.8,
+     28.7
+    ]
+   ],
+   "last_year": [
+    111,
+    407,
+    [
+     23.2,
+     31.8
+    ]
+   ]
+  },
+  "stamp": {
+   "later than the floor": 1731,
+   "stamped release studied": 1780,
+   "stamped release refuses": 12,
+   "stamped release refuses, not a development version": 5,
+   "earlier than the floor": 60,
+   "no stamp": 114,
+   "equal": 35,
+   "before 4.0": 1,
+   "refused_by_stamped_release": [
+    [
+     "AeonAIRisk/Qwen3.8-Flash-Next-Abliterated",
+     "5.8.0.dev0",
+     "5.16.0"
+    ],
+    [
+     "FinText/TimesFM_8M_2003_Augmented",
+     "4.47.1",
+     "4.52.1"
+    ],
+    [
+     "Francesco/resnet34-224-1k",
+     "4.17.0.dev0",
+     "4.18.0"
+    ],
+    [
+     "UiPath/pix2struct-vision-large",
+     "4.30.2",
+     "5.6.0"
+    ],
+    [
+     "azampatti/GLM-5.3-Flash-AZ",
+     "5.16.0",
+     "5.16.1"
+    ],
+    [
+     "bebbisingh/embeddinggemma-2",
+     "5.18.0.dev0",
+     "5.19.0"
+    ],
+    [
+     "danyaljj/gpt-j-6B-step-358500",
+     "4.10.0.dev0",
+     "4.11.0"
+    ],
+    [
+     "facebook/hiera-base-plus-224-mae-hf",
+     "4.41.0.dev0",
+     "4.43.0"
+    ],
+    [
+     "ghomasHudson/hotpotqa",
+     "4.10.0.dev0",
+     "4.11.0"
+    ],
+    [
+     "google/gemma-4-E4B-it-assistant",
+     "5.7.0.dev0",
+     "5.8.0"
+    ],
+    [
+     "shankinsonhf/GLM-5.3-Flash-NVFP4-W4A4-Experts",
+     "5.16.0",
+     "5.16.1"
+    ],
+    [
+     "willamazon1/qwen3.6-35b-a3b-miles-multievo-v2-iter004",
+     "4.57.1",
+     "5.2.0"
+    ]
+   ],
+   "releases_wrongly_excluded_median": 56
+  }
+ },
+ "top": {
+  "files": 373,
+  "open": 365,
+  "dropped": 4,
+  "never": 4,
+  "floor_after_first": 265,
+  "floor_set_by": {
+   "need": 256,
+   "demand": 9
+  },
+  "demand_share": 2.5,
+  "demand_share_ci": [
+   1.3,
+   4.6
+  ],
+  "needs_alone_wrong": 9,
+  "needs_alone_days_early": 558,
+  "distinct_floors": 55,
+  "gap": 8,
+  "demand_lines": [
+   [
+    "raise TypeError( | grounding-dino",
+    2
+   ],
+   [
+    "raise ValueError( | llama",
+    2
+   ],
+   [
+    "rope_type = rope_parameters.get(\"rope_type\", rope_parameters.get(\"type\", \"default\")) | gemma3",
+    1
+   ],
+   [
+    "raise TypeError( | m2m_100",
+    1
+   ],
+   [
+    "super().__setattr__(key, value) | llava",
+    1
+   ],
+   [
+    "raise ValueError( | vibevoice",
+    1
+   ],
+   [
+    "raise TypeError( | mbart",
+    1
+   ]
+  ],
+  "dropped_why": [
+   [
+    "self.head_dim = self.hidden_size // self.num_attention_heads | integer division or modulo by zero",
+    4
+   ]
+  ],
+  "never_why": [
+   [
+    "need deepseek_v41",
+    2
+   ],
+   [
+    "need zonos3_mini",
+    1
+   ],
+   [
+    "need xlm-token",
+    1
+   ]
+  ],
+  "release_6_months_older_refuses": {
+   "all": [
+    172,
+    369,
+    [
+     41.6,
+     51.7
+    ]
+   ],
+   "last_year": [
+    69,
+    83,
+    [
+     73.7,
+     89.7
+    ]
+   ]
+  },
+  "release_12_months_older_refuses": {
+   "all": [
+    214,
+    369,
+    [
+     52.9,
+     62.9
+    ]
+   ],
+   "last_year": [
+    78,
+    83,
+    [
+     86.7,
+     97.4
+    ]
+   ]
+  },
+  "stamp": {
+   "later than the floor": 192,
+   "stamped release studied": 288,
+   "stamped release refuses": 26,
+   "stamped release refuses, not a development version": 16,
+   "equal": 67,
+   "no stamp": 55,
+   "earlier than the floor": 51,
+   "refused_by_stamped_release": [
+    [
+     "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+     "4.47.1",
+     "4.50.0"
+    ],
+    [
+     "QuantTrio/Qwen3.6-35B-A3B-AWQ",
+     "4.57.1",
+     "5.2.0"
+    ],
+    [
+     "Qwen/Qwen2-VL-2B-Instruct",
+     "4.41.2",
+     "4.45.0"
+    ],
+    [
+     "Qwen/Qwen2.5-VL-3B-Instruct",
+     "4.41.2",
+     "4.49.0"
+    ],
+    [
+     "Qwen/Qwen2.5-VL-7B-Instruct",
+     "4.41.2",
+     "4.49.0"
+    ],
+    [
+     "Qwen/Qwen3.6-27B",
+     "4.57.1",
+     "5.2.0"
+    ],
+    [
+     "Qwen/Qwen3.6-27B-FP8",
+     "4.57.1",
+     "5.2.0"
+    ],
+    [
+     "Qwen/Qwen3.6-35B-A3B",
+     "4.57.1",
+     "5.2.0"
+    ],
+    [
+     "Qwen/Qwen3.6-35B-A3B-FP8",
+     "4.57.1",
+     "5.2.0"
+    ],
+    [
+     "answerdotai/ModernBERT-base",
+     "4.47.0.dev0",
+     "4.48.0"
+    ],
+    [
+     "answerdotai/ModernBERT-large",
+     "4.47.0.dev0",
+     "4.48.0"
+    ],
+    [
+     "deepseek-ai/DeepSeek-V3.2",
+     "4.44.2",
+     "5.11.0"
+    ],
+    [
+     "deepseek-ai/DeepSeek-V4-Flash",
+     "4.57.1",
+     "5.8.0"
+    ],
+    [
+     "deepseek-ai/DeepSeek-V4-Flash-0731",
+     "4.57.1",
+     "5.8.0"
+    ],
+    [
+     "facebook/dinov2-base",
+     "4.31.0.dev0",
+     "4.32.0"
+    ],
+    [
+     "facebook/dinov2-large",
+     "4.31.0.dev0",
+     "4.32.0"
+    ],
+    [
+     "google/diffusiongemma-26B-A4B-it",
+     "5.8.0.dev0",
+     "5.11.0"
+    ],
+    [
+     "google/fnet-base",
+     "4.10.0.dev0",
+     "4.11.0"
+    ],
+    [
+     "google/siglip2-base-patch16-naflex",
+     "4.49.0.dev0",
+     "4.50.0"
+    ],
+    [
+     "llamafactory/tiny-random-Llama-3",
+     "4.42.3",
+     "4.43.0"
+    ],
+    [
+     "microsoft/VibeVoice-ASR",
+     "4.57.6",
+     "5.20.0"
+    ],
+    [
+     "microsoft/layoutlmv3-base",
+     "4.12.5",
+     "4.20.0"
+    ],
+    [
+     "microsoft/swinv2-tiny-patch4-window16-256",
+     "4.21.0.dev0",
+     "4.22.0"
+    ],
+    [
+     "microsoft/wavlm-base-plus",
+     "4.13.0.dev0",
+     "4.15.0"
+    ],
+    [
+     "peft-internal-testing/tiny-clip-text-2",
+     "4.34.0.dev0",
+     "4.45.0"
+    ],
+    [
+     "zai-org/GLM-5.3-Flash",
+     "5.16.0",
+     "5.16.1"
+    ]
+   ],
+   "releases_wrongly_excluded_median": 22.0
+  }
+ },
+ "losses": {
+  "files": 2352,
+  "files_refused": 167,
+  "files_refused_that_existed": 50,
+  "releases": 12,
+  "alarms": 8,
+  "refused_today_after_loading": 8,
+  "list": [
+   {
+    "release": "4.26.0",
+    "date": "2023-01-24",
+    "files": 1,
+    "existing": 0,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "return json.dumps(config_dict, indent=2, sort_keys=True) + \"\\n\"",
+      "file": "configuration_utils.py",
+      "error": "TypeError",
+      "kind": "demand",
+      "files": 1,
+      "existing": 0,
+      "message": "Object of type ResNetConfig is not JSON serializable",
+      "again": {
+       "4.27.0": 1
+      },
+      "example": "PEGurevich/detr-finetuned-balloon-v2-flip_only",
+      "model_types": {
+       "detr": 1
+      }
+     }
+    ]
+   },
+   {
+    "release": "4.31.0",
+    "date": "2023-07-18",
+    "files": 103,
+    "existing": 0,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "raise ValueError(",
+      "file": "models/llama/configuration_llama.py",
+      "error": "ValueError",
+      "kind": "demand",
+      "files": 103,
+      "existing": 0,
+      "message": "`rope_scaling` must be a dictionary with with two fields, `name` and `factor`, got {'factor': 8.0, 'high_freq_factor': 4.0, 'low_freq_factor': 1.0, 'original_ma",
+      "again": {
+       "4.43.0": 100,
+       "4.43.2": 3
+      },
+      "example": "AlecLee/DeepSeek-R1-finetune-test",
+      "model_types": {
+       "llama": 103
+      }
+     }
+    ]
+   },
+   {
+    "release": "4.39.0",
+    "date": "2024-03-21",
+    "files": 3,
+    "existing": 1,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "super().__setattr__(key, value)",
+      "file": "configuration_utils.py",
+      "error": "AttributeError",
+      "kind": "demand",
+      "files": 3,
+      "existing": 1,
+      "message": "can't set attribute 'vocab_size'",
+      "again": {
+       "4.39.1": 3
+      },
+      "example": "llava-hf/llava-1.5-7b-hf",
+      "model_types": {
+       "llava": 3
+      }
+     }
+    ]
+   },
+   {
+    "release": "4.43.0",
+    "date": "2024-07-23",
+    "files": 2,
+    "existing": 2,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "rope_type = rope_scaling[\"rope_type\"]",
+      "file": "modeling_rope_utils.py",
+      "error": "KeyError",
+      "kind": "demand",
+      "files": 2,
+      "existing": 2,
+      "message": "'rope_type'",
+      "again": {
+       "4.43.2": 2
+      },
+      "example": "Zoyd/SenseLLM_ReflectionCoder-DS-6.7B-8_0bpw_exl2",
+      "model_types": {
+       "llama": 2
+      }
+     }
+    ]
+   },
+   {
+    "release": "4.45.0",
+    "date": "2024-09-25",
+    "files": 4,
+    "existing": 4,
+    "never_again": 4,
+    "causes": [
+     {
+      "line": "self.head_dim = head_dim if head_dim is not None else self.hidden_size // self.num_attention_heads",
+      "file": "models/llama/configuration_llama.py",
+      "error": "ZeroDivisionError",
+      "kind": "demand",
+      "files": 4,
+      "existing": 4,
+      "message": "integer division or modulo by zero",
+      "again": {
+       "never": 4
+      },
+      "example": "unslothai/1",
+      "model_types": {
+       "llama": 4
+      }
+     }
+    ]
+   },
+   {
+    "release": "4.57.1",
+    "date": "2025-10-14",
+    "files": 1,
+    "existing": 0,
+    "never_again": 1,
+    "causes": [
+     {
+      "line": "raise ValueError(",
+      "file": "configuration_utils.py",
+      "error": "ValueError",
+      "kind": "demand",
+      "files": 1,
+      "existing": 0,
+      "message": "`num_hidden_layers` (1) must be equal to the number of layer types (64)",
+      "again": {
+       "never": 1
+      },
+      "example": "arithmetic-circuit-overloading/Qwen3-32B-3d-1M-100K-0.1-reverse-plus-mul-sub-99-128D-1L-2H-512I",
+      "model_types": {
+       "qwen3": 1
+      }
+     }
+    ]
+   },
+   {
+    "release": "5.0.0",
+    "date": "2026-01-26",
+    "files": 3,
+    "existing": 2,
+    "never_again": 1,
+    "causes": [
+     {
+      "line": "return super().__getattribute__(key)",
+      "file": "configuration_utils.py",
+      "error": "AttributeError",
+      "kind": "demand",
+      "files": 1,
+      "existing": 0,
+      "message": "'Qwen3OmniMoeTalkerCodePredictorConfig' object has no attribute 'use_sliding_window'",
+      "again": {
+       "5.1.0": 1
+      },
+      "example": "Beagledata/Turn-Detection-S1",
+      "model_types": {
+       "qwen3_omni_moe": 1
+      }
+     },
+     {
+      "line": "self.rope_parameters[\"full_attention\"].setdefault(",
+      "file": "models/gemma3/configuration_gemma3.py",
+      "error": "KeyError",
+      "kind": "demand",
+      "files": 1,
+      "existing": 1,
+      "message": "'full_attention'",
+      "again": {
+       "5.1.0": 1
+      },
+      "example": "Infomaniak-AI/vllm-translategemma-4b-it",
+      "model_types": {
+       "gemma3": 1
+      }
+     },
+     {
+      "line": "raise ValueError(",
+      "file": "models/auto/configuration_auto.py",
+      "error": "ValueError",
+      "kind": "need",
+      "files": 1,
+      "existing": 1,
+      "message": "Unrecognized model identifier: speech_to_text_2. Should contain one of afmoe, aimv2, aimv2_vision_model, albert, align, altclip, apertus, arcee, aria, aria_text",
+      "again": {
+       "never": 1
+      },
+      "example": "facebook/s2t-wav2vec2-large-en-ar",
+      "model_types": {
+       "speech-encoder-decoder": 1
+      }
+     }
+    ]
+   },
+   {
+    "release": "5.1.0",
+    "date": "2026-02-05",
+    "files": 1,
+    "existing": 1,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "\"num_channels\": backbone_kwargs.get(\"num_channels\", num_channels),",
+      "file": "models/detr/configuration_detr.py",
+      "error": "AttributeError",
+      "kind": "demand",
+      "files": 1,
+      "existing": 1,
+      "message": "'NoneType' object has no attribute 'get'",
+      "again": {
+       "5.24.0": 1
+      },
+      "example": "PEGurevich/detr-finetuned-balloon-v2-flip_only",
+      "model_types": {
+       "detr": 1
+      }
+     }
+    ]
+   },
+   {
+    "release": "5.4.0",
+    "date": "2026-03-27",
+    "files": 44,
+    "existing": 37,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "raise TypeError(",
+      "file": "huggingface_hub/dataclasses.py",
+      "error": "TypeError",
+      "kind": "demand",
+      "files": 44,
+      "existing": 37,
+      "message": "Field 'tie_word_embeddings' expected int, got bool (value: False)",
+      "again": {
+       "5.5.0": 38,
+       "5.18.0": 6
+      },
+      "example": "AJCThree/OLMo-2-0325-32B-Instruct-openvino-4bit",
+      "model_types": {
+       "mbart": 12,
+       "vision-encoder-decoder": 6,
+       "m2m_100": 6,
+       "olmo3": 3,
+       "grounding-dino": 2,
+       "bert": 2
+      }
+     }
+    ]
+   },
+   {
+    "release": "5.7.0",
+    "date": "2026-04-28",
+    "files": 2,
+    "existing": 2,
+    "never_again": 2,
+    "causes": [
+     {
+      "line": "raise ValueError(",
+      "file": "configuration_utils.py",
+      "error": "ValueError",
+      "kind": "demand",
+      "files": 2,
+      "existing": 2,
+      "message": "`problem_type=\"single_label_classification\"` requires `num_labels > 1`. For binary classification use `num_labels=2`, or use `problem_type=\"regression\"` for a s",
+      "again": {
+       "never": 2
+      },
+      "example": "tkcho/commerce-clf-kr-sku-brand-0d58800bcc2ea9eb151b8124cd46a152",
+      "model_types": {
+       "bert": 2
+      }
+     }
+    ]
+   },
+   {
+    "release": "5.14.0",
+    "date": "2026-07-15",
+    "files": 4,
+    "existing": 0,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "raise AmbiguousGlobalPerLayerAttributeError(",
+      "file": "integrations/heterogeneity/configuration_utils.py",
+      "error": "AmbiguousGlobalPerLayerAttributeError",
+      "kind": "demand",
+      "files": 4,
+      "existing": 0,
+      "message": "'head_dim' is a per-layer attribute and may vary across layers. Access it via the individual layer configs instead (e.g. config.per_layer_config[i].head_dim). T",
+      "again": {
+       "5.15.0": 4
+      },
+      "example": "Austriani/Gemma-4-E2B-it-ARA-Abliterated",
+      "model_types": {
+       "gemma4": 3,
+       "gemma4_text": 1
+      }
+     }
+    ]
+   },
+   {
+    "release": "5.17.0",
+    "date": "2026-09-09",
+    "files": 2,
+    "existing": 2,
+    "never_again": 0,
+    "causes": [
+     {
+      "line": "rope_type = rope_parameters.get(\"rope_type\", rope_parameters.get(\"type\", \"default\"))",
+      "file": "modeling_rope_utils.py",
+      "error": "AttributeError",
+      "kind": "demand",
+      "files": 2,
+      "existing": 2,
+      "message": "'float' object has no attribute 'get'",
+      "again": {
+       "5.18.0": 2
+      },
+      "example": "Infomaniak-AI/vllm-translategemma-4b-it",
+      "model_types": {
+       "gemma3": 1,
+       "olmo3": 1
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

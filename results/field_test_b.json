@@ -1,0 +1,430 @@
+{
+ "counts": {
+  "ollama": {
+   "issues": 9406,
+   "with a loader error or log": 407,
+   "version missing or ambiguous": 57,
+   "version without a pin": 13,
+   "usable": 285,
+   "outcome undetermined": 52
+  },
+  "llama-cpp-python": {
+   "issues": 809,
+   "with a loader error or log": 43,
+   "usable": 13,
+   "version missing or ambiguous": 29,
+   "version without a pin": 1
+  },
+  "llama.cpp, no dump": {
+   "issues": 6005,
+   "with a loader error or log": 34,
+   "no resolvable upstream build": 15,
+   "usable": 16,
+   "outcome undetermined": 3
+  },
+  "other repositories": {
+   "issues": 1497,
+   "with a loader error or log": 528,
+   "no resolvable upstream build": 465,
+   "usable": 59,
+   "outcome undetermined": 4
+  }
+ },
+ "outcomes": {
+  "ollama": {
+   "loaded": 228,
+   "contract": 50,
+   "other_failure": 7
+  },
+  "llama-cpp-python": {
+   "loaded": 12,
+   "contract": 1
+  },
+  "llama.cpp, no dump": {
+   "loaded": 7,
+   "other_failure": 1,
+   "contract": 8
+  },
+  "other repositories": {
+   "loaded": 23,
+   "other_failure": 7,
+   "contract": 29
+  }
+ },
+ "kinds": {
+  "arch": 71,
+  "pre": 17
+ },
+ "architectures": 64,
+ "pooled": {
+  "tp": 77,
+  "fn": 11,
+  "fp": 3,
+  "tn": 282,
+  "n": 373,
+  "accuracy": 0.9624664879356568,
+  "sensitivity": 0.875,
+  "specificity": 0.9894736842105263,
+  "balanced": 0.9322368421052631,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.907185628742515,
+    0.9887005649717514
+   ],
+   "sensitivity": [
+    0.7906976744186046,
+    0.9682539682539683
+   ],
+   "specificity": [
+    0.9583333333333334,
+    1.0
+   ],
+   "balanced": [
+    0.8856440341644379,
+    0.9791925465838509
+   ]
+  }
+ },
+ "always": {
+  "tp": 0,
+  "fn": 88,
+  "fp": 0,
+  "tn": 285,
+  "n": 373,
+  "accuracy": 0.7640750670241286,
+  "sensitivity": 0.0,
+  "specificity": 1.0,
+  "balanced": 0.5,
+  "has_both": true
+ },
+ "dated": {
+  "tp": 55,
+  "fn": 11,
+  "fp": 2,
+  "tn": 277,
+  "n": 345,
+  "accuracy": 0.9623188405797102,
+  "sensitivity": 0.8333333333333334,
+  "specificity": 0.992831541218638,
+  "balanced": 0.9130824372759857,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9020408163265307,
+    0.9900199600798403
+   ],
+   "sensitivity": [
+    0.7301587301587301,
+    0.9464285714285714
+   ],
+   "specificity": [
+    0.967741935483871,
+    1.0
+   ],
+   "balanced": [
+    0.8582089552238805,
+    0.9694031458737341
+   ]
+  }
+ },
+ "by_source": {
+  "ollama": {
+   "tp": 48,
+   "fn": 2,
+   "fp": 3,
+   "tn": 232,
+   "n": 285,
+   "accuracy": 0.9824561403508771,
+   "sensitivity": 0.96,
+   "specificity": 0.9872340425531915,
+   "balanced": 0.9736170212765958,
+   "has_both": true
+  },
+  "llama-cpp-python": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 0,
+   "tn": 12,
+   "n": 13,
+   "accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0,
+   "balanced": 1.0,
+   "has_both": true
+  },
+  "llama.cpp, no dump": {
+   "tp": 7,
+   "fn": 1,
+   "fp": 0,
+   "tn": 8,
+   "n": 16,
+   "accuracy": 0.9375,
+   "sensitivity": 0.875,
+   "specificity": 1.0,
+   "balanced": 0.9375,
+   "has_both": true
+  },
+  "other repositories": {
+   "tp": 21,
+   "fn": 8,
+   "fp": 0,
+   "tn": 30,
+   "n": 59,
+   "accuracy": 0.864406779661017,
+   "sensitivity": 0.7241379310344828,
+   "specificity": 1.0,
+   "balanced": 0.8620689655172413,
+   "has_both": true
+  }
+ },
+ "exact_version": {
+  "tp": 59,
+  "fn": 4,
+  "fp": 3,
+  "tn": 278,
+  "n": 344,
+  "accuracy": 0.9796511627906976,
+  "sensitivity": 0.9365079365079365,
+  "specificity": 0.9893238434163701,
+  "balanced": 0.9629158899621533,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9464285714285714,
+    0.9943714821763602
+   ],
+   "sensitivity": [
+    0.8571428571428571,
+    0.9861111111111112
+   ],
+   "specificity": [
+    0.9590163934426229,
+    1.0
+   ],
+   "balanced": [
+    0.9215089034676663,
+    0.9895388809862493
+   ]
+  }
+ },
+ "disagreements": [
+  {
+   "source": "ollama",
+   "issue": "ollama/ollama/issues/3686",
+   "created": "2024-04-17",
+   "version": "0.1.32",
+   "needs": {
+    "arch": "dbrx",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "dbrx",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "ollama",
+   "issue": "ollama/ollama/issues/5627",
+   "created": "2024-07-11",
+   "version": "0.2.1",
+   "needs": {
+    "arch": "gemma2",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "gemma2",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "ollama",
+   "issue": "ollama/ollama/issues/9863",
+   "created": "2025-03-18",
+   "version": "0.6.1",
+   "needs": {
+    "arch": "gemma3",
+    "tok": "llama",
+    "pre": "default"
+   },
+   "kind": null,
+   "value": null,
+   "outcome": "loaded",
+   "predicted": [
+    "arch"
+   ]
+  },
+  {
+   "source": "ollama",
+   "issue": "ollama/ollama/issues/9761",
+   "created": "2025-03-14",
+   "version": "0.6.0",
+   "needs": {
+    "arch": "gemma3",
+    "tok": "llama",
+    "pre": "default"
+   },
+   "kind": null,
+   "value": null,
+   "outcome": "loaded",
+   "predicted": [
+    "arch"
+   ]
+  },
+  {
+   "source": "ollama",
+   "issue": "ollama/ollama/issues/11418",
+   "created": "2025-07-14",
+   "version": "0.6.6",
+   "needs": {
+    "arch": "qwen2\\n",
+    "tok": "gpt2\\n",
+    "pre": "qwen2\\n\"}"
+   },
+   "kind": null,
+   "value": null,
+   "outcome": "loaded",
+   "predicted": [
+    "arch",
+    "tokenizer"
+   ]
+  },
+  {
+   "source": "llama.cpp, no dump",
+   "issue": "ggml-org/llama.cpp/issues/33752",
+   "created": "2026-12-04",
+   "version": "b12974 (number only)",
+   "needs": {
+    "arch": "-",
+    "tok": "gpt2",
+    "pre": "qwen4"
+   },
+   "kind": "pre",
+   "value": "qwen4",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "IBM-Labs/ibmi-oss-issues/issues/106",
+   "created": "2026-12-01",
+   "version": "fa9f928",
+   "needs": {
+    "arch": "lfm2",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "lfm2",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "AmpereComputingAI/llama.cpp/issues/22",
+   "created": "2026-10-06",
+   "version": "b11454 (number only)",
+   "needs": {
+    "arch": "gemma-embedding2",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "gemma-embedding2",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "mmogr/gglib/issues/2433",
+   "created": "2026-12-23",
+   "version": "b13642 (number only)",
+   "needs": {
+    "arch": "nemochonk",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "nemochonk",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "brianreborn/code-bootstraps-llama.cpp/issues/19",
+   "created": "2026-10-10",
+   "version": "4fbc76dec51d",
+   "needs": {
+    "arch": "gemma-embedding2",
+    "tok": null,
+    "pre": null
+   },
+   "kind": "arch",
+   "value": "gemma-embedding2",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "nekko-labs/nekko-agent/issues/4163",
+   "created": "2026-12-04",
+   "version": "b12969 (number only)",
+   "needs": {
+    "arch": "-",
+    "tok": "gpt2",
+    "pre": "qwen4"
+   },
+   "kind": "pre",
+   "value": "qwen4",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "Cinderella-Man/miner-llama/issues/11",
+   "created": "2026-12-14",
+   "version": "b13171 (number only)",
+   "needs": {
+    "arch": "-",
+    "tok": "gpt2",
+    "pre": "qwen4"
+   },
+   "kind": "pre",
+   "value": "qwen4",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "average-user-887/llamascal/issues/4",
+   "created": "2026-12-14",
+   "version": "b13171 (number only)",
+   "needs": {
+    "arch": "-",
+    "tok": "gpt2",
+    "pre": "qwen4"
+   },
+   "kind": "pre",
+   "value": "qwen4",
+   "outcome": "contract",
+   "predicted": []
+  },
+  {
+   "source": "other repositories",
+   "issue": "vansh-visariya/rx7900-xtx/issues/4",
+   "created": "2026-12-07",
+   "version": "b12973 (number only)",
+   "needs": {
+    "arch": "-",
+    "tok": "gpt2",
+    "pre": "qwen4"
+   },
+   "kind": "pre",
+   "value": "qwen4",
+   "outcome": "contract",
+   "predicted": []
+  }
+ ]
+}

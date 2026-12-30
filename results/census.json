@@ -1,0 +1,2028 @@
+{
+ "tensor_type_source": {
+  "tensor table": 3330,
+  "file name": 1
+ },
+ "tensors_known": {
+  "files": 3330
+ },
+ "demands_known": {
+  "files": 3330
+ },
+ "needs_alone_differ": {
+  "random": {
+   "k": 319,
+   "n": 2858,
+   "share": 0.1116,
+   "ci": [
+    0.1006,
+    0.1237
+   ]
+  },
+  "top": {
+   "k": 33,
+   "n": 478,
+   "share": 0.069,
+   "ci": [
+    0.0496,
+    0.0954
+   ]
+  }
+ },
+ "needs_alone_too_early_days": {
+  "random": {
+   "n": 294,
+   "median": 32,
+   "max": 597
+  },
+  "top": {
+   "n": 23,
+   "median": 86,
+   "max": 220
+  }
+ },
+ "needs_alone_status_change": {
+  "random": {
+   "open -> never": 22,
+   "open -> dropped": 3
+  },
+  "top": {
+   "open -> never": 10
+  }
+ },
+ "five_kinds_differ": {
+  "random": {
+   "k": 909,
+   "n": 2858,
+   "share": 0.3181,
+   "ci": [
+    0.3012,
+    0.3354
+   ]
+  },
+  "top": {
+   "k": 127,
+   "n": 478,
+   "share": 0.2657,
+   "ci": [
+    0.2281,
+    0.307
+   ]
+  }
+ },
+ "main_type_only_differs": {
+  "random": {
+   "k": 40,
+   "n": 2858,
+   "share": 0.014,
+   "ci": [
+    0.0103,
+    0.019
+   ]
+  },
+  "top": {
+   "k": 7,
+   "n": 478,
+   "share": 0.0146,
+   "ci": [
+    0.0071,
+    0.0299
+   ]
+  }
+ },
+ "random": {
+  "excluded": {
+   "analysed": 2858,
+   "no architecture key": 19,
+   "HTTP 401": 34,
+   "no model file": 70,
+   "not a language model file": 8,
+   "not GGUF": 11
+  },
+  "analysed": 2858,
+  "status": {
+   "open": {
+    "k": 2716,
+    "n": 2858,
+    "share": 0.9503,
+    "ci": [
+     0.9417,
+     0.9577
+    ]
+   },
+   "dropped": {
+    "k": 19,
+    "n": 2858,
+    "share": 0.0066,
+    "ci": [
+     0.0043,
+     0.0104
+    ]
+   },
+   "never": {
+    "k": 123,
+    "n": 2858,
+    "share": 0.043,
+    "ci": [
+     0.0362,
+     0.0511
+    ]
+   }
+  },
+  "unsupported_values": [
+   [
+    "flux",
+    8
+   ],
+   [
+    "wan",
+    5
+   ],
+   [
+    "parakeet",
+    4
+   ],
+   [
+    "tensor shape:['F32', 'Q4_K', 'Q6_K']",
+    3
+   ],
+   [
+    "ltxv",
+    3
+   ],
+   [
+    "missing tensor:[]",
+    3
+   ],
+   [
+    "type:['F32', 'Q4_0', 'Q4_0_4_4', 'Q6_K']",
+    3
+   ],
+   [
+    "lumina2",
+    2
+   ],
+   [
+    "type:['F32', 'Q4_0', 'Q4_0_4_8', 'Q6_K']",
+    2
+   ],
+   [
+    "check:['F32', 'Q8_0']",
+    2
+   ],
+   [
+    "canary",
+    2
+   ],
+   [
+    "tensor shape:['F32', 'Q5_K', 'Q6_K']",
+    2
+   ],
+   [
+    "type:['F32', 'Q4_0_4_4', 'Q6_K']",
+    2
+   ],
+   [
+    "qwen3_asr",
+    2
+   ],
+   [
+    "missing key:[]",
+    2
+   ],
+   [
+    "qwen_image21",
+    1
+   ],
+   [
+    "esrgan",
+    1
+   ],
+   [
+    "type:['F32', 'number 64', 'number 69']",
+    1
+   ],
+   [
+    "type:['F32', 'Q8_0', 'number 64']",
+    1
+   ],
+   [
+    "type:['F32', 'number 64']",
+    1
+   ],
+   [
+    "tensors:['F16', 'F32', 'Q2_K', 'Q3_K', 'Q4_K', 'Q6_K']",
+    1
+   ],
+   [
+    "smallllm",
+    1
+   ],
+   [
+    "sensevoice",
+    1
+   ],
+   [
+    "check:['F32', 'Q3_K', 'Q4_K', 'Q5_K', 'Q6_K']",
+    1
+   ],
+   [
+    "tensors:['F16', 'F32', 'TQ1_0']",
+    1
+   ],
+   [
+    "qwen_image",
+    1
+   ],
+   [
+    "flex_olmo",
+    1
+   ],
+   [
+    "check:['BF16', 'F16', 'F32', 'IQ4_NL', 'IQ4_XS', 'Q5_K', 'Q6_K', 'Q8_0']",
+    1
+   ],
+   [
+    "osor-flux",
+    1
+   ],
+   [
+    "tensors+tokenizer:['F32', 'Q8_0']",
+    1
+   ],
+   [
+    "type:['F32', 'Q8_0', 'number 155']",
+    1
+   ],
+   [
+    "type:['F32', 'IQ4_XS', 'Q6_K', 'number 140']",
+    1
+   ],
+   [
+    "tensors+type:['F32', 'Q6_K', 'number 101', 'number 104']",
+    1
+   ],
+   [
+    "tensors:['F32', 'I8', 'Q4_K', 'Q6_K']",
+    1
+   ],
+   [
+    "qwen35-dflash-draft",
+    1
+   ],
+   [
+    "Qwen3ASR",
+    1
+   ],
+   [
+    "tensors:['F16', 'F32', 'Q4_K', 'Q6_K']",
+    1
+   ],
+   [
+    "instella",
+    1
+   ],
+   [
+    "sakhiya-laya-2",
+    1
+   ],
+   [
+    "openai-privacy-filter",
+    1
+   ]
+  ],
+  "floor_by_year": {
+   "2024": 1262,
+   "2025": 483,
+   "2023": 514,
+   "2026": 457
+  },
+  "floor_set_by": {
+   "tensors": 573,
+   "pre": 520,
+   "arch": 611,
+   "gguf_version": 378,
+   "missing tensor": 46,
+   "arch+pre": 153,
+   "check": 121,
+   "arch+tokenizer": 81,
+   "type": 93,
+   "tensor shape": 104,
+   "missing key": 22,
+   "tokenizer": 6,
+   "arch+type": 7,
+   "key type": 1
+  },
+  "floor_set_by_a_demand": {
+   "k": 294,
+   "n": 2716,
+   "share": 0.1082,
+   "ci": [
+    0.0971,
+    0.1205
+   ]
+  },
+  "newest_release_refuses_for_a_demand": [
+   [
+    "ApertureInstitute/RexZar",
+    "never",
+    [
+     "tensor shape",
+     "token_embd.weight: [3072, 166107] expected, [3072, 166144] in the file"
+    ]
+   ],
+   [
+    "DevQuasar/facebook.MobileLLM-R1-950M-GGUF",
+    "dropped",
+    [
+     "check",
+     "std::runtime_error ( arch_name ( ) +  model cannot have zero experts )"
+    ]
+   ],
+   [
+    "Ilya626/35B-SDFT",
+    "never",
+    [
+     "check",
+     "std::runtime_error ( cannot find tokenizer merges in model file\\n )"
+    ]
+   ],
+   [
+    "RKNNAI/RK182X-LLM-glm-edge-1.5b-chat",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ],
+   [
+    "TetoMo/llm-majorana",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ],
+   [
+    "chaples55/Agnes-3.0-Qwen-Avalon-IQ4_XS-GGUF",
+    "never",
+    [
+     "missing tensor",
+     "blk.0.ffn_down_exps.weight"
+    ]
+   ],
+   [
+    "expresscompany/LLaMa3-math",
+    "never",
+    [
+     "check",
+     "std::runtime_error ( cannot find tokenizer merges in model file\\n )"
+    ]
+   ],
+   [
+    "fandefi/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "never",
+    [
+     "missing tensor",
+     "per_layer_token_embd.weight"
+    ]
+   ],
+   [
+    "itlwas/internlm2_5-1_8b-Q4_K_M-GGUF",
+    "never",
+    [
+     "tensor shape",
+     "token_embd.weight: [2048, 92547] expected, [2048, 92544] in the file"
+    ]
+   ],
+   [
+    "jay042479/Edge0-145B-NVFP4",
+    "never",
+    [
+     "missing tensor",
+     "per_layer_token_embd.weight"
+    ]
+   ],
+   [
+    "motorfireman1/llama-3-8b-Instruct-bnb-4bit-motorfireman-demo21",
+    "never",
+    [
+     "check",
+     "std::runtime_error ( cannot find tokenizer merges in model file\\n )"
+    ]
+   ],
+   [
+    "mradermacher/Beast-Mixed_3_pro-GGUF",
+    "never",
+    [
+     "tensor shape",
+     "token_embd.weight: [4096, 32002] expected, [4096, 32000] in the file"
+    ]
+   ],
+   [
+    "mradermacher/LoomAI-GGUF",
+    "dropped",
+    [
+     "tensor shape",
+     "token_embd.weight: [4096, 32001] expected, [4096, 32000] in the file"
+    ]
+   ],
+   [
+    "mradermacher/Miss.Z-V0.1-GGUF",
+    "never",
+    [
+     "tensor shape",
+     "token_embd.weight: [4096, 32768] expected, [4096, 32000] in the file"
+    ]
+   ],
+   [
+    "mradermacher/SF-stack-V1.8.6-V1.2-GGUF",
+    "never",
+    [
+     "tensor shape",
+     "token_embd.weight: [8192, 32000] expected, [8192, 152064] in the file"
+    ]
+   ],
+   [
+    "mradermacher/Sinhala-Translate-and-Dolly-Llama-7b-GGUF",
+    "dropped",
+    [
+     "tensor shape",
+     "token_embd.weight: [4096, 48477] expected, [4096, 32000] in the file"
+    ]
+   ],
+   [
+    "mradermacher/hitlerai-GGUF",
+    "never",
+    [
+     "tensor shape",
+     "output.weight: [5120, 32001] expected, [5120, 32000] in the file"
+    ]
+   ],
+   [
+    "pually1720/Swift-Qwen4-Omni-35B-A4.7B-JP-GGUF",
+    "never",
+    [
+     "missing tensor",
+     "per_layer_token_embd.weight"
+    ]
+   ],
+   [
+    "shafire/SkynetZero",
+    "never",
+    [
+     "missing key",
+     "llama.attention.layer_norm_rms_epsilon"
+    ]
+   ],
+   [
+    "t-firefly/qwen3.5-4b-rknn3-rk1828",
+    "never",
+    [
+     "missing key",
+     "qwen35.rope.dimension_sections"
+    ]
+   ],
+   [
+    "tensorblock/TOPAI-Network_Llama-3-LewdPlay-8B-evo-GGUF",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ],
+   [
+    "tulas/gnuxlsreport",
+    "never",
+    [
+     "check",
+     "std::runtime_error ( cannot find tokenizer merges in model file\\n )"
+    ]
+   ],
+   [
+    "wdunn001/legion-model-qwen3-32b",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ],
+   [
+    "xThr45hx/Qwen4-35B-A3B-Tensor_G6",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ],
+   [
+    "zLLM-Lab/zllm-minicpm5-2b-qnn-sm8635",
+    "never",
+    [
+     "missing key",
+     "llama.context_length"
+    ]
+   ]
+  ],
+  "architecture_alone_gives_another_floor": {
+   "k": 1864,
+   "n": 2716,
+   "share": 0.6863,
+   "ci": [
+    0.6686,
+    0.7035
+   ]
+  },
+  "architecture_alone_gives_another_floor_without_container": {
+   "k": 1486,
+   "n": 2716,
+   "share": 0.5471,
+   "ci": [
+    0.5284,
+    0.5658
+   ]
+  },
+  "distinct_floors": 174,
+  "architectures": 157,
+  "uploaded_before_support": {
+   "k": 28,
+   "n": 2716,
+   "share": 0.0103,
+   "ci": [
+    0.0071,
+    0.0149
+   ],
+   "lag_median": 39,
+   "lag_max": 318
+  },
+  "uploaded_before_any_release": {
+   "k": 9,
+   "n": 2716,
+   "share": 0.0033,
+   "ci": [
+    0.0017,
+    0.0063
+   ]
+  },
+  "gap_period": {
+   "k": 540,
+   "n": 2858,
+   "share": 0.1889,
+   "ci": [
+    0.175,
+    0.2037
+   ]
+  },
+  "uploaded_last_12_months": 1075,
+  "stale": {
+   "0": {
+    "k": 7,
+    "n": 981,
+    "share": 0.0071,
+    "ci": [
+     0.0035,
+     0.0147
+    ]
+   },
+   "1": {
+    "k": 122,
+    "n": 981,
+    "share": 0.1244,
+    "ci": [
+     0.1052,
+     0.1465
+    ]
+   },
+   "2": {
+    "k": 199,
+    "n": 981,
+    "share": 0.2029,
+    "ci": [
+     0.1789,
+     0.2292
+    ]
+   },
+   "3": {
+    "k": 257,
+    "n": 981,
+    "share": 0.262,
+    "ci": [
+     0.2354,
+     0.2904
+    ]
+   },
+   "4": {
+    "k": 309,
+    "n": 981,
+    "share": 0.315,
+    "ci": [
+     0.2867,
+     0.3447
+    ]
+   },
+   "5": {
+    "k": 355,
+    "n": 981,
+    "share": 0.3619,
+    "ci": [
+     0.3324,
+     0.3924
+    ]
+   },
+   "6": {
+    "k": 384,
+    "n": 981,
+    "share": 0.3914,
+    "ci": [
+     0.3614,
+     0.4223
+    ]
+   },
+   "7": {
+    "k": 421,
+    "n": 981,
+    "share": 0.4292,
+    "ci": [
+     0.3985,
+     0.4603
+    ]
+   },
+   "8": {
+    "k": 462,
+    "n": 981,
+    "share": 0.4709,
+    "ci": [
+     0.4399,
+     0.5022
+    ]
+   },
+   "9": {
+    "k": 502,
+    "n": 981,
+    "share": 0.5117,
+    "ci": [
+     0.4805,
+     0.5429
+    ]
+   },
+   "10": {
+    "k": 524,
+    "n": 981,
+    "share": 0.5341,
+    "ci": [
+     0.5029,
+     0.5652
+    ]
+   },
+   "11": {
+    "k": 556,
+    "n": 981,
+    "share": 0.5668,
+    "ci": [
+     0.5356,
+     0.5975
+    ]
+   },
+   "12": {
+    "k": 579,
+    "n": 981,
+    "share": 0.5902,
+    "ci": [
+     0.5591,
+     0.6206
+    ]
+   },
+   "13": {
+    "k": 602,
+    "n": 981,
+    "share": 0.6137,
+    "ci": [
+     0.5828,
+     0.6436
+    ]
+   },
+   "14": {
+    "k": 619,
+    "n": 981,
+    "share": 0.631,
+    "ci": [
+     0.6003,
+     0.6606
+    ]
+   },
+   "15": {
+    "k": 629,
+    "n": 981,
+    "share": 0.6412,
+    "ci": [
+     0.6107,
+     0.6706
+    ]
+   },
+   "16": {
+    "k": 649,
+    "n": 981,
+    "share": 0.6616,
+    "ci": [
+     0.6314,
+     0.6905
+    ]
+   },
+   "17": {
+    "k": 661,
+    "n": 981,
+    "share": 0.6738,
+    "ci": [
+     0.6438,
+     0.7024
+    ]
+   },
+   "18": {
+    "k": 679,
+    "n": 981,
+    "share": 0.6922,
+    "ci": [
+     0.6626,
+     0.7202
+    ]
+   },
+   "19": {
+    "k": 698,
+    "n": 981,
+    "share": 0.7115,
+    "ci": [
+     0.6824,
+     0.739
+    ]
+   },
+   "20": {
+    "k": 723,
+    "n": 981,
+    "share": 0.737,
+    "ci": [
+     0.7086,
+     0.7636
+    ]
+   },
+   "21": {
+    "k": 746,
+    "n": 981,
+    "share": 0.7604,
+    "ci": [
+     0.7328,
+     0.7861
+    ]
+   },
+   "22": {
+    "k": 758,
+    "n": 981,
+    "share": 0.7727,
+    "ci": [
+     0.7454,
+     0.7978
+    ]
+   },
+   "23": {
+    "k": 776,
+    "n": 981,
+    "share": 0.791,
+    "ci": [
+     0.7645,
+     0.8153
+    ]
+   },
+   "24": {
+    "k": 798,
+    "n": 981,
+    "share": 0.8135,
+    "ci": [
+     0.7879,
+     0.8366
+    ]
+   }
+  },
+  "stale_counting_unloadable": {
+   "3": {
+    "k": 351,
+    "n": 1075,
+    "share": 0.3265,
+    "ci": [
+     0.2991,
+     0.3551
+    ]
+   },
+   "6": {
+    "k": 478,
+    "n": 1075,
+    "share": 0.4447,
+    "ci": [
+     0.4152,
+     0.4745
+    ]
+   },
+   "12": {
+    "k": 673,
+    "n": 1075,
+    "share": 0.626,
+    "ci": [
+     0.5967,
+     0.6545
+    ]
+   }
+  },
+  "stale_all_years": {
+   "2024": {
+    "3": {
+     "k": 137,
+     "n": 723,
+     "share": 0.1895,
+     "ci": [
+      0.1626,
+      0.2197
+     ]
+    },
+    "6": {
+     "k": 250,
+     "n": 689,
+     "share": 0.3628,
+     "ci": [
+      0.3278,
+      0.3994
+     ],
+     "left_out": 34
+    },
+    "12": {
+     "k": 280,
+     "n": 411,
+     "share": 0.6813,
+     "ci": [
+      0.6347,
+      0.7245
+     ],
+     "left_out": 312
+    }
+   },
+   "2025": {
+    "3": {
+     "k": 133,
+     "n": 999,
+     "share": 0.1331,
+     "ci": [
+      0.1135,
+      0.1556
+     ]
+    },
+    "6": {
+     "k": 245,
+     "n": 999,
+     "share": 0.2452,
+     "ci": [
+      0.2196,
+      0.2729
+     ]
+    },
+    "12": {
+     "k": 575,
+     "n": 999,
+     "share": 0.5756,
+     "ci": [
+      0.5447,
+      0.6059
+     ]
+    }
+   },
+   "2026": {
+    "3": {
+     "k": 255,
+     "n": 972,
+     "share": 0.2623,
+     "ci": [
+      0.2357,
+      0.2909
+     ]
+    },
+    "6": {
+     "k": 381,
+     "n": 972,
+     "share": 0.392,
+     "ci": [
+      0.3618,
+      0.423
+     ]
+    },
+    "12": {
+     "k": 574,
+     "n": 972,
+     "share": 0.5905,
+     "ci": [
+      0.5593,
+      0.621
+     ]
+    }
+   }
+  },
+  "header_declares_minimum": {
+   "k": 0,
+   "n": 2858,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.0013
+   ]
+  },
+  "card_build_number_pattern": {
+   "k": 22,
+   "n": 2858,
+   "share": 0.0077,
+   "ci": [
+    0.0051,
+    0.0116
+   ]
+  },
+  "card_names_converter_release": {
+   "k": 28,
+   "n": 2858,
+   "share": 0.0098,
+   "ci": [
+    0.0068,
+    0.0141
+   ]
+  },
+  "stated": [
+   [
+    "Abiray/Inkling-2-Mini-Uncensored-Ortho-GGUF",
+    "b12818",
+    "b12600",
+    "* **`AP-IQ2_XXS` Compatibility Fix (`llama.cpp b12818+`):** Upstream `llama.cpp` PR `#28898` (`a386950+`) requires an explicit `.scale` tensor for every `NVFP4` weight tensor. The `AP-IQ2_XXS` file in this repository inc"
+   ],
+   [
+    "Airavat-ai/erawan-2-GGUF",
+    "b10472",
+    "b9180",
+    "Tested with llama.cpp b10472 (CPU and CUDA); use that build or newer."
+   ],
+   [
+    "Coeloyannisairesearch/Qwen4-35B-A3B-192E-11G-GGUF",
+    "b13002",
+    "b12969",
+    "Requires `llama.cpp b13002` or newer with Qwen4 MoE support."
+   ],
+   [
+    "LISNlab/Triolet-1.7B",
+    "b12887",
+    "b11938",
+    "**llama.cpp** (stock build, release b12887 or later; LFM3 support for these weights was merged in [ggml-org/llama.cpp#33387](https://github.com/ggml-org/llama.cpp/pull/33387)):"
+   ],
+   [
+    "Myric/GLM-4.7-Flash-APEX-GGUF",
+    "b10251",
+    "b10251",
+    "> **Requires llama.cpp `b10251` or newer.** These files keep the MTP (`nextn`) draft head, which"
+   ],
+   [
+    "OpenWhispr/openwhispr-text-edit-0.8b-GGUF",
+    "b12110",
+    "b7990",
+    "| **Recommended Runtime** | `llama.cpp` (`b12110+`) on Apple Metal / Vulkan / CUDA with `--spec-type ngram-cache` + KV prefix pre-warming |"
+   ],
+   [
+    "RusMiniLM/RusNanoLM-800M",
+    "b12257",
+    "b12343",
+    "Two full-precision **F16 GGUF** files are included \u2014 no quantization loss. They differ only in tensor naming (llama.cpp renamed some Qwen3.5 tensors between b12257 and b12413):"
+   ],
+   [
+    "WellDunDun/checkhound-4b-v3-GGUF",
+    "b13034",
+    "b7990",
+    "Requires a recent `llama.cpp` build supporting `Qwen3.5` (tested with `b13034`)."
+   ],
+   [
+    "Xylolabs/MiniCPM-V-4.7-35B-A3B-GGUF",
+    "b13263",
+    "b10212",
+    "roj`, Q8_0) downloads with it. The original model answers without thinking unless asked to; llama-server turns thinking on, so the command switches it off. Use llama.cpp b13263 or newer: older releases place the borders "
+   ],
+   [
+    "bowmanslayer/Qwen3.8-27B-GGUF",
+    "b10502",
+    "b7990",
+    "Requires build `b10502` or newer \u2014 `draft-mtp` does not exist before it."
+   ],
+   [
+    "isneezekittens/Carwin-28B-MTP-GGUF",
+    "b9418",
+    "b9180",
+    "Requires a recent llama.cpp build (**b9418 or newer**) for Qwen3.6 MTP support."
+   ],
+   [
+    "liftkkkk/ask-JensenHuang-1.7B-gguf",
+    "b12503",
+    "b11938",
+    "# llama.cpp / CLI (b12503 or later, LFM3 support required)"
+   ],
+   [
+    "lkjiop8/cybersentinel-v5-phoenix-27b-MTP-Q8_0-GGUF-v5-3",
+    "b9180",
+    "b9180",
+    "CyberSentinel v5-3 Phoenix 27B\uff0c\u542b MTP (Multi-Token Prediction) \u5934\u6743\u91cd\uff0c\u652f\u6301 llama.cpp b9180+ \u7684\u539f\u751f MTP \u6295\u673a\u89e3\u7801\u52a0\u901f\u3002"
+   ],
+   [
+    "lutfuaslan/LBA-Bilge-9B-Chat",
+    "b13267",
+    "b13209",
+    "| Needs | llama.cpp build b13267 or newer, or Transformers 5 |"
+   ],
+   [
+    "maternion/Ornith-1.5-9B-NVFP4-GGUF",
+    "b12818",
+    "b12000",
+    "> **Requires llama.cpp build b12818 or newer.** That is commit [`a38695013`](https://github.com/ggml-org/llama.cpp/commit/a38695013), \"ggml: support quant scales for fp8 and nvfp4\" ([#28898](https://github.com/ggml-org/l"
+   ],
+   [
+    "mesutfelat/Kervan-Bilge-9B-Instruct-GGUF",
+    "b13368",
+    "b13209",
+    "You need **llama.cpp from 11 December 2026 or later** (we tested build b13368). Older versions stop with"
+   ],
+   [
+    "mozophe/Qwen-Image-2.1-PE-MTP-GGUF",
+    "b11160",
+    "b9180",
+    "lty 1.5 (t2i) or 0 (i2i), with thinking on. The answer ends with a JSON object with `rewritten_prompt` (plus `wh_ratio`, and `ratio_follow` for i2i). MTP needs llama.cpp `b11160` or newer."
+   ],
+   [
+    "npario/Inkling-2-Mini-Uncensored-GGUF",
+    "b12600",
+    "b12600",
+    "**Requirements:** llama.cpp b12600 or newer, with Inkling 2 loop architecture support."
+   ],
+   [
+    "onemunanoyo/Inkling-2-Mini-Abliterated-Aggressive-GGUF",
+    "b12611",
+    "b12600",
+    "Requires mainline `llama.cpp` **`b12611+`** (`inkling2_loop` support via [#32694](https://github.com/ggml-org/llama.cpp/pull/32694) + [#32704](https://github.com/ggml-org/llama.cpp/pull/32704)) with `--jinja` enabled (`r"
+   ],
+   [
+    "osprey6767/Tibot-Inkling-2-Mini-GGUF",
+    "b12939",
+    "b12600",
+    "**Merge:** the LoRA delta (scale 1.0) was added directly into the native BF16 attention weights of all 24 layers (120 matrices), then converted with `ggml-org/llama.cpp` b12939 (`0df40737c`) to BF16 GGUF and quantized to"
+   ],
+   [
+    "samcaballero/denue-scian-qwen3-0.6b-lora-gguf",
+    "b12359",
+    "b5092",
+    "C\u00f3mo se hizo:** base `Qwen/Qwen3-0.6B@c1899de2\u2026` en bf16 + la LoRA, fusionadas con `merge_and_unload` de PEFT en CPU; conversi\u00f3n con `convert_hf_to_gguf.py` de llama.cpp b12359 (release v1.0.0), con la configuraci\u00f3n y el"
+   ],
+   [
+    "startlux-models/StartLux-Decision-v1-27B-Q8_0-GGUF",
+    "b10454",
+    "b7990",
+    "enough for this model (build b10454 or newer)."
+   ]
+  ]
+ },
+ "top": {
+  "excluded": {
+   "analysed": 478,
+   "no architecture key": 14,
+   "no model file": 6,
+   "HTTP 401": 2
+  },
+  "analysed": 478,
+  "status": {
+   "open": {
+    "k": 381,
+    "n": 478,
+    "share": 0.7971,
+    "ci": [
+     0.7587,
+     0.8307
+    ]
+   },
+   "dropped": {
+    "k": 1,
+    "n": 478,
+    "share": 0.0021,
+    "ci": [
+     0.0004,
+     0.0118
+    ]
+   },
+   "never": {
+    "k": 96,
+    "n": 478,
+    "share": 0.2008,
+    "ci": [
+     0.1674,
+     0.2391
+    ]
+   }
+  },
+  "unsupported_values": [
+   [
+    "wan",
+    12
+   ],
+   [
+    "audiocpp",
+    10
+   ],
+   [
+    "flux",
+    7
+   ],
+   [
+    "qwen_image",
+    5
+   ],
+   [
+    "parakeet",
+    4
+   ],
+   [
+    "ltxv",
+    3
+   ],
+   [
+    "missing key:['IQ4_NL']",
+    3
+   ],
+   [
+    "strata-ple",
+    3
+   ],
+   [
+    "missing tensor:['BF16', 'F16', 'F32', 'Q8_0']",
+    2
+   ],
+   [
+    "qwen3_asr",
+    2
+   ],
+   [
+    "cohere_v2",
+    2
+   ],
+   [
+    "whisper",
+    2
+   ],
+   [
+    "asr",
+    2
+   ],
+   [
+    "lumina2",
+    2
+   ],
+   [
+    "hyv4",
+    1
+   ],
+   [
+    "tensors:['I32', 'I64', 'IQ1_M', 'IQ1_S', 'IQ2_S', 'IQ2_XXS']",
+    1
+   ],
+   [
+    "tensors:['F16', 'F32', 'Q5_K', 'Q6_K', 'Q8_0']",
+    1
+   ],
+   [
+    "tensors:['F16', 'F32', 'I8', 'Q4_K', 'Q6_K']",
+    1
+   ],
+   [
+    "controlvector",
+    1
+   ],
+   [
+    "tensors:['F16', 'F32', 'Q4_K', 'Q5_K', 'Q6_K']",
+    1
+   ],
+   [
+    "breeze-tts-2",
+    1
+   ],
+   [
+    "tensor shape:['BF16', 'F32', 'Q4_K', 'Q8_0']",
+    1
+   ],
+   [
+    "qwen4exp-mtp",
+    1
+   ],
+   [
+    "acestep-lm",
+    1
+   ],
+   [
+    "omnivoice-lm",
+    1
+   ],
+   [
+    "qwen3-tts",
+    1
+   ],
+   [
+    "mert2",
+    1
+   ],
+   [
+    "zonos3_accents",
+    1
+   ],
+   [
+    "type:['BF16', 'F32', 'Q8_0', 'number 144']",
+    1
+   ],
+   [
+    "sanotts",
+    1
+   ],
+   [
+    "termite-gliner-head",
+    1
+   ],
+   [
+    "deepseek4-vision",
+    1
+   ],
+   [
+    "tensors+tokenizer:['BF16', 'F32', 'IQ2_XXS', 'Q2_K']",
+    1
+   ],
+   [
+    "missing tensor:['BF16', 'F16', 'F32', 'IQ4_XS', 'Q5_K', 'Q6_K']",
+    1
+   ],
+   [
+    "type:['F32', 'Q4_0', 'Q4_0_8_8', 'Q6_K']",
+    1
+   ],
+   [
+    "qwen_image21",
+    1
+   ],
+   [
+    "higgs_tts",
+    1
+   ],
+   [
+    "voxtral_realtime",
+    1
+   ],
+   [
+    "canary",
+    1
+   ],
+   [
+    "cohere_asr",
+    1
+   ]
+  ],
+  "floor_by_year": {
+   "2026": 291,
+   "2025": 65,
+   "2024": 22,
+   "2023": 3
+  },
+  "floor_set_by": {
+   "arch+pre": 56,
+   "arch": 105,
+   "pre": 61,
+   "tensors": 90,
+   "missing key": 7,
+   "type": 6,
+   "arch+tokenizer": 31,
+   "check": 6,
+   "tokenizer": 2,
+   "missing tensor": 9,
+   "key type": 1,
+   "gguf_version": 3,
+   "arch+type": 4
+  },
+  "floor_set_by_a_demand": {
+   "k": 23,
+   "n": 381,
+   "share": 0.0604,
+   "ci": [
+    0.0406,
+    0.089
+   ]
+  },
+  "newest_release_refuses_for_a_demand": [
+   [
+    "Delgon/Qwen3.8-Flash-Next-PLE-GGUF",
+    "never",
+    [
+     "missing key",
+     "qwen4exp.context_length"
+    ]
+   ],
+   [
+    "Jmica/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF",
+    "never",
+    [
+     "tensor shape",
+     "blk.1.ffn_down_exps.weight: [1856, 2688, ?] expected, [2048, 2688, 128] in the file"
+    ]
+   ],
+   [
+    "Maximilian228/Qwen3.8-Flash-Next-NVFP4-GPTQ-Strata",
+    "never",
+    [
+     "missing tensor",
+     "per_layer_token_embd.weight"
+    ]
+   ],
+   [
+    "Maximilian228/Qwen3.8-Flash-Next-NVIDIA-NVFP4-Strata",
+    "never",
+    [
+     "missing tensor",
+     "per_layer_token_embd.weight"
+    ]
+   ],
+   [
+    "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "never",
+    [
+     "missing tensor",
+     "per_layer_token_embd.weight"
+    ]
+   ],
+   [
+    "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+    "never",
+    [
+     "missing key",
+     "tokenizer.ggml.model"
+    ]
+   ],
+   [
+    "magnitudedev/Qwen4-35B-A3B-GGUF",
+    "never",
+    [
+     "missing key",
+     "tokenizer.ggml.model"
+    ]
+   ],
+   [
+    "meshllm/Kimi-K3-UD-Q4_K_XL-layers",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ],
+   [
+    "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+    "never",
+    [
+     "missing key",
+     "tokenizer.ggml.model"
+    ]
+   ],
+   [
+    "unsloth/Qwen3.8-Flash-Next-GGUF",
+    "never",
+    [
+     "missing tensor",
+     "token_embd.weight"
+    ]
+   ]
+  ],
+  "architecture_alone_gives_another_floor": {
+   "k": 185,
+   "n": 381,
+   "share": 0.4856,
+   "ci": [
+    0.4358,
+    0.5356
+   ]
+  },
+  "architecture_alone_gives_another_floor_without_container": {
+   "k": 182,
+   "n": 381,
+   "share": 0.4777,
+   "ci": [
+    0.428,
+    0.5278
+   ]
+  },
+  "distinct_floors": 65,
+  "architectures": 84,
+  "uploaded_before_support": {
+   "k": 24,
+   "n": 381,
+   "share": 0.063,
+   "ci": [
+    0.0427,
+    0.092
+   ],
+   "lag_median": 30,
+   "lag_max": 157
+  },
+  "uploaded_before_any_release": {
+   "k": 17,
+   "n": 381,
+   "share": 0.0446,
+   "ci": [
+    0.028,
+    0.0703
+   ]
+  },
+  "gap_period": {
+   "k": 38,
+   "n": 478,
+   "share": 0.0795,
+   "ci": [
+    0.0585,
+    0.1072
+   ]
+  },
+  "uploaded_last_12_months": 406,
+  "stale": {
+   "0": {
+    "k": 14,
+    "n": 325,
+    "share": 0.0431,
+    "ci": [
+     0.0258,
+     0.071
+    ]
+   },
+   "1": {
+    "k": 125,
+    "n": 325,
+    "share": 0.3846,
+    "ci": [
+     0.3334,
+     0.4386
+    ]
+   },
+   "2": {
+    "k": 150,
+    "n": 325,
+    "share": 0.4615,
+    "ci": [
+     0.4081,
+     0.5159
+    ]
+   },
+   "3": {
+    "k": 176,
+    "n": 325,
+    "share": 0.5415,
+    "ci": [
+     0.4872,
+     0.5949
+    ]
+   },
+   "4": {
+    "k": 208,
+    "n": 325,
+    "share": 0.64,
+    "ci": [
+     0.5865,
+     0.6903
+    ]
+   },
+   "5": {
+    "k": 243,
+    "n": 325,
+    "share": 0.7477,
+    "ci": [
+     0.6978,
+     0.7918
+    ]
+   },
+   "6": {
+    "k": 261,
+    "n": 325,
+    "share": 0.8031,
+    "ci": [
+     0.7564,
+     0.8427
+    ]
+   },
+   "7": {
+    "k": 273,
+    "n": 325,
+    "share": 0.84,
+    "ci": [
+     0.7962,
+     0.8759
+    ]
+   },
+   "8": {
+    "k": 284,
+    "n": 325,
+    "share": 0.8738,
+    "ci": [
+     0.8333,
+     0.9056
+    ]
+   },
+   "9": {
+    "k": 301,
+    "n": 325,
+    "share": 0.9262,
+    "ci": [
+     0.8925,
+     0.9499
+    ]
+   },
+   "10": {
+    "k": 305,
+    "n": 325,
+    "share": 0.9385,
+    "ci": [
+     0.9069,
+     0.9598
+    ]
+   },
+   "11": {
+    "k": 309,
+    "n": 325,
+    "share": 0.9508,
+    "ci": [
+     0.9215,
+     0.9695
+    ]
+   },
+   "12": {
+    "k": 312,
+    "n": 325,
+    "share": 0.96,
+    "ci": [
+     0.9328,
+     0.9765
+    ]
+   },
+   "13": {
+    "k": 317,
+    "n": 325,
+    "share": 0.9754,
+    "ci": [
+     0.9522,
+     0.9875
+    ]
+   },
+   "14": {
+    "k": 318,
+    "n": 325,
+    "share": 0.9785,
+    "ci": [
+     0.9562,
+     0.9895
+    ]
+   },
+   "15": {
+    "k": 318,
+    "n": 325,
+    "share": 0.9785,
+    "ci": [
+     0.9562,
+     0.9895
+    ]
+   },
+   "16": {
+    "k": 321,
+    "n": 325,
+    "share": 0.9877,
+    "ci": [
+     0.9688,
+     0.9952
+    ]
+   },
+   "17": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "18": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "19": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "20": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "21": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "22": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "23": {
+    "k": 322,
+    "n": 325,
+    "share": 0.9908,
+    "ci": [
+     0.9732,
+     0.9969
+    ]
+   },
+   "24": {
+    "k": 323,
+    "n": 325,
+    "share": 0.9938,
+    "ci": [
+     0.9778,
+     0.9983
+    ]
+   }
+  },
+  "stale_counting_unloadable": {
+   "3": {
+    "k": 257,
+    "n": 406,
+    "share": 0.633,
+    "ci": [
+     0.5851,
+     0.6784
+    ]
+   },
+   "6": {
+    "k": 342,
+    "n": 406,
+    "share": 0.8424,
+    "ci": [
+     0.8037,
+     0.8746
+    ]
+   },
+   "12": {
+    "k": 393,
+    "n": 406,
+    "share": 0.968,
+    "ci": [
+     0.946,
+     0.9812
+    ]
+   }
+  },
+  "stale_all_years": {
+   "2024": {
+    "3": {
+     "k": 7,
+     "n": 14,
+     "share": 0.5,
+     "ci": [
+      0.268,
+      0.732
+     ]
+    },
+    "6": {
+     "k": 3,
+     "n": 10,
+     "share": 0.3,
+     "ci": [
+      0.1078,
+      0.6032
+     ],
+     "left_out": 4
+    },
+    "12": {
+     "k": 7,
+     "n": 7,
+     "share": 1.0,
+     "ci": [
+      0.6457,
+      1.0
+     ],
+     "left_out": 7
+    }
+   },
+   "2025": {
+    "3": {
+     "k": 30,
+     "n": 42,
+     "share": 0.7143,
+     "ci": [
+      0.5643,
+      0.8283
+     ]
+    },
+    "6": {
+     "k": 38,
+     "n": 42,
+     "share": 0.9048,
+     "ci": [
+      0.7793,
+      0.9623
+     ]
+    },
+    "12": {
+     "k": 41,
+     "n": 42,
+     "share": 0.9762,
+     "ci": [
+      0.8768,
+      0.9958
+     ]
+    }
+   },
+   "2026": {
+    "3": {
+     "k": 176,
+     "n": 324,
+     "share": 0.5432,
+     "ci": [
+      0.4888,
+      0.5966
+     ]
+    },
+    "6": {
+     "k": 260,
+     "n": 324,
+     "share": 0.8025,
+     "ci": [
+      0.7557,
+      0.8422
+     ]
+    },
+    "12": {
+     "k": 311,
+     "n": 324,
+     "share": 0.9599,
+     "ci": [
+      0.9326,
+      0.9764
+     ]
+    }
+   }
+  },
+  "header_declares_minimum": {
+   "k": 0,
+   "n": 478,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.008
+   ]
+  },
+  "card_build_number_pattern": {
+   "k": 34,
+   "n": 478,
+   "share": 0.0711,
+   "ci": [
+    0.0513,
+    0.0978
+   ]
+  },
+  "card_names_converter_release": {
+   "k": 28,
+   "n": 478,
+   "share": 0.0586,
+   "ci": [
+    0.0408,
+    0.0834
+   ]
+  },
+  "stated": [
+   [
+    "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF",
+    "b11870",
+    "b11870",
+    "# DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF (Zero-LoRA, llama.cpp b11870+ & Strata 6-Shard Layout)"
+   ],
+   [
+    "AtomicChat/Inkling-2-Mini-GGUF",
+    "b12600",
+    "b12600",
+    "**Requirements:** llama.cpp b12600 or newer."
+   ],
+   [
+    "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "b12600",
+    "b12600",
+    "**Requirements:** llama.cpp b12600 or newer, with Inkling 2 loop architecture support."
+   ],
+   [
+    "FINAL-Bench/POCKET-Darwin-180B-GGUF",
+    "b11048",
+    "b10660",
+    "| Runtime | Original publisher minimum: llama.cpp b11048 with qwen4exp support; check the installed build |"
+   ],
+   [
+    "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "b12611",
+    "b12720",
+    "> **Runtime support.** These files need llama.cpp [b12611](https://github.com/ggml-org/llama.cpp/releases/tag/b12611) (November 21, 2026) or newer."
+   ],
+   [
+    "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+    "b12969",
+    "b12969",
+    "- **Runtime:** needs llama.cpp b12969 or later, the first build with Qwen4 support (see Usage)."
+   ],
+   [
+    "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+    "b6907",
+    "b6887",
+    "To use these models with `llama.cpp`, please ensure you are using the **latest version**\u2014either by [building from source](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) or downloading the most recent [r"
+   ],
+   [
+    "Qwen/Qwen3-VL-8B-Instruct-GGUF",
+    "b6907",
+    "b6887",
+    "To use these models with `llama.cpp`, please ensure you are using the **latest version**\u2014either by [building from source](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) or downloading the most recent [r"
+   ],
+   [
+    "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+    "b12971",
+    "b12969",
+    "<p style=\"margin:0 0 9px 0\">Use llama.cpp <strong style=\"color:inherit\">b12971+</strong> with Qwen4 and <code style=\"background-color:#EDEEEE;color:#161718;border:1px solid #E2E3E3;border-radius:8px;padding:1px 5px;font-"
+   ],
+   [
+    "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "b12971",
+    "b12969",
+    "<ol style=\"margin:8px 0 10px 0;padding-left:21px\"><li style=\"margin:5px 0\">Open Plinth or llama.cpp <strong style=\"color:inherit\">b12971+</strong> with Qwen4 support.</li><li style=\"margin:5px 0\">Select the tier's <code "
+   ],
+   [
+    "XHToken/Spark-X2.5-1.7B-GGUF",
+    "b10828",
+    "b10828",
+    "> Native `spark2_5` support requires [llama.cpp](https://github.com/ggml-org/llama.cpp/) `b10828` or later."
+   ],
+   [
+    "XHToken/Spark-X2.5-4B-GGUF",
+    "b10828",
+    "b10828",
+    "> Native `spark2_5` support requires [llama.cpp](https://github.com/ggml-org/llama.cpp/) `b10828` or later."
+   ],
+   [
+    "XHToken/Spark-X2.6-4B-GGUF",
+    "b10828",
+    "b10828",
+    "> Native `spark2_5` support requires [llama.cpp](https://github.com/ggml-org/llama.cpp/) `b10828` or later."
+   ],
+   [
+    "Xylolabs/Hy4.1-flash-GGUF",
+    "b13681",
+    "b12755",
+    "Use llama.cpp b13681 or later, or build it:"
+   ],
+   [
+    "abenzerps/Spark-X2.5-4B-GGUF",
+    "b10828",
+    "b10828",
+    "> **Compatibility:** These GGUF files require `llama.cpp` **b10828** or later, which includes official support for the Spark-X2.5 (`spark2_5`) architecture. Applications with a bundled runtime must use an equivalent or n"
+   ],
+   [
+    "byteshape/Qwen3.8-27B-GGUF",
+    "b10658",
+    "b9180",
+    "> **Build requirement:** DFlash 2 needs a llama.cpp build of **b10658 (2026-08-27) or newer**, the release where DFlash2 support landed. `draft-mtp` has been available for much longer, so any b10658+ build covers both. C"
+   ],
+   [
+    "caveman-so/caveling-2-mini-GGUF",
+    "b12600",
+    "b12720",
+    "Requires a `llama.cpp` build (`b12600+`) with `inkling2_loop` and `NVFP4` support (or an updated `llama.app`, LM Studio, or Ollama runtime)."
+   ],
+   [
+    "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
+    "b13559",
+    "b11870",
+    "Requires `llama.cpp` **`>= b13559`**. Never reuse `1017` Engram tables with `1214` weights."
+   ],
+   [
+    "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+    "b13045",
+    "b12969",
+    "Tested with llama.cpp b13045 or newer. This command downloads the 2.6bpw model and starts an OpenAI-compatible server"
+   ],
+   [
+    "prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "b11556",
+    "b9913",
+    "llama.cpp need an engine built from b11556 or newer."
+   ],
+   [
+    "prism-ml/Ternary-Bonsai-2-2B-gguf",
+    "b11556",
+    "b9913",
+    "- **Q2_0**: an alternative layout, and the one format upstream llama.cpp can also run (b11556 or newer)."
+   ],
+   [
+    "prism-ml/Ternary-Bonsai-2-4B-gguf",
+    "b11556",
+    null,
+    "- **Q2_0**: an alternative layout, and the one format upstream llama.cpp can also run (b11556 or newer)."
+   ],
+   [
+    "prism-ml/Ternary-Bonsai-2-9B-gguf",
+    "b11556",
+    null,
+    "- **Q2_0**: an alternative layout, and the one format upstream llama.cpp can also run (b11556 or newer)."
+   ],
+   [
+    "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "b11556",
+    null,
+    "llama.cpp need an engine built from b11556 or newer."
+   ],
+   [
+    "sergiogmn/Inkling-2-Mini-Cyber-GGUF",
+    "b12600",
+    "b12600",
+    "- **Verified runtimes:** Vanilla `llama.cpp` (`server-rocm-inkling-1427-r2` and upstream `b12600+` with `inkling2_loop` support) and [Tintero](https://github.com/GodGMN/tintero) with all runtime ablation hooks disabled ("
+   ],
+   [
+    "spellbreak/Qwen4-35B-A3B-uncensored-GGUF",
+    "b12986",
+    null,
+    "Requires a `llama.cpp` build with `qwen4exp` support (`b12986` or newer)."
+   ],
+   [
+    "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+    "b12977",
+    "b12969",
+    "### Usage (`llama.cpp` `b12977+` / commit `1579b0254`)"
+   ],
+   [
+    "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "b11960",
+    "b8682",
+    "Needs llama.cpp b11960 or newer (every result below was measured with b11960). Change the tag for another size, for"
+   ],
+   [
+    "turintech/Qwen3.5-0.8B-Artemis-GGUF",
+    "b11617",
+    "b7990",
+    "- Reference: BF16 GGUF conversion of Qwen/Qwen3.5-0.8B revision 2fc06364715b967f1860aea9cf38778875588b17, without the MTP layer, made with llama.cpp b11617 (1,516,744,672 bytes, SHA-256 e4cb6d90f531d4ed2b70785683126fb259"
+   ],
+   [
+    "turintech/Qwen3.5-2B-Artemis-GGUF",
+    "b11617",
+    "b7990",
+    "- Reference: BF16 GGUF conversion of Qwen/Qwen3.5-2B revision 15852e8c16360a2fea060d615a32b45270f8a8fc, without the MTP layer, made with llama.cpp b11617 (3,775,709,152 bytes, SHA-256 9ded50dbc63830b303fe20684f3f97c7ba7b"
+   ],
+   [
+    "turintech/Qwen3.5-4B-Artemis-GGUF",
+    "b11617",
+    "b7990",
+    "- Reference: BF16 GGUF conversion of Qwen/Qwen3.5-4B revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a, without the MTP layer, made with llama.cpp b11617 (8,424,393,600 bytes, SHA-256 5c7e8135f4f06d27b3337bf585b14f3a1054"
+   ],
+   [
+    "turintech/Qwen3.5-9B-Artemis-GGUF",
+    "b11617",
+    "b7990",
+    "- Reference: BF16 GGUF conversion of Qwen/Qwen3.5-9B revision c202236235762e1c871ad0ccb60c8ee5ba337b9a, without the MTP layer, made with llama.cpp b11617 (17,920,697,248 bytes, SHA-256 91a808eea0f2131fed6f318732fced8db46"
+   ],
+   [
+    "turintech/gemma-4-E2B-it-Artemis-GGUF",
+    "b11617",
+    "b8751",
+    "Needs llama.cpp with Gemma 4 support (the Results table and the memory figures were measured with b11617; the projector"
+   ],
+   [
+    "turintech/gemma-4-E4B-it-Artemis-GGUF",
+    "b11617",
+    "b10749",
+    "Needs llama.cpp with Gemma 4 support (the Results table and the memory figures were measured with b11617; the projector"
+   ]
+  ]
+ }
+}

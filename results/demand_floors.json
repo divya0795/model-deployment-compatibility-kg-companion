@@ -1,0 +1,578 @@
+[
+ {
+  "floor": "b1285",
+  "architecture": "llama",
+  "demand": "check",
+  "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+  "files": 116,
+  "random": 116,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b1087",
+    116
+   ]
+  ],
+  "example": "Ak1104/Obj1",
+  "example_detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )"
+ },
+ {
+  "floor": "b1285",
+  "architecture": "falcon",
+  "demand": "check",
+  "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+  "files": 2,
+  "random": 2,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b1087",
+    2
+   ]
+  ],
+  "example": "ssmits/Falcon2-5.5B-Dutch-GGUF",
+  "example_detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )"
+ },
+ {
+  "floor": "b2167",
+  "architecture": "bert",
+  "demand": "missing key",
+  "detail": "bert.pooling_layer",
+  "files": 8,
+  "random": 4,
+  "top": 4,
+  "floor_by_needs_alone": [
+   [
+    "b2127",
+    8
+   ]
+  ],
+  "example": "CompendiumLabs/bge-base-en-v1.5-gguf",
+  "example_detail": "bert.pooling_layer"
+ },
+ {
+  "floor": "b2167",
+  "architecture": "nomic-bert",
+  "demand": "missing key",
+  "detail": "nomic-bert.pooling_layer",
+  "files": 2,
+  "random": 1,
+  "top": 1,
+  "floor_by_needs_alone": [
+   [
+    "b2144",
+    2
+   ]
+  ],
+  "example": "kavish218/nomic_embeddings-htc-1-Q8_0-GGUF",
+  "example_detail": "nomic-bert.pooling_layer"
+ },
+ {
+  "floor": "b2327",
+  "architecture": "bert",
+  "demand": "missing key",
+  "detail": "bert.pooling_type",
+  "files": 3,
+  "random": 3,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2127",
+    3
+   ]
+  ],
+  "example": "RichardErkhov/CamiloGC93_-_bge-large-en-v1.5-etical-gguf",
+  "example_detail": "bert.pooling_type"
+ },
+ {
+  "floor": "b2363",
+  "architecture": "llama",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 6,
+  "random": 6,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b1087",
+    5
+   ],
+   [
+    "b2221",
+    1
+   ]
+  ],
+  "example": "Convergent-ch/Quasar-3.2-11K",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b2665",
+  "architecture": "llama",
+  "demand": "check",
+  "detail": "assertion hparams.n_expert <= LLAMA_MAX_EXPERTS",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2589",
+    1
+   ]
+  ],
+  "example": "kloodia/llama3-8x8-q_8",
+  "example_detail": "assertion hparams.n_expert <= LLAMA_MAX_EXPERTS"
+ },
+ {
+  "floor": "b2687",
+  "architecture": "llama",
+  "demand": "missing key",
+  "detail": "general.name",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2253",
+    1
+   ]
+  ],
+  "example": "RichardErkhov/MTSAIR_-_multi_verse_model-gguf",
+  "example_detail": "general.name"
+ },
+ {
+  "floor": "b2687",
+  "architecture": "bert",
+  "demand": "missing key",
+  "detail": "general.name",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2127",
+    1
+   ]
+  ],
+  "example": "neuvatai/Vatvibes",
+  "example_detail": "general.name"
+ },
+ {
+  "floor": "b2692",
+  "architecture": "qwen2",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b1939",
+    1
+   ]
+  ],
+  "example": "usermma/ARK-270M-Instruct-GGUF",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b2923",
+  "architecture": "starcoder",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2785",
+    1
+   ]
+  ],
+  "example": "mradermacher/starchat-alpha-GGUF",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b3173",
+  "architecture": "qwen2moe",
+  "demand": "tensor shape",
+  "detail": "blk.%d.ffn_gate_exps.weight",
+  "files": 2,
+  "random": 2,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2813",
+    1
+   ],
+   [
+    "b2683",
+    1
+   ]
+  ],
+  "example": "mradermacher/Qwen2.5-4x7B-Quad-Coder-Instruct-30B-128k-ctx-GGUF",
+  "example_detail": "blk.0.ffn_gate_exps.weight: [3584, 9472, 4] expected, [3584, 18944, 4] in the file"
+ },
+ {
+  "floor": "b3436",
+  "architecture": "llama",
+  "demand": "tensor shape",
+  "detail": "blk.%d.attn_q.weight",
+  "files": 96,
+  "random": 96,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b3426",
+    93
+   ],
+   [
+    "b2540",
+    1
+   ],
+   [
+    "b2253",
+    1
+   ]
+  ],
+  "example": "Aleteian/Darkness-Reign-MN-12B-Q6_K-GGUF",
+  "example_detail": "blk.0.attn_q.weight: [5120, 5120] expected, [5120, 4096] in the file"
+ },
+ {
+  "floor": "b3564",
+  "architecture": "phi3",
+  "demand": "missing key",
+  "detail": "phi3.attention.sliding_window",
+  "files": 8,
+  "random": 8,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2717",
+    6
+   ],
+   [
+    "b2961",
+    2
+   ]
+  ],
+  "example": "MugenYume/phi-3.1-abliterated-Q4_K_M-GGUF",
+  "example_detail": "phi3.attention.sliding_window"
+ },
+ {
+  "floor": "b3633",
+  "architecture": "llama",
+  "demand": "tensor shape",
+  "detail": "rope_freqs.weight",
+  "files": 2,
+  "random": 2,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b3472",
+    2
+   ]
+  ],
+  "example": "mradermacher/Aura-4B-GGUF",
+  "example_detail": "rope_freqs.weight: [48] expected, [64] in the file"
+ },
+ {
+  "floor": "b4896",
+  "architecture": "olmo2",
+  "demand": "tensor shape",
+  "detail": "blk.%d.attn_k_norm.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b4168",
+    1
+   ]
+  ],
+  "example": "sendhilp/Olmo-3-1125-32B-Q8_0-GGUF",
+  "example_detail": "blk.0.attn_k_norm.weight: [5120] expected, [1024] in the file"
+ },
+ {
+  "floor": "b4915",
+  "architecture": "exaone",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b3595",
+    1
+   ]
+  ],
+  "example": "itlwas/EXAONE-Deep-2.4B-Q4_K_M-GGUF",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b4923",
+  "architecture": "bloom",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b3587",
+    1
+   ]
+  ],
+  "example": "893790183LZW/bloom-7b1-Q8_0-GGUF",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b4923",
+  "architecture": "gpt2",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 18,
+  "random": 18,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b1709",
+    14
+   ],
+   [
+    "b2253",
+    2
+   ],
+   [
+    "b2281",
+    2
+   ]
+  ],
+  "example": "MobiusGaian/openai-community-gpt2-74e62283_FT_model",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b5480",
+  "architecture": "qwen3moe",
+  "demand": "missing tensor",
+  "detail": "output.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b5092",
+    1
+   ]
+  ],
+  "example": "mradermacher/Luna-7B-A4B-PaperWitch-heresy-GGUF",
+  "example_detail": "output.weight"
+ },
+ {
+  "floor": "b5530",
+  "architecture": "bert",
+  "demand": "tensor shape",
+  "detail": "cls.output.weight",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b4362",
+    1
+   ]
+  ],
+  "example": "pulkit-gautam/roberta-emergency-classifier",
+  "example_detail": "cls.output.weight: [768, 1] expected, [768, 2] in the file"
+ },
+ {
+  "floor": "b5540",
+  "architecture": "bert",
+  "demand": "missing tensor",
+  "detail": "token_types.weight",
+  "files": 2,
+  "random": 2,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b3841",
+    1
+   ],
+   [
+    "b2127",
+    1
+   ]
+  ],
+  "example": "mradermacher/FoxAIChatbot_27102025_1541-GGUF",
+  "example_detail": "token_types.weight"
+ },
+ {
+  "floor": "b6000",
+  "architecture": "deepseek2",
+  "demand": "missing key",
+  "detail": "deepseek2.rope.scaling.yarn_log_multiplier",
+  "files": 4,
+  "random": 3,
+  "top": 1,
+  "floor_by_needs_alone": [
+   [
+    "b5137",
+    4
+   ]
+  ],
+  "example": "mradermacher/GLM-4.7-Flash-ultimate-uncensored-heretic-GGUF",
+  "example_detail": "deepseek2.rope.scaling.yarn_log_multiplier"
+ },
+ {
+  "floor": "b6602",
+  "architecture": "minicpm",
+  "demand": "missing key",
+  "detail": "minicpm.embedding_scale",
+  "files": 1,
+  "random": 1,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b2087",
+    1
+   ]
+  ],
+  "example": "RichardErkhov/Vikhrmodels_-_Mini-cpm-vikhr-gguf",
+  "example_detail": "minicpm.embedding_scale"
+ },
+ {
+  "floor": "b7127",
+  "architecture": "deepseek2",
+  "demand": "missing key",
+  "detail": "deepseek2.attention.q_lora_rank",
+  "files": 1,
+  "random": 0,
+  "top": 1,
+  "floor_by_needs_alone": [
+   [
+    "b5137",
+    1
+   ]
+  ],
+  "example": "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF",
+  "example_detail": "deepseek2.attention.q_lora_rank"
+ },
+ {
+  "floor": "b8751",
+  "architecture": "gemma4",
+  "demand": "missing tensor",
+  "detail": "blk.%d.attn_k.weight",
+  "files": 8,
+  "random": 5,
+  "top": 3,
+  "floor_by_needs_alone": [
+   [
+    "b8637",
+    8
+   ]
+  ],
+  "example": "DanielGvrcia/gemma-4-E4B-it-OBLITERATED-Q4_K_M-GGUF",
+  "example_detail": "blk.24.attn_k.weight"
+ },
+ {
+  "floor": "b10212",
+  "architecture": "qwen35moe",
+  "demand": "missing tensor",
+  "detail": "blk.%d.attn_norm.weight",
+  "files": 3,
+  "random": 3,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b7990",
+    3
+   ]
+  ],
+  "example": "Abu-Dju/Index-Translate-omni-35B-GGUF",
+  "example_detail": "blk.40.attn_norm.weight"
+ },
+ {
+  "floor": "b10212",
+  "architecture": "qwen35",
+  "demand": "missing tensor",
+  "detail": "blk.%d.attn_norm.weight",
+  "files": 12,
+  "random": 7,
+  "top": 5,
+  "floor_by_needs_alone": [
+   [
+    "b7990",
+    12
+   ]
+  ],
+  "example": "Izumx/IzumxAI-9B-v4",
+  "example_detail": "blk.32.attn_norm.weight"
+ },
+ {
+  "floor": "b10749",
+  "architecture": "gemma4-assistant",
+  "demand": "check",
+  "detail": "assertion hparams.n_layer_nextn < hparams.n_layer_all",
+  "files": 8,
+  "random": 2,
+  "top": 6,
+  "floor_by_needs_alone": [
+   [
+    "b9549",
+    8
+   ]
+  ],
+  "example": "Disya/gemma-4-12B-it-qat-q4_0-unquantized-assistant-gguf",
+  "example_detail": "assertion hparams.n_layer_nextn < hparams.n_layer_all"
+ },
+ {
+  "floor": "b10749",
+  "architecture": "nemotron_h_moe",
+  "demand": "key type",
+  "detail": "nemotron_h_moe.feed_forward_length has 53 entries, 52 expected",
+  "files": 2,
+  "random": 1,
+  "top": 1,
+  "floor_by_needs_alone": [
+   [
+    "b10344",
+    2
+   ]
+  ],
+  "example": "bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
+  "example_detail": "nemotron_h_moe.feed_forward_length has 53 entries, 52 expected"
+ },
+ {
+  "floor": "b11669",
+  "architecture": "nemotron_h_moe",
+  "demand": "tensor shape",
+  "detail": "blk.%d.ffn_gate_inp.weight",
+  "files": 2,
+  "random": 2,
+  "top": 0,
+  "floor_by_needs_alone": [
+   [
+    "b8297",
+    2
+   ]
+  ],
+  "example": "DavidAU/NVIDIA-Nemotron-3.5-Bolt-Turbo-Brilliance-50x-74B-A9B-24GB-GGUF",
+  "example_detail": "blk.1.ffn_gate_inp.weight: [4096, 496] expected, [4096, 240] in the file"
+ },
+ {
+  "floor": "b11870",
+  "architecture": "dflash",
+  "demand": "missing tensor",
+  "detail": "output_hc_fn.weight",
+  "files": 1,
+  "random": 0,
+  "top": 1,
+  "floor_by_needs_alone": [
+   [
+    "b10228",
+    1
+   ]
+  ],
+  "example": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+  "example_detail": "output_hc_fn.weight"
+ }
+]

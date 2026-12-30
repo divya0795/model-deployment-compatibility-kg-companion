@@ -1,0 +1,1091 @@
+{
+ "W": {
+  "random": {
+   "drawn": 300,
+   "left_out": {
+    "undecided: one part of a split file": 10
+   },
+   "both_sides_right": {
+    "k": 273,
+    "n": 290,
+    "share": 0.9414,
+    "ci": [
+     0.9081,
+     0.9631
+    ]
+   },
+   "accepting_release_loads": {
+    "k": 273,
+    "n": 290,
+    "share": 0.9414,
+    "ci": [
+     0.9081,
+     0.9631
+    ]
+   },
+   "refusing_release_refuses": {
+    "k": 290,
+    "n": 290,
+    "share": 1.0,
+    "ci": [
+     0.9869,
+     1.0
+    ]
+   },
+   "refused_at_the_predicted_check": {
+    "k": 236,
+    "n": 290,
+    "share": 0.8138,
+    "ci": [
+     0.765,
+     0.8544
+    ]
+   },
+   "set_by_a_need": {
+    "k": 253,
+    "n": 254,
+    "share": 0.9961,
+    "ci": [
+     0.978,
+     0.9993
+    ]
+   },
+   "set_by_a_demand": {
+    "k": 20,
+    "n": 36,
+    "share": 0.5556,
+    "ci": [
+     0.3958,
+     0.7046
+    ]
+   },
+   "by_program": {
+    "published": {
+     "k": 211,
+     "n": 212,
+     "share": 0.9953,
+     "ci": [
+      0.9738,
+      0.9992
+     ]
+    },
+    "built": {
+     "k": 62,
+     "n": 78,
+     "share": 0.7949,
+     "ci": [
+      0.6925,
+      0.8696
+     ]
+    }
+   },
+   "consecutive_releases": 287,
+   "causes": {
+    "tensors": 66,
+    "arch": 62,
+    "pre": 64,
+    "gguf_version": 40,
+    "check": 15,
+    "tensor shape": 15,
+    "arch+pre": 16,
+    "arch+tokenizer": 3,
+    "type": 13,
+    "missing tensor": 4,
+    "missing key": 2
+   },
+   "wrong": [
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "RichardErkhov/4yo1_-_sapie-gguf",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-cd7bc5761730/4cf3225288fa.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "sojung520/Llama-3-Open-Ko-8B-ysj-gguf",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-baaafdb1888d/8a0669a14b5b.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "v000000/SwallowMaid-8B-L3-SPPO-abliterated-Q8_0-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-c27c77d4a7ed/fbe10b2d03fd.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "mradermacher/OpenCodeEdit-DSC-6.7B-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-26d413fc8323/8af686911bc1.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "RichardErkhov/HiroseKoichi_-_L3-8B-Lunar-Stheno-gguf",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-ebb9413e6fbd/ba105552ea73.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "winhsss/Nina_model_v2",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-d99b5c98209b/a8b3dd71a699.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b10212",
+     "side": "start",
+     "repository": "Phuc-HugigFace/Qwen3.5-2B-Vi-DPO-GGUF",
+     "predicted": [
+      "missing tensor"
+     ],
+     "detail": "blk.24.attn_norm.weight",
+     "program": "published",
+     "files": null,
+     "refusing": [
+      "b10211",
+      "contract",
+      "0.09.533.046 E llama_model_load: error loading model: missing tensor 'blk.24.attn_norm.weight'"
+     ],
+     "accepting": [
+      "b10212",
+      "contract",
+      "0.01.707.375 E llama_model_load: error loading model: missing tensor 'blk.24.attn_norm.weight'"
+     ]
+    },
+    {
+     "boundary": "b1087",
+     "side": "start",
+     "repository": "LoneStriker/Everyone-Coder-33b-v2-Base-GGUF",
+     "predicted": [
+      "gguf_version"
+     ],
+     "detail": null,
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1086",
+      "other failure",
+      "rs option will be ignored\nwarning: see main README.md for information on enabling GPU BLAS support\nmain: build = 0 (unknown)\nmain: seed  = 1798588764\n"
+     ],
+     "accepting": [
+      "b1087",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "KalaiarasiS14/Meta-Llama-3-8B-Instruct-Q4_0-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-5fe3b20ecc8f/873d20f690ea.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "SkyNotion/NeuralDaredevil-8B-abliterated-Q4_K_M-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-8258ef4cf8d8/57a40afebec5.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "mradermacher/Kosmos-Aurora_faustus-8B-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-240f3f79fec5/44f104419b51.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "RichardErkhov/andrijdavid_-_Llama3-1B-Base-gguf",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-c93a4f9654c6/889a94660084.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "Recaru/Llama-3-KoEn-8B-Instruct-preview-Q5_K_M-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-6eaf6431776f/5380a2c404f6.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "LiteLLMs/Hermes-2-Pro-Llama-3-8B-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-fd422f4fea55/8a5ab18df9b8.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "mradermacher/Mirai-Nova-Llama3-LocalAI-8B-v0.2-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-536d3470fa6c/bbc0c9a3d150.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "mradermacher/Halu-OAS-8B-Llama3-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-cbcb506438f3/a1fbae0f6718.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    },
+    {
+     "boundary": "b1285",
+     "side": "start",
+     "repository": "chienweichang/Llama-3-Taiwan-8B-Instruct-128k-GGUF",
+     "predicted": [
+      "check"
+     ],
+     "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+     "program": "built",
+     "files": null,
+     "refusing": [
+      "b1284",
+      "other failure",
+      "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-96c69d05f986/d33c200bfcd4.gguf'; main: error: unable to load model"
+     ],
+     "accepting": [
+      "b1285",
+      "other failure",
+      "ERROR: byte not found in vocab: '"
+     ]
+    }
+   ]
+  },
+  "top": {
+   "drawn": 100,
+   "left_out": {
+    "undecided: one part of a split file": 15
+   },
+   "both_sides_right": {
+    "k": 81,
+    "n": 85,
+    "share": 0.9529,
+    "ci": [
+     0.8852,
+     0.9816
+    ]
+   },
+   "accepting_release_loads": {
+    "k": 81,
+    "n": 85,
+    "share": 0.9529,
+    "ci": [
+     0.8852,
+     0.9816
+    ]
+   },
+   "refusing_release_refuses": {
+    "k": 85,
+    "n": 85,
+    "share": 1.0,
+    "ci": [
+     0.9568,
+     1.0
+    ]
+   },
+   "refused_at_the_predicted_check": {
+    "k": 84,
+    "n": 85,
+    "share": 0.9882,
+    "ci": [
+     0.9363,
+     0.9979
+    ]
+   },
+   "set_by_a_need": {
+    "k": 76,
+    "n": 78,
+    "share": 0.9744,
+    "ci": [
+     0.9112,
+     0.9929
+    ]
+   },
+   "set_by_a_demand": {
+    "k": 5,
+    "n": 7,
+    "share": 0.7143,
+    "ci": [
+     0.3589,
+     0.9178
+    ]
+   },
+   "by_program": {
+    "published": {
+     "k": 78,
+     "n": 82,
+     "share": 0.9512,
+     "ci": [
+      0.8812,
+      0.9809
+     ]
+    },
+    "built": {
+     "k": 3,
+     "n": 3,
+     "share": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    }
+   },
+   "consecutive_releases": 83,
+   "causes": {
+    "arch": 28,
+    "tensors": 23,
+    "arch+tokenizer": 9,
+    "check": 2,
+    "pre": 18,
+    "missing tensor": 3,
+    "arch+pre": 12,
+    "arch+type": 2,
+    "gguf_version": 1,
+    "missing key": 2
+   },
+   "wrong": [
+    {
+     "boundary": "b12969",
+     "side": "start",
+     "repository": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+     "predicted": [
+      "pre"
+     ],
+     "detail": null,
+     "program": "published",
+     "files": null,
+     "refusing": [
+      "b12966",
+      "contract",
+      "0.15.930.780 E llama_model_load: error loading model: error loading model vocabulary: unknown pre-tokenizer type: 'qwen4'"
+     ],
+     "accepting": [
+      "b12969",
+      "contract",
+      "0.14.132.178 E llama_model_load: error loading model: check_tensor_dims: tensor 'per_layer_token_embd.weight' not found"
+     ]
+    },
+    {
+     "boundary": "b11870",
+     "side": "start",
+     "repository": "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
+     "predicted": [
+      "arch"
+     ],
+     "detail": null,
+     "program": "published",
+     "files": null,
+     "refusing": [
+      "b11869",
+      "contract",
+      "0.00.152.762 E llama_model_load: error loading model: unknown model architecture: 'deepseek41'"
+     ],
+     "accepting": [
+      "b11870",
+      "contract",
+      "0.13.212.833 E llama_model_load: error loading model: check_tensor_dims: tensor 'per_layer_token_embd.weight' not found"
+     ]
+    },
+    {
+     "boundary": "b10212",
+     "side": "start",
+     "repository": "dendriteholdings/Ingot-I-Affine-9B",
+     "predicted": [
+      "missing tensor"
+     ],
+     "detail": "blk.32.attn_norm.weight",
+     "program": "published",
+     "files": null,
+     "refusing": [
+      "b10211",
+      "contract",
+      "0.10.095.106 E llama_model_load: error loading model: missing tensor 'blk.32.attn_norm.weight'"
+     ],
+     "accepting": [
+      "b10212",
+      "contract",
+      "0.00.616.237 E llama_model_load: error loading model: missing tensor 'blk.32.attn_norm.weight'"
+     ]
+    },
+    {
+     "boundary": "b10212",
+     "side": "start",
+     "repository": "dendriteholdings/Ingot-genesis-Affine-9B-6GB",
+     "predicted": [
+      "missing tensor"
+     ],
+     "detail": "blk.32.attn_norm.weight",
+     "program": "published",
+     "files": null,
+     "refusing": [
+      "b10211",
+      "contract",
+      "0.11.494.593 E llama_model_load: error loading model: missing tensor 'blk.32.attn_norm.weight'"
+     ],
+     "accepting": [
+      "b10212",
+      "contract",
+      "0.10.673.044 E llama_model_load: error loading model: missing tensor 'blk.32.attn_norm.weight'"
+     ]
+    }
+   ]
+  }
+ },
+ "X": {
+  "drawn": 219,
+  "left_out": {
+   "undecided: one part of a split file": 7
+  },
+  "both_sides_right": {
+   "k": 206,
+   "n": 212,
+   "share": 0.9717,
+   "ci": [
+    0.9396,
+    0.987
+   ]
+  },
+  "accepting_release_loads": {
+   "k": 206,
+   "n": 212,
+   "share": 0.9717,
+   "ci": [
+    0.9396,
+    0.987
+   ]
+  },
+  "refusing_release_refuses": {
+   "k": 212,
+   "n": 212,
+   "share": 1.0,
+   "ci": [
+    0.9822,
+    1.0
+   ]
+  },
+  "refused_at_the_predicted_check": {
+   "k": 194,
+   "n": 212,
+   "share": 0.9151,
+   "ci": [
+    0.8698,
+    0.9456
+   ]
+  },
+  "set_by_a_need": {
+   "k": 176,
+   "n": 178,
+   "share": 0.9888,
+   "ci": [
+    0.96,
+    0.9969
+   ]
+  },
+  "set_by_a_demand": {
+   "k": 30,
+   "n": 34,
+   "share": 0.8824,
+   "ci": [
+    0.7338,
+    0.9533
+   ]
+  },
+  "by_program": {
+   "built": {
+    "k": 30,
+    "n": 33,
+    "share": 0.9091,
+    "ci": [
+     0.7643,
+     0.9686
+    ]
+   },
+   "published": {
+    "k": 176,
+    "n": 179,
+    "share": 0.9832,
+    "ci": [
+     0.9519,
+     0.9943
+    ]
+   }
+  },
+  "consecutive_releases": 197,
+  "causes": {
+   "tensors": 39,
+   "gguf_version": 1,
+   "arch": 69,
+   "check": 6,
+   "type": 17,
+   "missing key": 11,
+   "missing tensor": 10,
+   "tensor shape": 8,
+   "pre": 33,
+   "tokenizer": 4,
+   "arch+pre": 18,
+   "arch+tokenizer": 3
+  },
+  "wrong": [
+   {
+    "boundary": "b1285",
+    "side": "start",
+    "repository": "mradermacher/Mirai-Nova-Llama3-LocalAI-8B-v0.2-GGUF",
+    "predicted": [
+     "check"
+    ],
+    "detail": "std::runtime_error ( cannot find tokenizer scores in model file\\n )",
+    "program": "built",
+    "files": 170,
+    "refusing": [
+     "b1284",
+     "other failure",
+     "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-75c097efa8be/bbc0c9a3d150.gguf'; main: error: unable to load model"
+    ],
+    "accepting": [
+     "b1285",
+     "other failure",
+     "ERROR: byte not found in vocab: '"
+    ]
+   },
+   {
+    "boundary": "b2428",
+    "side": "start",
+    "repository": "mradermacher/LoomAI-GGUF",
+    "predicted": [
+     "tensor shape"
+    ],
+    "detail": "token_embd.weight: [4096, 32001] expected, [4096, 32000] in the file",
+    "program": "built",
+    "files": 2,
+    "refusing": [
+     "b2427",
+     "other failure",
+     "xpected  4096, 32001, got  4096, 32000,     1,     1; llama_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-3672ab8"
+    ],
+    "accepting": [
+     "b2428",
+     "other failure",
+     "_load_model_from_file: failed to load model; llama_init_from_gpt_params: error: failed to load model '/Users/USER/idea4102-cache/w2/f-3672ab87c1ef/3222324b34a6.gguf'; main: error: unable to load model"
+    ]
+   },
+   {
+    "boundary": "b3051",
+    "side": "end",
+    "repository": "lagoon999/Chuxin-Embedding-Q4_K_M-GGUF",
+    "predicted": [
+     "tokenizer"
+    ],
+    "detail": null,
+    "program": "published",
+    "files": 7,
+    "refusing": [
+     "b3051",
+     "contract",
+     "llama_model_load: error loading model: error loading model vocabulary: unknown tokenizer: 't5'"
+    ],
+    "accepting": [
+     "b3046",
+     "contract",
+     "llm_load_vocab: unknown tokenizer: 't5'llm_load_vocab: using default tokenizer: 'llama'llm_load_print_meta: format           = GGUF V3 (latest)"
+    ]
+   },
+   {
+    "boundary": "b5002",
+    "side": "start",
+    "repository": "bartowski/inclusionAI_Ling-lite-GGUF",
+    "predicted": [
+     "arch",
+     "pre"
+    ],
+    "detail": null,
+    "program": "published",
+    "files": 1,
+    "refusing": [
+     "b5001",
+     "contract",
+     "llama_model_load: error loading model: error loading model architecture: unknown model architecture: 'bailingmoe'"
+    ],
+    "accepting": [
+     "b5002",
+     "other failure",
+     "| ?[^\\s\\p{L}\\p{N}]++[\\r\\n]*|\\s*[\\r\\n]|\\s+(?!\\S)|\\s+'; Regex error: One of *?+{ was not preceded by a valid regular expression.; llama_model_load: error loading model: error loading model vocabulary: F"
+    ]
+   },
+   {
+    "boundary": "b10212",
+    "side": "start",
+    "repository": "Xylolabs/MiniCPM-V-4.7-35B-A3B-GGUF",
+    "predicted": [
+     "missing tensor"
+    ],
+    "detail": "blk.40.attn_norm.weight",
+    "program": "published",
+    "files": 15,
+    "refusing": [
+     "b10211",
+     "contract",
+     "0.08.491.997 E llama_model_load: error loading model: missing tensor 'blk.40.attn_norm.weight'"
+    ],
+    "accepting": [
+     "b10212",
+     "contract",
+     "0.00.338.269 E llama_model_load: error loading model: missing tensor 'blk.40.attn_norm.weight'"
+    ]
+   },
+   {
+    "boundary": "b4464",
+    "side": "end",
+    "repository": "mradermacher/LoomAI-GGUF",
+    "predicted": [
+     "tensor shape"
+    ],
+    "detail": "token_embd.weight: [4096, 32001] expected, [4096, 32000] in the file",
+    "program": "built",
+    "files": 2,
+    "refusing": [
+     "b4464",
+     "other failure",
+     "e; expected  4096, 32001, got  4096, 32000,     1,     1; llama_model_load_from_file: failed to load model; common_init_from_params: failed to load model '/Users/USER/idea4102-cache/w4/f-780e6417618c/"
+    ],
+    "accepting": [
+     "b4458",
+     "other failure",
+     "tch; llama_model_load_from_file: failed to load model; common_init_from_params: failed to load model '/Users/USER/idea4102-cache/w4/f-780e6417618c/3222324b34a6.gguf'; main: error: unable to load model"
+    ]
+   }
+  ],
+  "starts": 205,
+  "ends": 14,
+  "boundaries_of_losses_later_undone": [
+   [
+    "b2167",
+    "start",
+    "CompendiumLabs/bge-large-en-v1.5-gguf",
+    "missing key",
+    true
+   ],
+   [
+    "b2327",
+    "start",
+    "mradermacher/SPLADE-BERT-Tiny-BS256-distil-v2-GGUF",
+    "missing key",
+    true
+   ],
+   [
+    "b2139",
+    "end",
+    "CompendiumLabs/bge-large-en-v1.5-gguf",
+    "missing key",
+    true
+   ],
+   [
+    "b2680",
+    "end",
+    "neuvatai/Vatvibes",
+    "missing key",
+    true
+   ],
+   [
+    "b2687",
+    "start",
+    "neuvatai/Vatvibes",
+    "missing key",
+    true
+   ],
+   [
+    "b3564",
+    "start",
+    "notechie/dsa-model",
+    "missing key",
+    true
+   ],
+   [
+    "b3456",
+    "end",
+    "notechie/dsa-model",
+    "missing key",
+    true
+   ],
+   [
+    "b4262",
+    "end",
+    "RichardErkhov/Vikhrmodels_-_Mini-cpm-vikhr-gguf",
+    "missing key",
+    true
+   ],
+   [
+    "b4262",
+    "start",
+    "openbmb/MiniCPM4-0.5B-QAT-Int4-GGUF",
+    "tensors",
+    true
+   ],
+   [
+    "b6602",
+    "start",
+    "RichardErkhov/Vikhrmodels_-_Mini-cpm-vikhr-gguf",
+    "missing key",
+    true
+   ],
+   [
+    "b7438",
+    "start",
+    "amadews/LFM2_5_code_instructions_120k_alpaca_2_q4",
+    "tensors",
+    true
+   ],
+   [
+    "b7464",
+    "start",
+    "nathanrchn/LFM2.5-8B-A1B-GGUF-fixed",
+    "tensors",
+    true
+   ],
+   [
+    "b7434",
+    "end",
+    "amadews/LFM2_5_code_instructions_120k_alpaca_2_q4",
+    "tensors",
+    true
+   ],
+   [
+    "b8580",
+    "start",
+    "openbmb/MiniCPM4-0.5B-QAT-Int4-GGUF",
+    "tensors",
+    true
+   ],
+   [
+    "b8517",
+    "end",
+    "openbmb/MiniCPM4-0.5B-QAT-Int4-GGUF",
+    "tensors",
+    true
+   ],
+   [
+    "b10741",
+    "end",
+    "ggml-org/gemma-4-12B-it-GGUF",
+    "check",
+    true
+   ],
+   [
+    "b10749",
+    "start",
+    "ggml-org/gemma-4-12B-it-GGUF",
+    "check",
+    true
+   ]
+  ]
+ },
+ "D": {
+  "files": 35,
+  "loaded_and_decided": 35,
+  "refused": 35,
+  "at_the_predicted_check": 33,
+  "other_message": [
+   [
+    "Jmica/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF",
+    "blk.1.ffn_down_exps.weight: [1856, 2688, ?] expected, [2048, 2688, 128] in the file",
+    "nd:authority_assertion>' is not marked as EOG; 0.00.328.516 D load: control token:    121 '<sty:stt:authority_assertion>' is not marked as EOG; 0.00.363.333 E llama_model_load: error loading model: check_tensor_dims: tensor 'blk.1.ffn_down_exps.weigh"
+   ],
+   [
+    "itlwas/internlm2_5-1_8b-Q4_K_M-GGUF",
+    "token_embd.weight: [2048, 92547] expected, [2048, 92544] in the file",
+    "/Users/runner/work/llama.cpp/llama.cpp/src/llama-vocab.cpp:3236: GGML_ASSERT(id_to_token.size() == token_to_id.size()) failed; 14  dyld                                0x0000000186441d54 start + 7184"
+   ]
+  ],
+  "loads": [],
+  "causes": {
+   "check": 5,
+   "tensor shape": 9,
+   "missing tensor": 14,
+   "missing key": 7
+  }
+ },
+ "P": {
+  "new repositories": {
+   "counts": {
+    "predicted accepted, loads": 74,
+    "not decided": 7,
+    "predicted refused, refused": 18,
+    "predicted accepted, refused": 1
+   },
+   "agreement": {
+    "k": 92,
+    "n": 93,
+    "share": 0.9892,
+    "ci": [
+     0.9416,
+     0.9981
+    ]
+   },
+   "wrong": [
+    [
+     "biscet/Mistral-5-Nano-95B-A7B-MXFP4_MIX",
+     "b13792",
+     [],
+     null,
+     "0.00.354.963 E llama_model_load_from_file_impl: failed to load model; 0.00.354.989 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model; 0.0"
+    ]
+   ],
+   "release": [
+    "b13792"
+   ]
+  },
+  "new repositories, six months older release": {
+   "counts": {
+    "predicted refused, refused": 58,
+    "predicted accepted, loads": 42
+   },
+   "agreement": {
+    "k": 100,
+    "n": 100,
+    "share": 1.0,
+    "ci": [
+     0.963,
+     1.0
+    ]
+   },
+   "wrong": [],
+   "release": [
+    "b9837"
+   ]
+  }
+ },
+ "all_predicted_refusals": {
+  "n": 730,
+  "refused": 730,
+  "at_the_predicted_check": {
+   "published": {
+    "k": 603,
+    "n": 614,
+    "share": 0.9821,
+    "ci": [
+     0.9682,
+     0.99
+    ]
+   },
+   "built": {
+    "k": 48,
+    "n": 116,
+    "share": 0.4138,
+    "ci": [
+     0.3283,
+     0.5048
+    ]
+   },
+   "all": {
+    "k": 651,
+    "n": 730,
+    "share": 0.8918,
+    "ci": [
+     0.8672,
+     0.9123
+    ]
+   }
+  }
+ }
+}

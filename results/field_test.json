@@ -1,0 +1,253 @@
+{
+ "counts": {
+  "issues": 7834,
+  "with a model dump": 237,
+  "usable": 175,
+  "no build": 36,
+  "outcome undetermined": 18,
+  "ambiguous build": 2,
+  "hash not upstream": 5,
+  "not a release": 1
+ },
+ "outcomes": {
+  "loaded": 160,
+  "other_failure": 12,
+  "contract": 3
+ },
+ "kinds": {
+  "arch": 3
+ },
+ "architectures": 31,
+ "contract": {
+  "tp": 2,
+  "fn": 1,
+  "fp": 2,
+  "tn": 170,
+  "n": 175,
+  "accuracy": 0.9828571428571429,
+  "sensitivity": 0.6666666666666666,
+  "specificity": 0.9883720930232558,
+  "balanced": 0.8275193798449612,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9714285714285714,
+    1.0
+   ],
+   "sensitivity": [
+    0.0,
+    1.0
+   ],
+   "specificity": [
+    0.9767441860465116,
+    1.0
+   ],
+   "balanced": [
+    0.49242424242424243,
+    1.0
+   ]
+  }
+ },
+ "documented": {
+  "tp": 0,
+  "fn": 3,
+  "fp": 23,
+  "tn": 149,
+  "n": 175,
+  "accuracy": 0.8514285714285714,
+  "sensitivity": 0.0,
+  "specificity": 0.8662790697674418,
+  "balanced": 0.4331395348837209,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.6923076923076923,
+    0.9417989417989417
+   ],
+   "sensitivity": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    0.6991869918699187,
+    0.9602649006622517
+   ],
+   "balanced": [
+    0.34959349593495936,
+    0.48013245033112584
+   ]
+  }
+ },
+ "always": {
+  "tp": 0,
+  "fn": 3,
+  "fp": 0,
+  "tn": 172,
+  "n": 175,
+  "accuracy": 0.9828571428571429,
+  "sensitivity": 0.0,
+  "specificity": 1.0,
+  "balanced": 0.5,
+  "has_both": true,
+  "ci": {
+   "accuracy": [
+    0.9662447257383966,
+    0.9942196531791907
+   ],
+   "sensitivity": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    1.0
+   ],
+   "balanced": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "compatible_but_other_failure": [
+  12,
+  171
+ ],
+ "by_backend": {
+  "cuda": {
+   "tp": 1,
+   "fn": 1,
+   "fp": 0,
+   "tn": 84,
+   "n": 86,
+   "accuracy": 0.9883720930232558,
+   "sensitivity": 0.5,
+   "specificity": 1.0,
+   "balanced": 0.75,
+   "has_both": true
+  },
+  "metal": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 10,
+   "n": 10,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "none named": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 24,
+   "n": 24,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "rocm": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 2,
+   "n": 2,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "sycl": {
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 7,
+   "n": 7,
+   "accuracy": 1.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "balanced": 0.5,
+   "has_both": false
+  },
+  "vulkan": {
+   "tp": 1,
+   "fn": 0,
+   "fp": 2,
+   "tn": 43,
+   "n": 46,
+   "accuracy": 0.9565217391304348,
+   "sensitivity": 1.0,
+   "specificity": 0.9555555555555556,
+   "balanced": 0.9777777777777779,
+   "has_both": true
+  }
+ },
+ "disagreements": [
+  {
+   "issue": 18978,
+   "build": 7785,
+   "hash": "1c7cf94b2",
+   "needs": {
+    "arch": "llama",
+    "tok": "gpt2",
+    "pre": "timecapsule",
+    "types": [],
+    "version": 3
+   },
+   "outcome": "loaded",
+   "error": null,
+   "predicted": [
+    "pre"
+   ]
+  },
+  {
+   "issue": 20143,
+   "build": 8211,
+   "hash": "a0ed91a44",
+   "needs": {
+    "arch": "qwen35",
+    "tok": "gpt2",
+    "pre": "qwen35",
+    "types": [
+     "F32",
+     "Q4_K",
+     "Q5_K",
+     "Q6_K",
+     "Q8_0"
+    ],
+    "version": 3
+   },
+   "outcome": "contract",
+   "error": "unknown model architecture: 'qwen35",
+   "predicted": []
+  },
+  {
+   "issue": 24482,
+   "build": 1,
+   "hash": "fdc3db9",
+   "needs": {
+    "arch": "gemma4",
+    "tok": "gemma4                                                                 -0.13.713.606 I",
+    "pre": null,
+    "types": [
+     "F32",
+     "Q4_0"
+    ],
+    "version": 3
+   },
+   "outcome": "loaded",
+   "error": null,
+   "predicted": [
+    "tokenizer"
+   ]
+  }
+ ],
+ "kind_agrees": [
+  2,
+  2
+ ]
+}

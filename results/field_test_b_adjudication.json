@@ -1,0 +1,72 @@
+[
+ {
+  "issue": "ollama/ollama/issues/3686",
+  "cause": "unexplained",
+  "note": "dbrx rejected by Ollama 0.1.32, whose pinned commit (2024-04-15) has the architecture (floor b2665, 2024-04-13)"
+ },
+ {
+  "issue": "ollama/ollama/issues/5627",
+  "cause": "fork",
+  "note": "the reporter runs a vendor's modified build (ipex-llm), not the stated Ollama release"
+ },
+ {
+  "issue": "ollama/ollama/issues/9863",
+  "cause": "other engine",
+  "note": "gemma3 was run by Ollama's own engine; the llama.cpp lines are a vocabulary load"
+ },
+ {
+  "issue": "ollama/ollama/issues/9761",
+  "cause": "other engine",
+  "note": "as 9863"
+ },
+ {
+  "issue": "ollama/ollama/issues/11418",
+  "cause": "reader",
+  "note": "log pasted with escaped line breaks; values were read with a trailing backslash-n"
+ },
+ {
+  "issue": "ggml-org/llama.cpp/issues/33752",
+  "cause": "reader",
+  "note": "took the working build b12974; the text says b12870 rejects the file (floor b12969)"
+ },
+ {
+  "issue": "IBM-Labs/ibmi-oss-issues/issues/106",
+  "cause": "reader",
+  "note": "took the working commit; the failing build is b5281 (floor of lfm2 b5873)"
+ },
+ {
+  "issue": "AmpereComputingAI/llama.cpp/issues/22",
+  "cause": "reader",
+  "note": "took the working upstream build b11454; the failing builds are a fork's 7834 and 8896 (floor b11452)"
+ },
+ {
+  "issue": "mmogr/gglib/issues/2433",
+  "cause": "reader",
+  "note": "took an example release; the failing pin is b12977 (floor b13445)"
+ },
+ {
+  "issue": "brianreborn/code-bootstraps-llama.cpp/issues/19",
+  "cause": "reader",
+  "note": "took the merge commit of the fix; the failing pin is b11374 (floor b11452)"
+ },
+ {
+  "issue": "nekko-labs/nekko-agent/issues/4163",
+  "cause": "reader",
+  "note": "took the first working release b12969, which is the inferred floor; the failing build is b12658"
+ },
+ {
+  "issue": "Cinderella-Man/miner-llama/issues/11",
+  "cause": "reader",
+  "note": "took the working upstream build b13171; the failing one is a fork without the pre-tokenizer"
+ },
+ {
+  "issue": "average-user-887/llamascal/issues/4",
+  "cause": "reader",
+  "note": "took stock llama.cpp b13171, which works; the failing build is a fork without the pre-tokenizer"
+ },
+ {
+  "issue": "vansh-visariya/rx7900-xtx/issues/4",
+  "cause": "reader",
+  "note": "took b12973 ('only builds >= b12973-ish can run it'); the failing build is b12877 (floor b12969)"
+ }
+]
